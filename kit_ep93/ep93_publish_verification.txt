@@ -1,0 +1,64 @@
+EP93 — PUBLISH VERIFICATION
+"The Sun Does Not Stay Still" · Unseen Reality · Episode 93
+Verified: 27 November 2026 (IST)
+
+=====================================================================
+REPOSITORY / RELEASE
+=====================================================================
+Repo:          amaniimtuniversity-ux/v4
+Commit:        ee42805  "EP93: The Sun Does Not Stay Still — 4K master,
+               thumbnail, shorts, kits, spec"  (parent 524b8ba, ep92)
+Branch:        main (pushed 524b8ba..ee42805)
+Tag:           ep93 -> ee42805 (exists on origin)
+Release id:    499829724
+Release URL:   https://github.com/amaniimtuniversity-ux/v4/releases/tag/ep93
+State:         published, not draft, not prerelease
+
+=====================================================================
+ASSETS — 17, ALL STATE "uploaded"
+=====================================================================
+ep93_sun_does_not_stay_still.mp4   1,335,395,366
+ep93_short1.mp4                        8,261,752
+ep93_short2.mp4                       25,731,421
+ep93_short3.mp4                       15,532,513
+ep93_thumbnail.jpg                     1,422,249
+ep93_qc_master.jpg                       595,903
+ep93_qc_plates.jpg                       462,430
+ep93_youtube_upload_kit.txt                4,837
+ep93_shorts_reels_kit.txt                  2,392
+ep93_fact_check_and_sources.txt            7,334
+ep93_CREDITS_AND_LICENSES.txt              4,424
+ep93_duplicate_check.txt                   4,100
+ep93_trend_research.txt                    4,584
+ep93_release_notes.txt                     4,320
+ep93_narration_hinglish.txt                3,385
+ep93_completion_record.txt                 6,068
+ep93_spec.json                            19,641
+                                   -------------
+Total assets                          1,387,462,719 bytes
+
+=====================================================================
+RANGE CHECK (download served correctly, not an error page)
+=====================================================================
+GET master, Range: bytes=0-1023
+  -> 206 Partial Content, 1,024 bytes,
+     Content-Range: bytes 0-1023/1335395366,
+     container signature "ftypisom" at offset 4  (valid MP4)
+GET ep93_short1.mp4, Range: bytes=0-255   -> 256 bytes
+GET ep93_thumbnail.jpg, Range: bytes=0-255 -> 256 bytes
+
+=====================================================================
+IN-REPO COPIES
+=====================================================================
+kit_ep93/  — all 9 txt kits, 3 shorts, thumbnail, both QC sheets, spec JSON
+             (50 MB, committed)
+ur_studio/ — mkspec93.py, mkshort93.py, mkthumb93.py, oneplate93.py
+README.md  — episode table now lists EP93 above EP92
+
+=====================================================================
+PREVIOUS RELEASE (unchanged, for cross-check)
+=====================================================================
+ep92  499708423  17 assets  "Where Did Mars' Water Go?"
+ep93  499829724  17 assets  "The Sun Does Not Stay Still"
+
+Status: COMPLETE.
