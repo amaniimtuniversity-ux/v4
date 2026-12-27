@@ -1,0 +1,69 @@
+EP92 — NARRATION (HINGLISH, as recorded)
+"Where Did Mars' Water Go?" · Unseen Reality · Episode 92
+
+[S00 · A PLANET THAT HAD WATER]
+Mars par pehle samundar tha. Nadiyan thin, jheel thin, aur baarish hoti thi.
+Aaj woh poora paani gayab hai. Lekin paani gayab hota nahi, woh jaata kahan
+hai? Teen jagah. Aur ek spacecraft jo iski nigrani kar raha tha, is saal khatam
+ho gaya.
+
+[S01 · THE RIVERS WERE REAL]
+Pehle sabooot. Mars par vishal flood channels hain, jo paani ne kaate. Gale
+crater ki chattanein talaab mein jami mitti hain. Aur Mawrth Vallis mein aaj
+bhi clay hai, ek mineral jo sirf paani ke saath banta hai.
+
+[S02 · A DELTA UNDER THE DELTA]
+Jezero crater mein ek nadi ka delta tha, teen point saat arab saal pehle.
+Perseverance ne wahan se rock cores nikaal kar tubes mein seal kiye hain. Aur
+2026 mein rover ke radar ne us delta ke neeche ek aur purana delta dhoondha.
+
+[S03 · HOW BIG WAS THE OCEAN]
+Toh kitna paani tha? Andaze sau meter se pandrah sau meter tak jaate hain,
+poore planet par ek layer jitna. Matlab utna paani jo aadhe Mars ko dhak le.
+Lekin yeh baat aaj tak vivead mein hai.
+
+[S04 · WATER ONLY HAS THREE EXITS]
+Paani ke paas sirf teen raste hain. Ek, space: upar jaakar hydrogen bhaag
+jaata hai. Do, crust: paani chattan se mil kar mineral ban jaata hai. Teen,
+ice: paani jam jaata hai, polar caps mein aur zameen ke neeche.
+
+[S05 · THE LEAK, MEASURED]
+MAVEN ne gyarah saal tak yeh leak naapa. 2018 ke dust storm mein Mars ne
+pentaalis din mein utna paani khoya jitna aam saal bhar mein khoata hai. Space
+mein jaane wala paani sau das se paanch sau sattar meter tak ka ho sakta hai.
+
+[S06 · THE FINGERPRINT]
+Sabse bada saboot hai deuterium. Bhaari hydrogen halke hydrogen se mushkil se
+bhaagta hai. Aaj Mars mein deuterium dharti se paanch se das guna zyada hai.
+Chaar arab saal pehle sirf do se chaar guna tha. Matlab zyada tar nuksaan
+shuru mein hua.
+
+[S07 · WHAT IS LEFT]
+Aur jo bacha hai, woh kam nahi. South pole par teen point saat kilometer moti
+barf hai, Texas se badi area mein. Surface ka pressure chhe millibar, dharti
+ka sirf zero point chhe percent. Par zameen ke neeche barf abhi bhi hai.
+
+[S08 · WHY IT MATTERS]
+Mars sookha nahi, freeze dried hai. Paani abhi bhi hai, barf aur chattan ke
+andar. Yeh jeevan ki khoj ke liye zaroori hai, kyunki saboot sediment mein
+bachte hain. Aur insaan ke liye bhi, kyunki barf se paani aur fuel milta hai.
+
+[S09 · STILL DRYING]
+Mars aaj bhi paani kho raha hai. Bas isme arabon saal lag gaye. Koi ek tabahi
+nahi, ek dheema leak, aur bahut saara waqt. Hamare paas ek rock tube mein band
+hai, jisme shayad jawab hai. Aap Mars se kya poochhna chahenge?
+
+---------------------------------------------------------------------
+NOTES
+---------------------------------------------------------------------
+- All numbers are spoken in Hindi words; the exact digits are also on screen,
+  so nothing depends on hearing a figure correctly.
+- The spoken line in S02 was cut at the word "dhoondha" (14.12 s instead of
+  16.31 s): the first recording carried an incorrect depth figure, and the
+  clip was trimmed rather than re-voiced. The thickness (85-90 m) and the
+  35 m sounding depth are on screen and in the fact sheet, where the paper's
+  own wording is quoted.
+- "Paanch se das guna" = 5-10x (D/H today); "do se chaar guna" = 2-4x (4 Gyr).
+- No "kg per second" figure is spoken anywhere; the published escape flux is
+  in atoms per second and converts to grams.
+- No mention of the Cheyava Falls sample or any biosignature claim.

@@ -1,0 +1,63 @@
+EP92 — SHORTS / REELS KIT
+Three vertical 1080x1920 cuts, published the same day as the master.
+
+=====================================================================
+SHORT 1 — "87% OF IT IS GONE" (cold open)
+DURATION: 21.22 s
+=====================================================================
+HOOK (first 2 s on screen):
+  87% OF MARS' WATER
+  IS GONE.
+
+CAPTION / DESCRIPTION:
+Mars had rivers, lakes and possibly an ocean. Roughly 87% of that water is no
+longer on the surface. So where did it go? Three exits: space, crust, ice.
+#mars #nasa #space #science
+
+HASHTAGS: #mars #nasa #space #astronomy #science #redplanet
+POST TIME: 7:30 p.m. IST
+PINNED COMMENT: The water is still there. Most of it is inside rock.
+
+=====================================================================
+SHORT 2 — "3.7 KM OF ICE AT THE POLE"
+DURATION: 18.80 s
+=====================================================================
+HOOK (first 2 s on screen):
+  3.7 KILOMETRES
+  OF ICE.
+
+CAPTION / DESCRIPTION:
+Mars' south polar layered deposits are up to ~3.7 km thick, more than 90%
+water ice, and cover an area larger than Texas. Surface pressure is 6 mbar.
+The planet looks dry — the water is just frozen or buried.
+#mars #ice #nasa #space
+
+HASHTAGS: #mars #nasa #space #astronomy #ice #science
+POST TIME: 8:30 p.m. IST
+PINNED COMMENT: Ice is also the reason crews could live there.
+
+=====================================================================
+SHORT 3 — "WATER HAS THREE EXITS"
+DURATION: 20.10 s
+=====================================================================
+HOOK (first 2 s on screen):
+  WATER HAS ONLY
+  THREE EXITS.
+
+CAPTION / DESCRIPTION:
+On Mars, water can escape to space (hydrogen goes first), get locked into rock
+as minerals, or freeze. That's the whole story of a planet drying out over
+billions of years.
+#mars #physics #space #science
+
+HASHTAGS: #mars #space #physics #science #astronomy #nasa
+POST TIME: 9:30 p.m. IST
+PINNED COMMENT: Most of it went into the crust, not into space.
+
+=====================================================================
+FILE / SPECS
+=====================================================================
+1080x1920, 30 fps, H.264, AAC 48 kHz stereo.
+Files: ep92_short1.mp4, ep92_short2.mp4, ep92_short3.mp4
+Text overlays are burned in; keep the first 2 seconds untouched so the hook
+survives the feed crop.

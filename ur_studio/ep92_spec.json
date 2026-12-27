@@ -1,0 +1,767 @@
+{
+ "ep": 92,
+ "title": "Where Did Mars' Water Go?",
+ "tagline": "Three exits, one leak, and a lake that is now rock",
+ "cta": "What would you ask Mars? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep92",
+ "music": "/home/user/.cache/ep92/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep92_where_did_mars_water_go.mp4",
+ "short_prefix": "/home/user/ep92_short",
+ "short_chapters": [
+  "S00",
+  "S07",
+  "S04"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep92/audio/S00.mp3",
+   "title": "A Planet That Had Water",
+   "sub": "And one spacecraft just stopped watching",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "MARS HAD AN OCEAN.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "Warm, wet, with rivers and lakes. Then it dried out.",
+     "stat": [
+      "4.3 Gyr ago",
+      "wet Mars"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_topo.jpg",
+     "caption": "AND ALMOST ALL OF THE WATER IS GONE.",
+     "credit": "NASA/JPL/MOLA",
+     "note": "Estimates put the loss at most of the early inventory.",
+     "stat": [
+      "~87%",
+      "lost"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/maven_hardware.jpg",
+     "caption": "THE SPACECRAFT THAT MEASURED THE LEAK IS DEAD.",
+     "credit": "NASA/GSFC/Lockheed Martin",
+     "note": "MAVEN: last contact 6 December 2025, mission ended 3 June 2026.",
+     "stat": [
+      "2014-2026",
+      "MAVEN"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/jezero_kodiak.jpg",
+     "caption": "SO WHERE DID THE WATER GO?",
+     "credit": "NASA/JPL-Caltech/UArizona",
+     "note": "Three destinations. And none of them is \"nowhere\".",
+     "stat": [
+      "3",
+      "exits"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep92/audio/S01.mp3",
+   "title": "The Rivers Were Real",
+   "sub": "Deltas, valleys, clay",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/kasei_vallis.jpg",
+     "caption": "THE FLOOD CHANNELS ARE REAL.",
+     "credit": "NASA/JPL/ASU",
+     "note": "Kasei Valles: carved by water moving in enormous volumes.",
+     "stat": [
+      "Kasei",
+      "Valles"
+     ],
+     "dim": null,
+     "kicker": "01 · EVIDENCE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/clouds.jpg",
+     "caption": "THE LAYERS ARE SEDIMENT.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Mount Mercou, Gale Crater: stacked mudstone, laid down in water.",
+     "stat": [
+      "stacked",
+      "mudstone"
+     ],
+     "dim": null,
+     "kicker": "01 · EVIDENCE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mawrth_vallis.jpg",
+     "caption": "AND THE CLAY IS STILL THERE.",
+     "credit": "NASA/JPL",
+     "note": "Mawrth Vallis: phyllosilicates, minerals that only form in water.",
+     "stat": [
+      "clay",
+      "minerals"
+     ],
+     "dim": null,
+     "kicker": "01 · EVIDENCE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/.cache/ep92/audio/S02.mp3",
+   "title": "A Delta Under the Delta",
+   "sub": "RIMFAX, 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/route_delta.jpg",
+     "caption": "JEZERO HAD A RIVER DELTA.",
+     "credit": "NASA/JPL-Caltech/UArizona",
+     "note": "A lake, fed by a channel, about 3.7 billion years ago.",
+     "stat": [
+      "3.7 Gyr",
+      "delta"
+     ],
+     "dim": null,
+     "kicker": "02 · THE DELTA",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/sample_tube.jpg",
+     "caption": "PERSEVERANCE DRILLED IT.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Rock cores from the delta are sealed in tubes, waiting for a ride home.",
+     "stat": [
+      "cores",
+      "sealed"
+     ],
+     "dim": null,
+     "kicker": "02 · THE DELTA",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/jezero_kodiak.jpg",
+     "caption": "AND IN 2026, RADAR FOUND AN OLDER ONE.",
+     "credit": "NASA/JPL-Caltech/UArizona",
+     "note": "Under the visible delta: a buried delta at least 85 to 90 metres thick.",
+     "stat": [
+      "85-90 m",
+      "buried"
+     ],
+     "dim": null,
+     "kicker": "02 · THE DELTA",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/.cache/ep92/audio/S03.mp3",
+   "title": "How Big Was the Ocean",
+   "sub": "100 to 1,500 metres, planet-wide",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_topo.jpg",
+     "caption": "HOW MUCH WATER WAS THERE?",
+     "credit": "NASA/JPL/MOLA",
+     "note": "Estimates start around a planet-wide layer of 100 metres, and go far higher.",
+     "stat": [
+      "100-1500 m",
+      "global layer"
+     ],
+     "dim": null,
+     "kicker": "03 · THE OCEAN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "MAYBE AN OCEAN OVER THE NORTH.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "A northern sea covering nearly half the planet is still debated.",
+     "stat": [
+      "half the",
+      "planet"
+     ],
+     "dim": null,
+     "kicker": "03 · THE OCEAN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/swim_map.jpg",
+     "caption": "AND MOST OF IT WAS SHALLOW.",
+     "credit": "NASA/JPL-Caltech/PSI",
+     "note": "Ice-rich ground and shallow seas, not one deep world ocean.",
+     "stat": [
+      "shallow",
+      "water"
+     ],
+     "dim": null,
+     "kicker": "03 · THE OCEAN",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/.cache/ep92/audio/X1.mp3",
+   "title": "The Inventory",
+   "sub": "Four numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "4.3 Gyr.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "The wet period, roughly.",
+     "stat": [
+      "4.3 Gyr",
+      "ago"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_topo.jpg",
+     "caption": "100 to 1,500 m.",
+     "credit": "NASA/JPL/MOLA",
+     "note": "Early water, as a planet-wide layer.",
+     "stat": [
+      "100-1500 m",
+      "layer"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/swim_map.jpg",
+     "caption": "20 to 40 m.",
+     "credit": "NASA/JPL-Caltech/PSI",
+     "note": "All the water Mars still has, as a layer.",
+     "stat": [
+      "20-40 m",
+      "today"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/.cache/ep92/audio/S04.mp3",
+   "title": "Water Only Has Three Exits",
+   "sub": "Space. Crust. Ice.",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/maven_hardware.jpg",
+     "caption": "EXIT ONE: SPACE.",
+     "credit": "NASA/GSFC/Lockheed Martin",
+     "note": "Water splits into hydrogen and oxygen up high. The hydrogen leaves.",
+     "stat": [
+      "space",
+      "escape"
+     ],
+     "dim": null,
+     "kicker": "04 · THREE EXITS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mawrth_vallis.jpg",
+     "caption": "EXIT TWO: THE CRUST.",
+     "credit": "NASA/JPL",
+     "note": "Water reacts with rock and is locked into minerals. It stays there.",
+     "stat": [
+      "crust",
+      "minerals"
+     ],
+     "dim": null,
+     "kicker": "04 · THREE EXITS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/ice_crater.jpg",
+     "caption": "EXIT THREE: ICE.",
+     "credit": "NASA/JPL-Caltech/UArizona",
+     "note": "Frozen into polar caps, glaciers and buried sheets of dirty ice.",
+     "stat": [
+      "ice",
+      "caps"
+     ],
+     "dim": null,
+     "kicker": "04 · THREE EXITS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/.cache/ep92/audio/S05.mp3",
+   "title": "The Leak, Measured",
+   "sub": "MAVEN, 2014-2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/maven_hardware.jpg",
+     "caption": "MAVEN MEASURED THE LEAK FOR 11 YEARS.",
+     "credit": "NASA/GSFC/Lockheed Martin",
+     "note": "Hydrogen escaping Mars, season by season, solar storm by solar storm.",
+     "stat": [
+      "11 yrs",
+      "of data"
+     ],
+     "dim": null,
+     "kicker": "05 · THE LEAK",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "AND FOUND THAT STORMS ACCELERATE IT.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "In the 2018 global dust storm, Mars lost in 45 days what it loses in a year.",
+     "stat": [
+      "45 days",
+      "= 1 Mars year"
+     ],
+     "dim": null,
+     "kicker": "05 · THE LEAK",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/clouds.jpg",
+     "caption": "THE LOSS IS SMALL. THE TOTAL IS NOT.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Oxygen escape alone could account for 110 to 570 metres of global water.",
+     "stat": [
+      "110-570 m",
+      "to space"
+     ],
+     "dim": null,
+     "kicker": "05 · THE LEAK",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/.cache/ep92/audio/X2.mp3",
+   "title": "The Loss",
+   "sub": "Metres of global ocean",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/maven_hardware.jpg",
+     "caption": "110 to 570 m.",
+     "credit": "NASA/GSFC/Lockheed Martin",
+     "note": "Water lost to space, in global-layer terms.",
+     "stat": [
+      "110-570 m",
+      "space"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_topo.jpg",
+     "caption": "130 to 260 m.",
+     "credit": "NASA/JPL/MOLA",
+     "note": "Water now locked in crustal minerals.",
+     "stat": [
+      "130-260 m",
+      "crust"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/ice_crater.jpg",
+     "caption": "20 to 30 m.",
+     "credit": "NASA/JPL-Caltech/UArizona",
+     "note": "Water still exchangeable: caps, ice, adsorbed.",
+     "stat": [
+      "20-30 m",
+      "left"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/.cache/ep92/audio/S06.mp3",
+   "title": "The Fingerprint",
+   "sub": "Deuterium tells the story",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_south_layers.jpg",
+     "caption": "DEUTERIUM IS THE CLUE.",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "note": "Heavy hydrogen escapes less easily than light hydrogen.",
+     "stat": [
+      "D/H",
+      "ratio"
+     ],
+     "dim": null,
+     "kicker": "06 · FINGERPRINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "MARS IS 5 TO 10 TIMES RICHER IN DEUTERIUM.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "Compared with Earth. That is the fingerprint of a long leak.",
+     "stat": [
+      "5-10x",
+      "vs Earth"
+     ],
+     "dim": null,
+     "kicker": "06 · FINGERPRINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/sample_tube.jpg",
+     "caption": "AND 4 BILLION YEARS AGO IT WAS ONLY 2 TO 4 TIMES.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Measured in Martian meteorites. So most of the loss happened early.",
+     "stat": [
+      "2-4x",
+      "at 4 Gyr"
+     ],
+     "dim": null,
+     "kicker": "06 · FINGERPRINT",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/.cache/ep92/audio/S07.mp3",
+   "title": "What Is Left",
+   "sub": "3.7 km of ice at the pole",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "WHAT IS LEFT IS STILL ENORMOUS.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "A whole planet of ice, buried and frozen at the poles.",
+     "stat": [
+      "still",
+      "enormous"
+     ],
+     "dim": null,
+     "kicker": "07 · WHAT REMAINS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_south_layers.jpg",
+     "caption": "THE SOUTH POLE IS 3.7 KILOMETRES DEEP.",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "note": "Layered ice, more than 90% water, covering an area larger than Texas.",
+     "stat": [
+      "3.7 km",
+      "ice"
+     ],
+     "dim": null,
+     "kicker": "07 · WHAT REMAINS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/swim_map.jpg",
+     "caption": "AND THERE IS ICE UNDER THE GROUND.",
+     "credit": "NASA/JPL-Caltech/PSI",
+     "note": "Mapped at mid-latitudes, buried shallow enough to dig.",
+     "stat": [
+      "buried",
+      "ice"
+     ],
+     "dim": null,
+     "kicker": "07 · WHAT REMAINS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/.cache/ep92/audio/X3.mp3",
+   "title": "Present Day",
+   "sub": "20 to 40 metres",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_south_layers.jpg",
+     "caption": "3.7 km.",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "note": "South polar ice thickness.",
+     "stat": [
+      "3.7 km",
+      "thick"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/swim_map.jpg",
+     "caption": "6 millibar.",
+     "credit": "NASA/JPL-Caltech/PSI",
+     "note": "Surface pressure today, about 0.6% of Earth.",
+     "stat": [
+      "6 mbar",
+      "surface"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/ice_crater.jpg",
+     "caption": "20-40 m.",
+     "credit": "NASA/JPL-Caltech/UArizona",
+     "note": "Present-day water, as a global layer.",
+     "stat": [
+      "20-40 m",
+      "water"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep92/audio/S08.mp3",
+   "title": "Why It Matters",
+   "sub": "For life, and for us",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/clouds.jpg",
+     "caption": "MARS IS NOT DRY. IT IS FREEZE-DRIED.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The water is still there, mostly as ice and rock-bound minerals.",
+     "stat": [
+      "ice",
+      "and clay"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY IT MATTERS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/curiosity_selfie.jpg",
+     "caption": "THAT MATTERS FOR THE SEARCH FOR LIFE.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Wet sedimentary rock is where the evidence would be preserved.",
+     "stat": [
+      "habitable",
+      "rocks"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY IT MATTERS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/perseverance_selfie.jpg",
+     "caption": "AND IT MATTERS FOR US.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Ice means water for crews, and fuel made from water.",
+     "stat": [
+      "ice",
+      "= resources"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY IT MATTERS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/.cache/ep92/audio/X4.mp3",
+   "title": "The Numbers",
+   "sub": "The numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/perseverance_selfie.jpg",
+     "caption": "2026.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Buried delta dated 4.2 to 3.7 billion years.",
+     "stat": [
+      "4.2-3.7 Gyr",
+      "delta"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/sample_tube.jpg",
+     "caption": "Rock cores.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Sealed, awaiting a return mission.",
+     "stat": [
+      "tubes",
+      "sealed"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "87%.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "Share of early water that is no longer liquid on the surface.",
+     "stat": [
+      "~87%",
+      "gone"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep92/audio/S09.mp3",
+   "title": "Still Drying",
+   "sub": "Still drying, slowly",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_hubble.jpg",
+     "caption": "MARS IS STILL LOSING WATER.",
+     "credit": "NASA/ESA/Hubble",
+     "note": "Right now, today, a few kilograms per second.",
+     "stat": [
+      "today",
+      "still losing"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/clouds.jpg",
+     "caption": "IT JUST TOOK BILLIONS OF YEARS.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "No single catastrophe. A slow leak, and a lot of time.",
+     "stat": [
+      "slow",
+      "leak"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/perseverance_selfie.jpg",
+     "caption": "AND SOUTH OF HERE, THE EVIDENCE IS IN A TUBE.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The answer is probably a rock that has not been opened yet.",
+     "stat": [
+      "one",
+      "rock"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep92/plate/mars_topo.jpg",
+     "caption": "WHAT WOULD YOU ASK MARS?",
+     "credit": "NASA/JPL/MOLA",
+     "note": "Tell us below: ocean, or just lakes?",
+     "stat": [
+      "your",
+      "question"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

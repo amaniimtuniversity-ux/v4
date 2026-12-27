@@ -1,0 +1,70 @@
+EP92 — RELEASE NOTES
+Tag: ep92 · Release: "EP92 — Where Did Mars' Water Go?"
+Repository: amaniimtuniversity-ux/v4 (first episode published here)
+
+---------------------------------------------------------------------
+WHAT SHIPPED
+---------------------------------------------------------------------
+Master:      ep92_where_did_mars_water_go.mp4 — 4K UHD (3840x2160), 30 fps,
+             H.264 + AAC 48 kHz stereo
+Thumbnail:   ep92_thumbnail.jpg — 3840x2160
+Shorts:      ep92_short1.mp4, ep92_short2.mp4, ep92_short3.mp4 — 1080x1920
+Spec:        ur_studio/ep92_spec.json (10 narration clips, 14 chapters)
+Kits:        kit_ep92/ — upload kit, shorts kit, fact check, credits,
+             duplicate check, trend research, narration, release notes,
+             completion record, publish verification
+
+---------------------------------------------------------------------
+SUBJECT
+---------------------------------------------------------------------
+Mars' water budget. Where the water went, in three sinks — escape to space
+after photodissociation, chemical binding into crustal minerals, and freezing
+into polar and buried ice — and how each sink is measured: MAVEN's eleven years
+of hydrogen-escape data, the deuterium-to-hydrogen ratio, the SHARAD sounding
+of the polar layers, and the 2026 RIMFAX result that found a whole older delta
+buried beneath Jezero's visible one.
+
+Two news pegs date-stamp it: MAVEN lost contact on 6 December 2025 and NASA
+declared the mission over on 3 June 2026; the buried-delta paper appeared in
+Science Advances on 18 March 2026.
+
+---------------------------------------------------------------------
+STRUCTURE
+---------------------------------------------------------------------
+Cold open (4 shots) -> The Rivers Were Real -> A Delta Under the Delta ->
+How Big Was the Ocean -> DATA CARD 1 -> Water Only Has Three Exits ->
+The Leak, Measured -> DATA CARD 2 -> The Fingerprint -> What Is Left ->
+DATA CARD 3 -> Why It Matters -> DATA CARD 4 -> Still Drying.
+
+---------------------------------------------------------------------
+PACING NOTES
+---------------------------------------------------------------------
+- Number arrives at 0:08 ("87%"), before any introduction.
+- Four data-card reels (3 shots each, music only) at roughly 2/4/6/8 minutes.
+- The turn from evidence to mechanism happens just after the first data card,
+  so the second half is not a list of rocks.
+- Closing asks the audience which answer they back (ocean or lakes only).
+
+---------------------------------------------------------------------
+VERIFICATION
+---------------------------------------------------------------------
+- 24 checked claims, 9 sources: kit_ep92/ep92_fact_check_and_sources.txt.
+- Deliberately avoided: any life claim, any biosignature claim, any statement
+  that the ancient ocean is proven.
+- Numbers that the sources give as ranges are shown as ranges on screen; the
+  three sink estimates are kept on separate cards rather than summed.
+- Plate QC sheet reviewed before spec write; dropped a corrupt Curiosity Navcam
+  frame, a global dust-storm mosaic with black data gaps, two panoramas with
+  missing-sky wedges, and an unreadable hydrogen-corona plot.
+
+---------------------------------------------------------------------
+KNOWN LIMITATIONS
+---------------------------------------------------------------------
+- Four plates carry agency annotation text (Jezero scarps, traverse map,
+  seasonal polar caps, global topography). They are used as labelled diagrams;
+  episode captions sit clear of the agency labels.
+- Two plates are 2x upscales (Jezero HiRISE crops) and are softer at 4K than
+  the rover frames.
+- The S02 narration was trimmed by 2.2 seconds (a depth figure was wrong in the
+  first recording); the thickness is on screen instead.
+- Data reels run ~76 s each, the same house format as EP88-EP92.

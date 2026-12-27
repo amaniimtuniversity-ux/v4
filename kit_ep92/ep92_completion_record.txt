@@ -1,0 +1,104 @@
+EP92 — COMPLETION RECORD
+"Where Did Mars' Water Go?" · Unseen Reality · Episode 92
+Completed: 27 December 2026 · First episode published to the v4 repository
+
+=====================================================================
+DELIVERABLE CHECKLIST
+=====================================================================
+[X] Master MP4 — ep92_where_did_mars_water_go.mp4 (4K UHD, 9:07)
+[X] Thumbnail — ep92_thumbnail.jpg (3840x2160)
+[X] Short 1 — ep92_short1.mp4 (21.22 s, 1080x1920)
+[X] Short 2 — ep92_short2.mp4 (18.80 s, 1080x1920)
+[X] Short 3 — ep92_short3.mp4 (20.10 s, 1080x1920)
+[X] YouTube upload kit — ep92_youtube_upload_kit.txt (chapters filled)
+[X] Shorts / Reels kit — ep92_shorts_reels_kit.txt (durations filled)
+[X] Fact check + sources — ep92_fact_check_and_sources.txt (24 claims, 9 sources)
+[X] Credits and licenses — ep92_CREDITS_AND_LICENSES.txt (16 plates, 15 used)
+[X] Duplicate check — ep92_duplicate_check.txt
+[X] Trend research — ep92_trend_research.txt
+[X] Narration file — ep92_narration_hinglish.txt
+[X] Release notes — ep92_release_notes.txt
+[X] Spec JSON — ur_studio/ep92_spec.json
+[X] QC contact sheets — qc92_plates.jpg (plates), qc92_master.jpg (master)
+[ ] YouTube upload — owner action
+[ ] Shorts upload — owner action
+
+=====================================================================
+MASTER TECHNICALS (measured)
+=====================================================================
+Duration             547.17 s (9 min 07.17 s)
+Video                3840x2160, 30 fps, H.264 High (EP4K_CRF=21)
+Audio                AAC LC, 48 kHz, stereo, 112 kb/s
+File size            1,029.7 MB
+Loudness             -15.9 LUFS integrated, LRA 3.0 LU, true peak -1.8 dBFS
+Chapters             16 markers, first at 00:00, last at 08:39
+
+Chapter map:
+  00:00 Opening
+  00:11 A Planet That Had Water
+  00:33 The Rivers Were Real
+  00:52 A Delta Under the Delta
+  01:14 How Big Was the Ocean
+  01:32 The Inventory          (data card 1)
+  02:48 Water Only Has Three Exits
+  03:09 The Leak, Measured
+  03:30 The Loss               (data card 2)
+  04:46 The Fingerprint
+  05:07 What Is Left
+  05:27 Present Day           (data card 3)
+  06:43 Why It Matters
+  07:02 The Numbers           (data card 4)
+  08:18 Still Drying
+  08:39 Closing
+
+=====================================================================
+BUILD FACTS
+=====================================================================
+Spec               14 chapters, 44 shots, 10 narration clips
+Plates             16 downloaded, 15 in the finished cut
+Pipeline           ur_studio/build_ep.py, EP_HQ=1 EP_W=3840 EP_H=2160,
+                   EP4K_CRF=21, one plate per process, sequential segments
+A/V audit          every chapter 0.90-1.40 s over target; chapter markers
+                   computed from rendered segment durations, not the spec
+Music              original pad in F minor, -19.9 dB mean before ducking,
+                   ducked under narration
+Voice              10 clips, 132.3 s of speech
+Corrections        two chapters (S04, X3) and one (S07) rebuilt after the first
+                   master: a near-featureless plate and a data card sitting on
+                   burned-in date labels were replaced. Reassembly used
+                   REUSE_SEGMENTS=1, so only those segments re-encoded.
+
+=====================================================================
+QC PERFORMED
+=====================================================================
+1. Plate contact sheet (qc92_plates.jpg) reviewed before spec write. Dropped:
+   corrupt Curiosity Navcam frame, global dust-storm mosaic with black data
+   gaps, two panoramas with missing-sky wedges, an unreadable hydrogen-corona
+   plot, and a near-flat "sun rays" frame.
+2. Master contact sheet at 12 timestamps reviewed twice (before and after the
+   patch pass). Second pass confirmed: no label collisions, all captions have
+   contrast, no blank or clipped frames.
+3. Thumbnail reviewed at 1100x619 feed size.
+4. Chapters verified: first at 00:00, every gap above 10 s.
+5. Loudness measured on the finished file with ebur128.
+
+=====================================================================
+KNOWN DEVIATIONS
+=====================================================================
+- The S02 narration was trimmed from 16.31 s to 14.12 s, cutting the last
+  clause because the first recording carried an incorrect depth figure. The
+  correct figures (85-90 m thickness, 35 m sounding depth) are on screen and
+  in the fact sheet.
+- Four plates carry agency annotation text and are used as labelled diagrams.
+- Two HiRISE crops are ~2x upscales and are softer than the rover frames.
+- Data reels run 75.9 s each (house format since EP88).
+
+=====================================================================
+PUBLISH
+=====================================================================
+Repository  amaniimtuniversity-ux/v4
+Tag         ep92
+Release     "EP92 — Where Did Mars' Water Go?"
+Assets      master, thumbnail, 3 shorts, spec JSON, upload kit, shorts kit,
+            fact check, credits, duplicate check, trend research, narration,
+            release notes, completion record, QC sheet

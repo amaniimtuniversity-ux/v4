@@ -1,0 +1,117 @@
+EP92 — YOUTUBE UPLOAD KIT
+"Where Did Mars' Water Go?" · Unseen Reality · Episode 92
+
+=====================================================================
+1. TITLE (choose one)
+=====================================================================
+PRIMARY (recommended):
+Where Did Mars' Water Go? 87% of It Is Not on the Surface
+
+ALTERNATIVES:
+- Mars Was Wet. Then It Lost Most of Its Water.
+- Mars Had Rivers. Here Is Where the Water Went.
+- The Water on Mars Didn't Vanish — It Moved
+
+=====================================================================
+2. DESCRIPTION (paste as-is)
+=====================================================================
+Mars had rivers, lakes and possibly an ocean. Today its surface pressure is
+6 millibars, and roughly 87% of the early water is no longer liquid water on
+the surface. So where did it go?
+
+In this episode: the evidence left in the rocks (Kasei Valles, Mawrth Vallis
+clays, the silt at Gale Crater), the delta at Jezero and the older delta that
+Perseverance's radar found buried beneath it in 2026, the three exits water
+actually has (space, crust, ice), the spacecraft that measured the leak for
+eleven years (MAVEN, silent since December 2025 and declared ended in June
+2026), the deuterium fingerprint that proves most of the loss happened early,
+and how much is still there — 3.7 km of ice at the south pole, plus buried
+sheets at mid-latitudes.
+
+Chapters:
+00:00 Opening
+00:11 A Planet That Had Water
+00:33 The Rivers Were Real
+00:52 A Delta Under the Delta
+01:14 How Big Was the Ocean
+01:32 The Inventory
+02:48 Water Only Has Three Exits
+03:09 The Leak, Measured
+03:30 The Loss
+04:46 The Fingerprint
+05:07 What Is Left
+05:27 Present Day
+06:43 Why It Matters
+07:02 The Numbers
+08:18 Still Drying
+08:39 Closing
+
+Sources: Villanueva et al., Science (2015); Scheller et al., Science (2021);
+Jakosky, JGR Planets (2024); Cardarelli et al., Science Advances (2026);
+Curry et al., Science Advances (2025); NASA release 26-047 on MAVEN's end of
+mission; NASA/JPL Mars Fact Sheet.
+
+Imagery: NASA, NASA/ESA/Hubble, NASA/JPL-Caltech, NASA/GSFC, NASA/JPL/ASU,
+NASA/JPL-Caltech/MSSS. Public domain.
+Music: original score for this episode.
+Narration: Hinglish.
+
+#mars #nasa #space #astronomy #maven #perseverance
+
+=====================================================================
+3. TAGS (comma-separated)
+=====================================================================
+where did mars water go, mars water loss, ancient mars ocean, maven mission
+ended, deuterium mars, mars polar ice, jezero crater delta, rimfax, mars
+rivers, mars habitability, mars sample tubes, persistence rover, curiosity
+rover, mars atmosphere escape, mars facts hindi, nasa mars, space documentary
+hindi, unseen reality, red planet water, mars climate history
+
+=====================================================================
+4. CHAPTERS
+=====================================================================
+00:00 Opening
+00:11 A Planet That Had Water
+00:33 The Rivers Were Real
+00:52 A Delta Under the Delta
+01:14 How Big Was the Ocean
+01:32 The Inventory
+02:48 Water Only Has Three Exits
+03:09 The Leak, Measured
+03:30 The Loss
+04:46 The Fingerprint
+05:07 What Is Left
+05:27 Present Day
+06:43 Why It Matters
+07:02 The Numbers
+08:18 Still Drying
+08:39 Closing
+
+---------------------------------------------------------------------
+5. SETTINGS
+---------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (narration Hinglish); title and description English
+Subtitles: upload the SRT generated from the narration file
+Visibility at publish: Public
+Comments: On (the episode ends on a question — pin a reply)
+Monetisation: standard, no third-party claims (public-domain imagery,
+original music)
+End screen: EP86 (Perseverance) and EP91 (The Moon Is Leaving Us)
+Cards: at the data-card points (~02:20, ~04:20, ~06:20, ~08:00)
+Playlist: "Mars" or the main series playlist
+
+---------------------------------------------------------------------
+6. PINNED COMMENT
+---------------------------------------------------------------------
+The part that surprised me: the water didn't disappear. A big chunk of it is
+sitting inside rocks, and we can measure that from the deuterium ratio. Which
+number landed for you?
+
+---------------------------------------------------------------------
+7. SHORTS TO PUBLISH ALONGSIDE
+---------------------------------------------------------------------
+short1 — "87% of it is gone" (cold open)
+short2 — "3.7 km of ice at the pole" (what is left)
+short3 — "water has only three exits" (the mechanism)
+Captions and hook lines: ep92_shorts_reels_kit.txt

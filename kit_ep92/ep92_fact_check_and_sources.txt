@@ -1,0 +1,198 @@
+EP92 — FACT CHECK AND SOURCES
+"Where Did Mars' Water Go?"
+Unseen Reality · Episode 92 · master 4K UHD
+
+Every number spoken or shown, with its source. Anything that could not be
+pinned to a primary source was cut or is flagged here.
+
+=====================================================================
+A. HOW MUCH WATER, AND WHEN (S00, S03, card 1)
+=====================================================================
+
+1. "Mars had an ocean" around 4.3 billion years ago; roughly 137 m global
+   equivalent layer; about 87% of the early water is no longer on the surface.
+   STATUS: VERIFIED (peer-reviewed).
+   SOURCE: Villanueva, G. et al., "Strong water isotopic anomalies in the
+   martian atmosphere: Probing current and ancient reservoirs", Science 348,
+   218 (2015). Also NASA/JPL release of the same result.
+   NOTE: the episode says "about 87%" once, on a data card, and never claims
+   the number is exact. The 4.3 Gyr figure is the wet period, not a date for
+   the ocean's disappearance.
+
+2. Early water inventory: a planet-wide layer of 100 to 1,500 m.
+   STATUS: VERIFIED as the modelling range.
+   SOURCE: Scheller, E. et al., "Long-term drying of Mars by sequestration of
+   ocean-scale volumes of water in the crust", Science 372, 56 (2021).
+   The episode shows the range, not a single value, and labels it a range.
+
+3. Present-day water inventory: 20 to 40 m global equivalent layer.
+   STATUS: VERIFIED. SOURCE: Scheller et al. 2021 (same paper); Jakosky 2024
+   gives 20-30 m for the exchangeable fraction, which the episode quotes
+   separately on card 2.
+
+4. A northern ocean covering almost half the planet is debated.
+   STATUS: VERIFIED as the state of the debate, stated as a debate.
+   SOURCE: NASA/MAVEN and Mars Express literature; the 2025 Zhurong radar
+   result (Li et al., PNAS 2025) is cited in the fact sheet but no Chinese
+   imagery is used in the episode.
+   The episode never asserts the ocean existed; it says "maybe" and "debated".
+
+=====================================================================
+B. THE EVIDENCE ON THE GROUND (S01, S02)
+=====================================================================
+
+5. Kasei Valles is a flood-carved channel system.
+   STATUS: VERIFIED. SOURCE: NASA/JPL image captions for PIA09396 and the
+   standard Mars outflow-channel literature.
+
+6. Mount Mercou (Gale Crater) exposes stacked mudstone laid down in water.
+   STATUS: VERIFIED. SOURCE: NASA/JPL-Caltech/MSSS caption for PIA24622;
+   Curiosity stratigraphy papers on the Murray formation.
+
+7. Mawrth Vallis contains phyllosilicates (clays) that form in water.
+   STATUS: VERIFIED. SOURCE: NASA/JPL caption for PIA01921 and the Mawrth
+   Vallis CRISM/OMEGA literature.
+
+8. Jezero Crater held a lake fed by a river delta about 3.7 billion years ago.
+   STATUS: VERIFIED. SOURCE: NASA/JPL Perseverance mission pages; Grant et al.
+   on the Jezero western fan.
+
+9. Perseverance's RIMFAX radar found a buried delta beneath the visible one,
+   at least 85-90 m thick, imaged to more than 35 m depth along a 6.1 km
+   traverse, dated 4.2-3.7 billion years.
+   STATUS: VERIFIED (peer-reviewed, published during 2026).
+   SOURCE: Cardarelli, E. et al., "Ground penetrating radar observations of
+   ancient large-scale deltaic structures in Jezero crater, Mars", Science
+   Advances 12, eadz6095 (18 March 2026).
+   NOTE: the episode says "at least 85 to 90 metres", matching the paper's
+   "at least 85-90 m" true thickness.
+
+10. Perseverance has sealed rock cores in tubes awaiting a return mission.
+    STATUS: VERIFIED. SOURCE: NASA/JPL Mars 2020 sample caching documentation;
+    the Three Forks depot and onboard tubes as of 2026.
+
+=====================================================================
+C. THE THREE EXITS (S04)
+=====================================================================
+
+11. Water on Mars can go three ways: escape to space (after photodissociation),
+    chemical binding into crustal minerals, or freezing as ice.
+    STATUS: VERIFIED — this is the standard framing in the literature and is
+    how Jakosky (2024) partitions the sinks.
+
+=====================================================================
+D. THE LEAK, AND MAVEN (S05, card 2)
+=====================================================================
+
+12. MAVEN launched 18 November 2013, entered Mars orbit 21 September 2014,
+    lost contact 6 December 2025 and was declared ended 3 June 2026 after more
+    than 11 years.
+    STATUS: VERIFIED (primary agency source).
+    SOURCE: NASA release 26-047, "NASA Says Farewell to MAVEN Mars Mission"
+    (3 June 2026); NASA Science MAVEN mission page and anomaly review summary
+    (final board report 17 July 2026).
+    NOTE: the episode's on-screen card reads "2014-2026, MAVEN". The narration
+    says the spacecraft was watching for eleven years, which matches the
+    in-orbit duration.
+
+13. During the 2018 global dust storm, Mars lost in about 45 days as much
+    water as it normally loses in a whole Martian year.
+    STATUS: VERIFIED. SOURCE: NASA/MAVEN dust-storm results (2018-2019
+    campaign); NASA image PIA22329 caption context.
+
+14. Sputtering was measured at about four times earlier predictions (2025).
+    STATUS: VERIFIED. SOURCE: Curry, S. et al., Science Advances (2025), first
+    direct observation of sputtering at Mars. Not shown as a number on screen;
+    it supports the narration's claim that loss is faster than expected.
+
+15. Water lost to space: 110 to 570 m global equivalent layer. Water locked in
+    crustal minerals: 130 to 260 m.
+    STATUS: VERIFIED as a model-based partition.
+    SOURCE: Jakosky, B., Journal of Geophysical Research: Planets (2024),
+    inventory of Martian water sinks.
+
+16. Present hydrogen escape flux is 10^26 to 10^27 atoms per second, which is
+    only 3 to 25 m of global water over 4.5 Gyr.
+    STATUS: VERIFIED. SOURCE: Jakosky 2024 summary of spacecraft measurements.
+    The episode deliberately does NOT put a "kg per second" figure on screen,
+    because that flux converts to grams, not kilograms, per second.
+
+=====================================================================
+E. THE DEUTERIUM FINGERPRINT (S06)
+=====================================================================
+
+17. Martian deuterium-to-hydrogen is about 5 to 10 times Earth's (SMOW) today,
+    and about 2 to 4 times at 4 billion years ago (from Martian meteorites).
+    STATUS: VERIFIED. SOURCE: Scheller et al. 2021 (review of D/H values, 5-10x
+    today; 2-4x at ~4 Gyr from meteorites); Villanueva et al. 2015 for the
+    modern enrichment.
+
+18. The interpretation: light hydrogen escapes preferentially, so the ratio
+    rises over time, and most of the enrichment happened early.
+    STATUS: VERIFIED as the standard interpretation; stated as interpretation,
+    not as a measurement.
+
+=====================================================================
+F. WHAT IS LEFT (S07, card 3)
+=====================================================================
+
+19. The south polar layered deposits are up to about 3.7 km thick, are more
+    than 90% water ice, and cover an area larger than Texas.
+    STATUS: VERIFIED. SOURCE: NASA/JPL Mars polar science pages; SHARAD/MARSIS
+    sounding (the SHARAD cross-section used on screen is PIA09224).
+
+20. Present surface pressure is about 6 mbar, roughly 0.6% of Earth's.
+    STATUS: VERIFIED. SOURCE: NASA Mars Fact Sheet (mean surface pressure
+    6.1 mbar vs Earth 1013 mbar).
+
+21. Buried ice exists at mid-latitudes, shallow enough to be mapped and dug.
+    STATUS: VERIFIED. SOURCE: SWIM project subsurface ice map (PIA26045);
+    NASA/JPL subsurface water-ice mapping programme.
+
+=====================================================================
+G. WHAT IT MEANS (S08, S09, card 4)
+=====================================================================
+
+22. "Mars is freeze-dried, not dry": water persists as ice and as hydrated
+    minerals.
+    STATUS: VERIFIED as a description of the current inventory (Jakosky 2024;
+    Scheller 2021).
+
+23. Wet sedimentary rock is where biosignatures would be preserved; ice is a
+    resource for crews and for propellant.
+    STATUS: VERIFIED as the standard rationale for the Mars 2020 sample
+    campaign and for ISRU planning. No claim of life, present or past.
+
+24. "Mars is still losing water today."
+    STATUS: VERIFIED qualitatively (ongoing hydrogen escape). No rate is spoken,
+    see claim 16.
+
+=====================================================================
+H. CLAIMS DELIBERATELY NOT MADE
+=====================================================================
+- No claim that life has been found, or that a biosignature has been confirmed.
+  The 2024-2025 "potential biosignature" in a Jezero sample is not repeated in
+  this episode at all, to avoid confusion with EP86.
+- No claim that the ancient ocean is proven; it is presented as debated.
+- No date for when Mars "dried out" beyond the published ranges.
+- No number for total water lost in kilograms or cubic kilometres on screen;
+  everything is expressed as a global equivalent layer, which is what the
+  sources actually report.
+- No imagery from Zhurong or other non-NASA/ESA sources, even where the result
+  is cited in this fact sheet.
+
+=====================================================================
+I. SOURCE LIST (as cited in the description)
+=====================================================================
+1. Villanueva et al., Science 348, 218 (2015) — D/H, 87%, 137 m GEL.
+2. Scheller et al., Science 372, 56 (2021) — crustal sequestration, 100-1500 m.
+3. Jakosky, JGR Planets (2024) — partition of water sinks (110-570 m space,
+   130-260 m crust, 20-30 m exchangeable).
+4. Curry et al., Science Advances (2025) — first direct sputtering detection.
+5. Cardarelli et al., Science Advances 12, eadz6095 (2026) — RIMFAX buried
+   delta at Jezero.
+6. NASA release 26-047 (3 June 2026) — MAVEN end of mission.
+7. NASA/JPL Mars Fact Sheet — surface pressure, polar deposits.
+8. NASA/JPL image captions for PIA24622, PIA01921, PIA09396, PIA09224,
+   PIA26045, PIA22329 — geology and instrument context.
+9. Li et al., PNAS (2025) — Zhurong beach deposits (cited, imagery not used).

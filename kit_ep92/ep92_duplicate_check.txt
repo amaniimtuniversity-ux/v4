@@ -1,0 +1,82 @@
+EP92 — DUPLICATE / REPEAT CHECK
+Checked against the full published run (EP37-EP91) before topic lock, and again
+against the finished script before render.
+
+---------------------------------------------------------------------
+1. TOPIC-LEVEL CHECK
+---------------------------------------------------------------------
+Mars has appeared before, but never as the subject of a water-budget episode:
+  EP41 Mars Sample Return — mission architecture, not Mars' climate.
+  EP64 2024 YR4 — asteroid, Mars only as a comparison.
+  EP82 planetary defence — deflection, not Mars science.
+  EP83 Psyche — asteroid mission.
+  EP86 Perseverance — one rock (Cheyava Falls) with a possible biosignature
+     at Jezero. EP92 does not mention that sample, that rock or that
+     interpretation anywhere; it is a planet-scale inventory story.
+  EP90 Voyager 1 — outer solar system.
+No earlier episode covers: the deuterium ratio, atmospheric escape budgets,
+crustal sequestration, Mars' polar ice inventory, or MAVEN's end of mission.
+
+Full excluded list: 37 scramjet, 41 MSR, 43 ISS 25 yrs, 44 Tiangong, 45 DART,
+46 Gaia, 47 CMB, 48 GRB, 49 quasars, 50 Saturn hexagon, 51 'Oumuamua,
+52 Kuiper Belt, 53 Sputnik, 54 Gagarin, 55 N1, 56 Venera, 57 EHT, 58 lensing,
+59 Lagrange, 62 Aryabhata, 63 Gaganyaan, 64 2024 YR4, 65 Brahmagupta,
+66 Chandrayaan-4, 67 Thumba, 68 solar storms, 69 Bharati, 70 Ramanujan,
+71 Europa Clipper, 78 Artemis II, 79 NISAR, 80 Hubble, 81 Artemis slip,
+82 planetary defence, 83 Psyche, 84 Dragonfly/Titan, 85 Bennu, 86 Perseverance,
+87 Roman, 88 Saturn's 293 moons, 89 Rubin, 90 Voyager 1, 91 Moon receding.
+
+Note on adjacency: EP91 (Moon receding) and EP92 (Mars losing water) are both
+"a world is losing something slowly" stories. They are deliberately built
+differently — EP91 is measurement-led (lasers, millimetres), EP92 is
+accounting-led (three sinks, global-layer budgets) — and EP92 avoids the word
+"leaving" in the title and the hook so the two do not look like a series of
+repeats in the feed.
+
+---------------------------------------------------------------------
+2. CLAIM-LEVEL CHECK (no recycled headline numbers)
+---------------------------------------------------------------------
+Not reused from earlier episodes: 4.5-billion-year framing (EP83/EP85),
+121.9 g Bennu sample (EP85), 3.2 Gpixel Rubin (EP89), 24 light-hours Voyager
+(EP90), 3.83 cm/yr Moon (EP91), 356,740 km supermoon (EP91), 600 Myr eclipses
+(EP91).
+EP92's spine is new to the channel: 87% / 137 m, 100-1,500 m, 110-570 m,
+130-260 m, 5-10x D/H, 3.7 km south polar ice, 6 mbar, 85-90 m buried delta,
+MAVEN 2014-2026.
+
+---------------------------------------------------------------------
+3. IMAGE-REUSE CHECK
+---------------------------------------------------------------------
+All 16 plates are new downloads for this episode. Jezero and Mars surface
+imagery also appears in EP86, but no frame is shared: EP86 used the Cheyava
+Falls workspace and the rover at the drill site; EP92 uses HiRISE orbital
+views, the Mont Mercou mudstone, the sample-tube CT scan and the MAVEN
+spacecraft. No plate from EP84-EP91 is reused.
+
+---------------------------------------------------------------------
+4. TITLE / THUMBNAIL CHECK
+---------------------------------------------------------------------
+No earlier title asks a "where did it go" question, and no earlier title uses
+"water", "87" or "ocean". No earlier thumbnail is a type-on-planet-disc with a
+percentage as the largest element; EP91 used a number too ("3.83 CM") but the
+layout, object and colour are different, and the two thumbnails do not share a
+string.
+
+---------------------------------------------------------------------
+5. NARRATION CHECK
+---------------------------------------------------------------------
+Opening ("Mars par pehle samundar tha...") and closing ("Aap Mars se kya
+poochhna chahenge?") are new constructions. The EP91 close used the same
+sentence shape with a different object; no full sentence is repeated from
+EP84-EP91.
+
+---------------------------------------------------------------------
+6. INTERNAL CONSISTENCY
+---------------------------------------------------------------------
+- 100-1,500 m (early water) is always labelled as a range; 137 m is labelled as
+  one estimate, not as the answer.
+- 110-570 m (space) + 130-260 m (crust) + 20-30 m (exchangeable) are shown on
+  separate cards so they are not added together on screen into a total that no
+  source states.
+- "Still losing water today" carries no rate, because the published flux is in
+  atoms per second and converts to grams, not kilograms.

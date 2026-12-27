@@ -1,0 +1,117 @@
+EP92 — CREDITS AND LICENSES
+"Where Did Mars' Water Go?" · Unseen Reality · Episode 92
+
+All imagery is real NASA/ESA data or agency photography. No artist's concepts,
+no CGI, no stock photography, no AI-generated frames. Every plate was pulled
+from the publishing agency's own asset server, checked on a contact sheet, and
+scaled with Lanczos.
+
+---------------------------------------------------------------------
+IMAGES (16 plates downloaded, 15 in the finished cut)
+---------------------------------------------------------------------
+1.  MARS — FULL DISC
+    NASA / ESA / Hubble Space Telescope (WFPC2), Mars near close approach
+    (NASA image GSFC_20171208_Archive_e000332). Public domain.
+    Used for: cold open, the "how much water" beat, data cards 1 and 4, close.
+
+2.  MARS — GLOBAL TOPOGRAPHY MAP
+    NASA / JPL / Mars Orbiter Laser Altimeter (MOLA) colourised topography
+    (PIA02031). Public domain.
+    Used for: the "almost all of it is gone" card, the inventory card, close.
+    NOTE: this plate is a labelled map with a scale bar; it is used as a data
+    figure, and episode text is placed clear of the legend.
+
+3.  MARS — NORTH POLAR CAP, SEASONAL CHANGE
+    NASA / ESA / Hubble Space Telescope, three epochs labelled October 1996,
+    January 1997 and March 1997 (PIA01247). Public domain.
+    DOWNLOADED BUT NOT USED: in the finished cut its burned-in date labels
+    collided with the on-screen data card, so it was replaced by the south
+    polar radar cross-section and the ice-exposing crater. Listed here for
+    completeness because it was part of the reviewed plate set.
+
+4.  MARS — SOUTH POLAR LAYERED DEPOSITS (RADAR CROSS-SECTION)
+    NASA / JPL-Caltech / Italian Space Agency (ASI), SHARAD sounding
+    (PIA09224). Public domain.
+    Used for: the deuterium beat and the 3.7 km ice claim.
+
+5.  MARS — SUBSURFACE WATER-ICE MAP (SWIM)
+    NASA / JPL-Caltech / Planetary Science Institute, Subsurface Water Ice
+    Mapping map (PIA26045). Public domain.
+    Used for: "most of it was shallow", "ice under the ground", data cards.
+
+6.  MARS — ICE-EXPOSING IMPACT CRATER WITH POLYGON TERRAIN
+    NASA / JPL-Caltech / University of Arizona, HiRISE (PIA26044).
+    Public domain. Used for: "exit three: ice".
+
+7.  JEZERO CRATER — DELTA SCARPS ("KODIAK" BUTTE)
+    NASA / JPL-Caltech / University of Arizona, HiRISE (PIA24814).
+    Public domain.
+    NOTE: this frame carries small agency annotation labels (scarp letters and
+    "Perseverance rover"). It is used as a labelled site diagram.
+
+8.  JEZERO — ROVER ROUTE TO THE DELTA
+    NASA / JPL-Caltech / University of Arizona, HiRISE with traverse overlay
+    (PIA24922). Public domain. Used for: "Jezero had a river delta".
+
+9.  MAWRTH VALLIS — PHYLLOSILICATE DEPOSITS
+    NASA / JPL, colour swath over a greyscale mosaic (PIA01921). Public
+    domain. Used for: "the clay is still there".
+    NOTE: mosaic edges are visible inside the frame; the shot is held short and
+    the caption sits over the lower third.
+
+10. KASEI VALLES — FLOOR OF AN OUTFLOW CHANNEL
+    NASA / JPL / Arizona State University, THEMIS (PIA09396). Public domain.
+    Used for: "the flood channels are real".
+
+11. MOUNT MERCOU, GALE CRATER — LAYERED MUDSTONE WITH CLOUDS
+    NASA / JPL-Caltech / MSSS, Curiosity Mastcam (PIA24622). Public domain.
+    Used for: "the layers are sediment", the freeze-dried beat, card 4 inset on
+    the thumbnail.
+
+12. CURIOSITY — SELF-PORTRAIT AT "MARY ANNING"
+    NASA / JPL-Caltech / MSSS (PIA24173). Public domain.
+    Used for: "that matters for the search for life".
+
+13. PERSEVERANCE — SELF-PORTRAIT WITH INGENUITY
+    NASA / JPL-Caltech / MSSS (PIA24542). Public domain.
+    Used for: "and it matters for us", cards 4.
+
+14. SAMPLE TUBE — CT SCAN OF A CORED ROCK
+    NASA / JPL-Caltech (PIA24806). Public domain.
+    Used for: "Perseverance drilled it", "the evidence is in a tube".
+
+15. MAVEN — SPACECRAFT IN THE CLEANROOM
+    NASA / GSFC / Lockheed Martin (PIA14754). Public domain.
+    Used for: the cold-open news beat, "exit one: space", the leak chapter,
+    card 2.
+
+16. MARS — FIRST SUN RAYS SEEN BY CURIOSITY
+    NASA / JPL-Caltech / MSSS, Curiosity Navcam (PIA25739). Public domain.
+    Used for: "exit two: the crust" beat and the drying atmosphere close.
+
+---------------------------------------------------------------------
+MUSIC
+---------------------------------------------------------------------
+Original score generated inside the studio pipeline (synthesised pad in F
+minor, ffmpeg aevalsrc, no third-party samples, no library tracks).
+Royalty-free by construction; no external attribution owed.
+
+---------------------------------------------------------------------
+VOICE
+---------------------------------------------------------------------
+Synthesised Hinglish narration generated in-house for this episode. No
+third-party voice, broadcast audio or sample pack is used.
+
+---------------------------------------------------------------------
+GRAPHICS
+---------------------------------------------------------------------
+All typography, data cards, transitions and motion are original to Unseen
+Reality, built with PIL and ffmpeg in the studio pipeline.
+
+---------------------------------------------------------------------
+DESCRIPTION ATTRIBUTION LINE
+---------------------------------------------------------------------
+"Imagery: NASA, NASA/ESA/Hubble, NASA/JPL-Caltech, NASA/GSFC, NASA/JPL/
+Arizona State University, NASA/JPL-Caltech/MSSS, NASA/JPL-Caltech/ASI and
+NASA/JPL-Caltech/UArizona. Public domain. Music: original score for this
+episode."

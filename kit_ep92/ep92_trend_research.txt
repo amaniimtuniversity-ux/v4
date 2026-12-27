@@ -1,0 +1,87 @@
+EP92 — TREND RESEARCH
+Window: 27 December 2026, 8:24 a.m. EST board refresh.
+Purpose: pick a subject that is live this week and borrow the PATTERN only.
+
+---------------------------------------------------------------------
+1. THE BOARD RIGHT NOW
+---------------------------------------------------------------------
+KreoGrid space Shorts chart (views/hour):
+  36K  If Planets Replaced the Moon
+  22K  How Fast Could You Run on Every Planet?
+   9K  Earth Next to Other Planets
+   8K  Christmas Night Moon Will Shock You
+   6K  Don't Miss The Moon on December 26
+   5K  How the Solar System Really Moves
+   4K  How Long Would It Take to Reach Mercury?
+   4K  Temperature on Each Planet
+   3K  How Long Does Sound Take to Travel Across the Solar System
+   2K  Mars: I Once Had Rivers          <-- this episode's lane
+   2K  What If We Put Solar Panels in Space?
+   2K  SPEED OF MILKY WAY
+   1K  THE MOON IS LEAVING US!
+
+Two live patterns:
+  (a) one familiar object, one unexpected number as the hook;
+  (b) "it used to be different" — past-state reveals (Mars had rivers, the Moon
+      was closer, Earth next to other planets).
+
+---------------------------------------------------------------------
+2. WHY THIS TOPIC
+---------------------------------------------------------------------
+Picked: WHERE DID MARS' WATER GO — the disappearance, not the rover.
+("Mars: I Once Had Rivers" is the trend entry that pulled us in; EP91 already
+used the "object + number" hook with the Moon, so this episode takes the
+past-state hook instead.)
+
+Reasons:
+- It is on the board this week, and Mars is a permanent search magnet.
+- The question has a real, sourced answer with three parts (space, crust, ice),
+  so the video can end on a resolution rather than a tease.
+- 2026 gave it two hard news pegs: MAVEN was declared dead on 3 June 2026 —
+  the spacecraft that measured the leak — and the RIMFAX buried-delta paper
+  landed on 18 March 2026. Both are recent enough to feel like news.
+- No earlier episode covers Mars' water inventory. EP86 was about one rock with
+  a possible biosignature in Jezero; this episode is about the planet's water
+  budget and never mentions that sample.
+
+Rejected:
+- "If Planets Replaced the Moon" — biggest number on the board, but it is a
+  hypothetical that requires CGI, which our imagery rule forbids.
+- Christmas Moon recap Shorts — dying by 28 December, and EP91 just covered the
+  Moon.
+- "How the Solar System Really Moves" — strong, held for a future episode
+  (needs a barycentre build that is mostly graphics).
+- Space solar power — trending, but the imagery is almost entirely artist's
+  concepts.
+
+---------------------------------------------------------------------
+3. WHAT WE COPIED (pattern only)
+---------------------------------------------------------------------
+- Cold open on the number and the loss ("87%"), spoken inside eight seconds.
+- Four data-card reels at roughly 2/4/6/8 minutes, three numbers each, no
+  narration: retention resets.
+- One claim per card, each under about nine seconds on screen.
+- A hard turn at half time: from "there was water" to "here is the leak".
+- A news beat dropped in early (MAVEN's death) to date-stamp the episode.
+- Close on a question, no sign-off.
+
+Not copied: no script lines, no re-uploads, no borrowed thumbnails, no
+channel-specific formatting.
+
+---------------------------------------------------------------------
+4. ANGLE / DIFFERENTIATOR
+---------------------------------------------------------------------
+Most Mars-water content stops at "scientists think there was an ocean". This
+episode goes to the accounting: how much left, where it went, what is left
+today, and why a planet that is still leaking looks dry only because we are
+watching it in a single frame of a four-billion-year process.
+
+---------------------------------------------------------------------
+5. TITLE / THUMBNAIL DECISION
+---------------------------------------------------------------------
+Title: "Where Did Mars' Water Go? 87% of It Is Not on the Surface"
+Thumbnail: full Mars disc, "87% / OF ITS" in heavy type with "WATER IS GONE"
+under it, and a real Curiosity frame of layered mudstone labelled
+"RIVER MUD, NOW ROCK".
+Rationale: number-first text (the winning pattern), no face (we have no
+presenter), one inset that shows evidence rather than drama.
