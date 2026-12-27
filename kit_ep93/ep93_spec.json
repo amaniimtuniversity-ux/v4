@@ -1,0 +1,767 @@
+{
+ "ep": 93,
+ "title": "The Sun Does Not Stay Still",
+ "tagline": "Jupiter pulls it, the galaxy carries it, and you are riding along",
+ "cta": "Which number surprised you? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep93",
+ "music": "/home/user/.cache/ep93/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep93_sun_does_not_stay_still.mp4",
+ "short_prefix": "/home/user/ep93_short",
+ "short_chapters": [
+  "S00",
+  "S04",
+  "S07"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep93/audio/S00.mp3",
+   "title": "The Sun Is Moving",
+   "sub": "And you have never felt it",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_venus.jpg",
+     "caption": "THE SUN IS MOVING.",
+     "credit": "NASA/SDO",
+     "note": "Not just spinning. The whole star is being pulled around.",
+     "stat": [
+      "moving",
+      "right now"
+     ],
+     "dim": null,
+     "kicker": "THE SUN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/jupiter_marble.jpg",
+     "caption": "MOSTLY BY JUPITER.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "One planet, 318 Earth masses, dragging the Sun in a small circle.",
+     "stat": [
+      "318",
+      "Earth masses"
+     ],
+     "dim": null,
+     "kicker": "THE SUN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_eclipse.jpg",
+     "caption": "THE PULL IS SO STRONG THE CENTRE OF THE ORBIT IS OUTSIDE THE SUN.",
+     "credit": "NASA/SDO",
+     "note": "The point the Sun orbits sits above its own surface.",
+     "stat": [
+      "barycentre",
+      "outside"
+     ],
+     "dim": null,
+     "kicker": "THE SUN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "AND EVERYTHING YOU KNOW IS RIDING ALONG.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "The Earth is not standing still either. Nothing here is.",
+     "stat": [
+      "nothing",
+      "is still"
+     ],
+     "dim": null,
+     "kicker": "THE SUN · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep93/audio/S01.mp3",
+   "title": "One Planet Does Most of It",
+   "sub": "Jupiter, mostly",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/jupiter_marble.jpg",
+     "caption": "JUPITER IS 2.5 TIMES THE REST OF THE PLANETS COMBINED.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "Every other planet together is about 129 Earth masses. Jupiter alone is 318.",
+     "stat": [
+      "2.5x",
+      "all the rest"
+     ],
+     "dim": null,
+     "kicker": "01 · THE TUG",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/saturn.jpg",
+     "caption": "SATURN IS THE SECOND-LARGEST, AND STILL SMALL.",
+     "credit": "NASA/JPL-Caltech/SSI",
+     "note": "95 Earth masses. It pulls the Sun, but far less.",
+     "stat": [
+      "95",
+      "Earth masses"
+     ],
+     "dim": null,
+     "kicker": "01 · THE TUG",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_venus.jpg",
+     "caption": "THE SUN HOLDS 99.86% OF THE MASS.",
+     "credit": "NASA/SDO",
+     "note": "And that remaining 0.14% is enough to make it wobble.",
+     "stat": [
+      "99.86%",
+      "of the mass"
+     ],
+     "dim": null,
+     "kicker": "01 · THE TUG",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/.cache/ep93/audio/S02.mp3",
+   "title": "Both Orbit a Point",
+   "sub": "A barycentre, not a planet",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/mercury.jpg",
+     "caption": "NO PLANET ORBITS A PLANET.",
+     "credit": "NASA/JHUAPL/Carnegie",
+     "note": "Two bodies orbit the point where they balance. That point is the barycentre.",
+     "stat": [
+      "barycentre",
+      "not a planet"
+     ],
+     "dim": null,
+     "kicker": "02 · THE POINT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "EARTH AND MOON SHARE ONE, INSIDE THE EARTH.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "It sits about 4,671 km from Earth's centre, well under the 6,371 km surface.",
+     "stat": [
+      "4,671 km",
+      "from centre"
+     ],
+     "dim": null,
+     "kicker": "02 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/neptune.jpg",
+     "caption": "THE SUN AND JUPITER SHARE ONE OUTSIDE THE SUN.",
+     "credit": "NASA/JPL",
+     "note": "About 743,000 km from the Sun's centre, past its 696,000 km radius.",
+     "stat": [
+      "743,000 km",
+      "vs 696,000"
+     ],
+     "dim": null,
+     "kicker": "02 · THE POINT",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/.cache/ep93/audio/S03.mp3",
+   "title": "The Wobble Finds Worlds",
+   "sub": "Radial velocity",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_core.jpg",
+     "caption": "THAT WOBBLE IS HOW WE FIND OTHER PLANETS.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "A star moves toward us, then away. Its light shifts, and we measure it.",
+     "stat": [
+      "wobble",
+      "detection"
+     ],
+     "dim": null,
+     "kicker": "03 · THE METHOD",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_strip.jpg",
+     "caption": "THE SUN WOBBLES AT ABOUT 12.5 METRES PER SECOND.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "Jupiter's doing. A fast walk, measured across 149 million kilometres.",
+     "stat": [
+      "12.5 m/s",
+      "from Jupiter"
+     ],
+     "dim": null,
+     "kicker": "03 · THE METHOD",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/pale_blue_dot.jpg",
+     "caption": "THE SAME TRICK FOUND 51 PEGASI b IN 1995.",
+     "credit": "NASA/JPL-Caltech/SSI",
+     "note": "The first planet around a Sun-like star, found from a stellar wobble.",
+     "stat": [
+      "1995",
+      "first exoplanet"
+     ],
+     "dim": null,
+     "kicker": "03 · THE METHOD",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/.cache/ep93/audio/X1.mp3",
+   "title": "The Numbers",
+   "sub": "Four numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_venus.jpg",
+     "caption": "12.5 m/s.",
+     "credit": "NASA/SDO",
+     "note": "The Sun's reflex motion from Jupiter.",
+     "stat": [
+      "12.5 m/s",
+      "wobble"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/jupiter_marble.jpg",
+     "caption": "318.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "Jupiter, in Earth masses.",
+     "stat": [
+      "318",
+      "Earth masses"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "4,671 km.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "Where the Earth-Moon barycentre sits.",
+     "stat": [
+      "4,671 km",
+      "from centre"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/.cache/ep93/audio/S04.mp3",
+   "title": "The Bigger Motion",
+   "sub": "230 km/s around the galaxy",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_strip.jpg",
+     "caption": "AND ALL OF THAT IS THE SMALL MOTION.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "The Sun orbits the centre of the Milky Way at about 230 km/s.",
+     "stat": [
+      "230 km/s",
+      "around the galaxy"
+     ],
+     "dim": null,
+     "kicker": "04 · THE BIG MOTION",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_core.jpg",
+     "caption": "ONE ORBIT TAKES 225 TO 250 MILLION YEARS.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "The Sun has completed roughly 20 laps since it formed.",
+     "stat": [
+      "~20",
+      "laps so far"
+     ],
+     "dim": null,
+     "kicker": "04 · THE BIG MOTION",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "EARTH IS STILL DOING 29.8 KM/S ON ITS OWN.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "Its orbit adds to the Sun's motion, forward half the year, back half.",
+     "stat": [
+      "29.8 km/s",
+      "plus or minus"
+     ],
+     "dim": null,
+     "kicker": "04 · THE BIG MOTION",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 7,
+   "audio": "/home/user/.cache/ep93/audio/X2.mp3",
+   "title": "The Numbers",
+   "sub": "Four numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_strip.jpg",
+     "caption": "230 km/s.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "The Sun's speed around the galaxy.",
+     "stat": [
+      "230 km/s",
+      "galactic orbit"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_core.jpg",
+     "caption": "225-250 Myr.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "One galactic year.",
+     "stat": [
+      "225-250",
+      "Myr"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "29.8 km/s.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "Earth's orbital speed.",
+     "stat": [
+      "29.8 km/s",
+      "Earth"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 8,
+   "audio": "/home/user/.cache/ep93/audio/S05.mp3",
+   "title": "Our Address",
+   "sub": "26,000 light-years out",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_strip.jpg",
+     "caption": "WE LIVE 26,000 LIGHT-YEARS FROM THE CENTRE.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "In the Orion Arm, about halfway out, on a quiet stretch of the disc.",
+     "stat": [
+      "26,000 ly",
+      "from centre"
+     ],
+     "dim": null,
+     "kicker": "05 · OUR ADDRESS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_core.jpg",
+     "caption": "THE GALACTIC CENTRE IS 26,000 YEARS AWAY IN LIGHT.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "What we see there is the past, and it is packed with stars.",
+     "stat": [
+      "look back",
+      "26,000 yr"
+     ],
+     "dim": null,
+     "kicker": "05 · OUR ADDRESS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/pale_blue_dot.jpg",
+     "caption": "ALL OF IT IS INSIDE ONE PIXEL.",
+     "credit": "NASA/JPL-Caltech/SSI",
+     "note": "Cassini, from 1.4 billion km, caught Earth as a dot under Saturn's rings.",
+     "stat": [
+      "one",
+      "pixel"
+     ],
+     "dim": null,
+     "kicker": "05 · OUR ADDRESS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/.cache/ep93/audio/S06.mp3",
+   "title": "Why It Matters",
+   "sub": "Stability, and where to look",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_venus.jpg",
+     "caption": "THE MOTION IS WHY THE SOLAR SYSTEM IS STABLE.",
+     "credit": "NASA/SDO",
+     "note": "Orbits keep their shape because everything shares the same balance point.",
+     "stat": [
+      "stable",
+      "orbits"
+     ],
+     "dim": null,
+     "kicker": "06 · WHY IT MATTERS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/city_iss.jpg",
+     "caption": "IT IS ALSO WHY OUR CLIMATE HAS BEEN BORING.",
+     "credit": "NASA/ISS",
+     "note": "No close passes to other stars for billions of years.",
+     "stat": [
+      "no close",
+      "encounters"
+     ],
+     "dim": null,
+     "kicker": "06 · WHY IT MATTERS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/mercury.jpg",
+     "caption": "AND IT SETS WHERE WE LOOK FOR OTHER EARTHS.",
+     "credit": "NASA/JHUAPL/Carnegie",
+     "note": "A wobbling star is the cheapest way to find a planet we cannot see.",
+     "stat": [
+      "wobble",
+      "as a tool"
+     ],
+     "dim": null,
+     "kicker": "06 · WHY IT MATTERS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/.cache/ep93/audio/S07.mp3",
+   "title": "The Animation Is Wrong",
+   "sub": "The vortex is a myth",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/jupiter2.jpg",
+     "caption": "THE VIRAL \"SOLAR SYSTEM VORTEX\" IS WRONG.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "The famous spiral animation of planets trailing the Sun is not real.",
+     "stat": [
+      "viral",
+      "and wrong"
+     ],
+     "dim": null,
+     "kicker": "07 · THE MYTH",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/saturn.jpg",
+     "caption": "PLANETS DO NOT TRAIL BEHIND THE SUN.",
+     "credit": "NASA/JPL-Caltech/SSI",
+     "note": "They orbit almost in the same plane, and the Sun moves through it.",
+     "stat": [
+      "same",
+      "plane"
+     ],
+     "dim": null,
+     "kicker": "07 · THE MYTH",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/pale_blue_dot.jpg",
+     "caption": "THE REAL PATH IS A WOBBLY LINE, NOT A COMET TAIL.",
+     "credit": "NASA/JPL-Caltech/SSI",
+     "note": "No spiral. Just orbits, and a star being tugged by its own planets.",
+     "stat": [
+      "no",
+      "spiral"
+     ],
+     "dim": null,
+     "kicker": "07 · THE MYTH",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/.cache/ep93/audio/X3.mp3",
+   "title": "The Numbers",
+   "sub": "Four numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_eclipse.jpg",
+     "caption": "99.86%.",
+     "credit": "NASA/SDO",
+     "note": "The Sun's share of the system's mass.",
+     "stat": [
+      "99.86%",
+      "mass"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/neptune.jpg",
+     "caption": "743,000 km.",
+     "credit": "NASA/JPL",
+     "note": "Sun-Jupiter barycentre from the Sun's centre.",
+     "stat": [
+      "743,000 km",
+      "barycentre"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/jupiter_marble.jpg",
+     "caption": "2.5x.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "Jupiter vs every other planet combined.",
+     "stat": [
+      "2.5x",
+      "Jupiter"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep93/audio/S08.mp3",
+   "title": "You Are Moving",
+   "sub": "Three motions at once",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "RIGHT NOW YOU ARE MOVING AT ABOUT 230 KM/S.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "Around the galaxy, carried by the Sun.",
+     "stat": [
+      "230 km/s",
+      "you"
+     ],
+     "dim": null,
+     "kicker": "08 · YOU",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/city_iss.jpg",
+     "caption": "PLUS 30 KM/S AROUND THE SUN, PLUS 465 M/S SPINNING.",
+     "credit": "NASA/ISS",
+     "note": "At the equator, Earth's rotation adds another 465 metres per second.",
+     "stat": [
+      "+30 km/s",
+      "+465 m/s"
+     ],
+     "dim": null,
+     "kicker": "08 · YOU",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/venus.jpg",
+     "caption": "AND YOU FEEL NONE OF IT.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Because everything around you is moving the same way.",
+     "stat": [
+      "no",
+      "sensation"
+     ],
+     "dim": null,
+     "kicker": "08 · YOU",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/.cache/ep93/audio/X4.mp3",
+   "title": "The Numbers",
+   "sub": "Four numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/earth.jpg",
+     "caption": "230 km/s.",
+     "credit": "NASA/NOAA/GSFC",
+     "note": "Your galactic speed, roughly.",
+     "stat": [
+      "230 km/s",
+      "you"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/venus.jpg",
+     "caption": "29.8 km/s.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Your orbital speed around the Sun.",
+     "stat": [
+      "29.8 km/s",
+      "orbit"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/sun_venus.jpg",
+     "caption": "12.5 m/s.",
+     "credit": "NASA/SDO",
+     "note": "The Sun's wobble under your feet.",
+     "stat": [
+      "12.5 m/s",
+      "Sun"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep93/audio/S09.mp3",
+   "title": "Look Again",
+   "sub": "The sky is a snapshot",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/galaxy_strip.jpg",
+     "caption": "EVERY PHOTO OF THE SKY IS A SNAPSHOT.",
+     "credit": "NASA/JPL-Caltech/Spitzer",
+     "note": "We are moving, and so is everything we photograph.",
+     "stat": [
+      "moving",
+      "frame"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/pale_blue_dot.jpg",
+     "caption": "THAT IS THE POINT.",
+     "credit": "NASA/JPL-Caltech/SSI",
+     "note": "Our whole world, carried around a galaxy at 230 km/s.",
+     "stat": [
+      "230 km/s",
+      "one dot"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/prom.jpg",
+     "caption": "AND THE ENGINE IS THE SUN.",
+     "credit": "NASA/SDO",
+     "note": "Still burning, still pulling, still moving.",
+     "stat": [
+      "still",
+      "moving"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep93/plate/city_iss.jpg",
+     "caption": "WHAT WOULD YOU ASK AN ASTRONOMER?",
+     "credit": "NASA/ISS",
+     "note": "Tell us below, and say which number surprised you.",
+     "stat": [
+      "your",
+      "question"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+EP93 — TREND RESEARCH
+Window: 27 December 2026, 9:45 a.m. EST board refresh.
+Purpose: pick a live subject and borrow the PATTERN only.
+
+---------------------------------------------------------------------
+1. THE BOARD
+---------------------------------------------------------------------
+KreoGrid space Shorts chart (views/hour):
+  36K  If Planets Replaced the Moon
+  22K  How Fast Could You Run on Every Planet?
+   9K  Earth Next to Other Planets
+   8K  Christmas Night Moon Will Shock You
+   6K  Don't Miss The Moon on December 26
+   5K  2027 Full Moon Calendar
+   5K  How the Solar System Really Moves          <-- this episode's lane
+   4K  How Long Would It Take to Reach Mercury?
+   4K  Temperature on Each Planet
+   4K  2027 is almost here
+   3K  Last Meteor Shower of 2026
+   3K  How Long Does Sound Take to Travel Across the Solar System
+   2K  Biggest Supermoon of 2026
+   2K  What If We Put Solar Panels in Space?
+   2K  Mars: I Once Had Rivers
+   2K  HOW THE UNIVERSE WILL END
+   2K  SPEED OF MILKY WAY                       <-- same family
+   1K  The Moon Is MUCH Closer This Christmas
+   1K  What Happens If You Take Off Your Socks in Space?
+   1K  THE MOON IS LEAVING US
+
+Three live patterns this week:
+  (a) scale: one object next to another, "wait for it";
+  (b) motion: how fast / how long / how far — numbers about movement;
+  (c) past-state: it used to be different.
+
+---------------------------------------------------------------------
+2. WHAT WE PICKED, AND WHAT WE REJECTED
+---------------------------------------------------------------------
+PICKED: THE SUN DOES NOT STAY STILL — the barycentre, the Sun's 12.5 m/s
+wobble, and the 230 km/s orbit of the galaxy.
+
+Why:
+- It sits in the (b) motion pattern, which is where two entries on the board
+  already are ("How the Solar System Really Moves", "SPEED OF MILKY WAY").
+- The hook is counterintuitive but simple: the Sun is not the centre, and it
+  does not stand still.
+- It is 100% real imagery — Sun, planets, Milky Way, the pale blue dot. No
+  artist's concepts are needed, which matters because the biggest story of the
+  week (IMAP's heliosphere results) could not be told without NASA's
+  conceptual renders.
+
+REJECTED this round:
+- IMAP's filament at the heliosphere edge (8 Dec 2026). Genuinely the biggest
+  science story of the month and it was my first choice, but every image of
+  the heliosphere boundary in NASA's own release is captioned "artist's
+  concept" or "data visualisation". Under our imagery rule that is out. Held
+  for a possible future episode built around the ENA sky maps only, if the
+  owner wants to relax the rule for instrument data maps.
+- "If Planets Replaced the Moon" — the top entry, but it is a hypothetical
+  that requires compositing.
+- "How Fast Could You Run on Every Planet" — the runner-up trend, but the
+  physics of running speed is biomechanics, not gravity alone; the honest
+  version is a caveat-heavy explainer that would sag in the middle.
+- Moon-calendar and Christmas-Moon shorts — dead by 28-29 December, and EP91
+  just covered the Moon.
+
+---------------------------------------------------------------------
+3. WHAT WE COPIED (pattern only)
+---------------------------------------------------------------------
+- Cold open on the counterintuitive claim, no greeting, first card inside
+  eight seconds.
+- Four data-card reels at roughly 2/4/6/8 minutes as retention resets.
+- A myth-correction beat in the last third ("the vortex animation is wrong"),
+  which is a strong comment driver and is honest.
+- Closing question to the audience instead of a summary.
+
+Not copied: no script lines, no re-uploads, no borrowed thumbnails or edits.
+
+---------------------------------------------------------------------
+4. ANGLE / DIFFERENTIATOR
+---------------------------------------------------------------------
+Most "how the solar system moves" content is a single animation with no
+numbers. This episode is measurement-led: the mass ratio, the barycentre
+distances, the 12.5 m/s wobble, the galactic year — and it explicitly corrects
+the viral spiral, which most channels repeat rather than fix.
+
+---------------------------------------------------------------------
+5. TITLE / THUMBNAIL DECISION
+---------------------------------------------------------------------
+Title: "The Sun Does Not Stay Still — 230 km/s, and You Feel Nothing"
+Thumbnail: SDO Sun with the 2012 Venus transit in frame, "230 / KM/S" in heavy
+type, "AND YOU FEEL NOTHING" underneath, plus the real Cassini pale-blue-dot
+frame labelled "OUR WHOLE WORLD: ONE PIXEL".

@@ -1,0 +1,101 @@
+EP93 — CREDITS AND LICENSES
+"The Sun Does Not Stay Still" · Unseen Reality · Episode 93
+
+All imagery is real NASA instrument data or NASA photography. No artist's
+concepts, no simulations, no CGI, no stock imagery. (This episode deliberately
+avoids the heliosphere-style "conceptual image" products that NASA also
+publishes — everything on screen is a photograph or a real instrument image.)
+
+---------------------------------------------------------------------
+IMAGES (15 plates)
+---------------------------------------------------------------------
+1.  SUN — VENUS TRANSIT, 171 ANGSTROM
+    NASA / Solar Dynamics Laboratory (SDO/AIA), 5-6 June 2012 transit
+    (GSFC_20171208_Archive_e001732). Public domain.
+    Used for: cold open, "the Sun holds 99.86%", cards 1 and 4, thumbnail
+    background.
+
+2.  SUN — PARTIAL ECLIPSE FROM SDO
+    NASA / SDO (GSFC_20171208_Archive_e000010). Public domain.
+    Used for: "the centre of the orbit is outside the Sun", card 3.
+
+3.  SOLAR PROMINENCE / CHROMOSPHERE CLOSE-UP
+    NASA / SDO (PIA21650). Public domain.
+    Used for: the closing beat ("the engine is the Sun").
+    NOTE: upscaled 2.56x from 1500 px; used as a texture under a caption.
+
+4.  EARTH — BLUE MARBLE 2012
+    NASA / NOAA / Goddard Space Flight Center, Suomi NPP VIIRS composite
+    (GSFC_20171208_Archive_e001386). Public domain.
+    Used for: "everything you know is riding along", the barycentre beat,
+    "you are moving", card 4.
+    NOTE: this is a multi-pass composite of real satellite data, not a
+    painting; the episode uses it as Earth imagery, never as a view from a
+    spacecraft at a single moment.
+
+5.  CITY LIGHTS AT NIGHT FROM THE ISS
+    NASA / ISS Expedition 40 crew photograph (iss040e091208). Public domain.
+    Used for: "our climate has been boring", "you feel none of it",
+    the closing question.
+
+6.  JUPITER — JUNO CRESCENT
+    NASA / JPL-Caltech / SwRI / MSSS (PIA25013). Public domain.
+    Used for: "Jupiter's pull" beat.
+
+7.  JUPITER MARBLE — FULL GLOBE WITH GREAT RED SPOT
+    NASA / JPL-Caltech / SwRI / MSSS, Juno (PIA22946). Public domain.
+    Used for: cold open, "2.5 times the rest", cards 1 and 3, thumbnail
+    companion frame.
+
+8.  JUPITER — DARK SIDE
+    NASA / JPL-Caltech / SwRI / MSSS, Juno (PIA25016). Public domain.
+    Used for: the vortex-myth beat.
+
+9.  SATURN — FULL PORTRAIT
+    NASA / JPL-Caltech / Space Science Institute, Cassini (PIA06193).
+    Public domain. Used for: "Saturn is second-largest", the myth beat.
+
+10. NEPTUNE — VOYAGER 2
+    NASA / JPL, Voyager 2 (PIA01492). Public domain.
+    Used for: the barycentre beat, card 3.
+
+11. MERCURY — GLOBAL MOSAIC
+    NASA / Johns Hopkins APL / Carnegie Institution of Washington, MESSENGER
+    (PIA19419). Public domain.
+    Used for: "no planet orbits a planet", "it sets where we look".
+
+12. VENUS — MARINER 10
+    NASA / JPL-Caltech, Mariner 10 (PIA23791). Public domain.
+    Used for: "you feel none of it", card 4.
+
+13. MILKY WAY CORE — SPITZER
+    NASA / JPL-Caltech, Spitzer Space Telescope (PIA03654). Public domain.
+    Used for: the wobble method, "one lap takes 225-250 Myr", cards 2.
+
+14. MILKY WAY PLANE — SPITZER
+    NASA / JPL-Caltech, Spitzer (PIA10749). Public domain.
+    Used for: the big motion, our address, the closing.
+
+15. PALE BLUE DOT — "THE DAY THE EARTH SMILED"
+    NASA / JPL-Caltech / Space Science Institute, Cassini (PIA17172).
+    Public domain.
+    Used for: 51 Pegasi b beat, "one pixel", the myth correction, the close.
+
+---------------------------------------------------------------------
+MUSIC
+---------------------------------------------------------------------
+Original score generated inside the studio pipeline (synthesised pad in
+G minor, ffmpeg aevalsrc; no third-party samples or library tracks).
+
+---------------------------------------------------------------------
+VOICE
+---------------------------------------------------------------------
+Synthesised Hinglish narration generated in-house for this episode.
+
+---------------------------------------------------------------------
+DESCRIPTION ATTRIBUTION LINE
+---------------------------------------------------------------------
+"Imagery: NASA/SDO, NASA/NOAA/GSFC, NASA/JPL-Caltech/SwRI/MSSS, NASA/JPL-
+Caltech/SSI, NASA/JPL, NASA/JHUAPL/Carnegie, NASA/JPL-Caltech/Spitzer and
+ISS Expedition 40 crew photography. Public domain. Music: original score for
+this episode."

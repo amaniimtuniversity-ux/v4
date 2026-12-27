@@ -9,6 +9,7 @@ narration file, spec JSON, QC sheet).
 
 | Episode | Subject | Tag |
 |---|---|---|
+| 93 | The Sun Does Not Stay Still | `ep93` |
 | 92 | Where Did Mars' Water Go? | `ep92` |
 
 Previous episodes (37-91) are archived in the `v3` repository.

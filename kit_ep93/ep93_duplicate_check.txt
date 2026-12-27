@@ -1,0 +1,74 @@
+EP93 — DUPLICATE / REPEAT CHECK
+Checked against the full published run (EP37-EP92) before topic lock, and
+again against the finished script before render.
+
+---------------------------------------------------------------------
+1. TOPIC-LEVEL CHECK
+---------------------------------------------------------------------
+The Sun has appeared often, but never as the subject of a motion/barycentre
+episode:
+  EP46 Gaia — the mission and the galactic map, not the Sun's orbit.
+  EP47 CMB — cosmic microwave background, different reference frame.
+  EP59 Lagrange points — gravitational stability, not the barycentre.
+  EP68 solar storms — space weather, not solar motion.
+  EP72 held, EP80 Hubble, EP89 Rubin — other instruments.
+Nearest neighbour: EP91 (the Moon is receding) and EP92 (Mars is losing water)
+are both "change over time" stories; EP93 is geometric motion, and none of its
+numbers (12.5 m/s, 743,000 km, 230 km/s, 4,671 km) appear in either.
+
+Full excluded list: 37 scramjet, 41 MSR, 43 ISS 25 yrs, 44 Tiangong, 45 DART,
+46 Gaia, 47 CMB, 48 GRB, 49 quasars, 50 Saturn hexagon, 51 'Oumuamua,
+52 Kuiper Belt, 53 Sputnik, 54 Gagarin, 55 N1, 56 Venera, 57 EHT, 58 lensing,
+59 Lagrange, 62 Aryabhata, 63 Gaganyaan, 64 2024 YR4, 65 Brahmagupta,
+66 Chandrayaan-4, 67 Thumba, 68 solar storms, 69 Bharati, 70 Ramanujan,
+71 Europa Clipper, 78 Artemis II, 79 NISAR, 80 Hubble, 81 Artemis slip,
+82 planetary defence, 83 Psyche, 84 Dragonfly/Titan, 85 Bennu, 86 Perseverance,
+87 Roman, 88 Saturn's 293 moons, 89 Rubin, 90 Voyager 1, 91 Moon receding,
+92 Mars water.
+
+---------------------------------------------------------------------
+2. CLAIM-LEVEL CHECK
+---------------------------------------------------------------------
+New to the channel: 12.5 m/s reflex motion, 743,000 km barycentre, 4,671 km
+Earth-Moon barycentre, 99.86%, 2.5x Jupiter vs the rest, 230 km/s galactic
+speed, 225-250 Myr galactic year, ~20 orbits, 26,000 ly.
+No number is carried over from EP84-EP92.
+
+---------------------------------------------------------------------
+3. IMAGE-REUSE CHECK
+---------------------------------------------------------------------
+All 15 plates are new downloads for this episode. Three subjects overlap with
+earlier episodes and are used differently:
+  - Saturn: EP88 used moons and ringscapes; EP93 uses the Cassini full
+    portrait (PIA06193), which has not appeared before.
+  - Pale blue dot: EP90 used the Voyager 1 frame; EP93 uses the Cassini 2013
+    "Day the Earth Smiled" frame (PIA17172), a different image from a
+    different spacecraft.
+  - Earth: EP91/EP92 did not use Blue Marble 2012 (EP92 used Mars imagery).
+No file is reused from EP84-EP92.
+
+---------------------------------------------------------------------
+4. TITLE / THUMBNAIL CHECK
+---------------------------------------------------------------------
+No earlier title uses "stay still", "230", "km/s" or "barycentre". No earlier
+thumbnail uses the Sun as the background plate; EP91 and EP92 both used a
+number as the largest element, but the objects, colours and strings differ.
+
+---------------------------------------------------------------------
+5. NARRATION CHECK
+---------------------------------------------------------------------
+Opening ("Sooraj khada nahi hai...") and closing ("Aap kis number par ruke?")
+are new. The closing question is a different construction from EP91's ("kya
+poochhna chahenge") and EP92's ("kya poochhna chahenge"), even though it is
+still a question.
+
+---------------------------------------------------------------------
+6. INTERNAL CONSISTENCY
+---------------------------------------------------------------------
+- Barycentre distances are always given from the body's CENTRE, and the radius
+  of that body is always shown on the same card (743,000 vs 696,000 km;
+  4,671 vs 6,371 km) so nothing is ambiguous.
+- Galactic values are ranges (220-250 km/s; 225-250 Myr) except the rounded
+  "about 230 km/s" used in speech.
+- The "20 orbits" figure is labelled as derived on screen (from 4.6 Gyr and a
+  ~230 Myr galactic year) and the arithmetic is in the fact sheet.

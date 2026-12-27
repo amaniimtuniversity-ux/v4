@@ -1,0 +1,150 @@
+EP93 — FACT CHECK AND SOURCES
+"The Sun Does Not Stay Still"
+Unseen Reality · Episode 93 · master 4K UHD
+
+Every number spoken or shown, with its source. Derived arithmetic is marked
+DERIVED and the inputs are given.
+
+=====================================================================
+A. MASS AND THE TUG (S01, card 3)
+=====================================================================
+
+1. Jupiter is 317.8 Earth masses; every other planet combined is about 128.8
+   Earth masses, so Jupiter is about 2.5 times all of them together.
+   STATUS: VERIFIED (values) + DERIVED (ratio).
+   SOURCE: NASA Planetary Fact Sheet (mass ratios, Earth = 1).
+   0.055 + 0.815 + 1.000 + 0.107 + 95.16 + 14.54 + 17.15 = 128.83.
+   317.8 / 128.83 = 2.47.
+
+2. Saturn is 95 Earth masses.
+   STATUS: VERIFIED. SOURCE: NASA Planetary Fact Sheet (95.16).
+
+3. The Sun holds 99.86% of the mass of the solar system.
+   STATUS: VERIFIED. SOURCE: NASA solar system overview / NASA Sun fact sheet.
+
+=====================================================================
+B. THE BARYCENTRE (S02)
+=====================================================================
+
+4. Two bodies orbit their common centre of mass; the Earth–Moon barycentre
+   lies about 4,671 km from Earth's centre, inside the Earth (radius 6,371 km).
+   STATUS: VERIFIED. SOURCE: NASA Moon fact sheet (Earth–Moon barycentre at
+   4,671 km from Earth's centre); Earth equatorial radius 6,378 km (mean
+   6,371 km).
+
+5. The Sun–Jupiter barycentre lies about 743,000 km from the Sun's centre,
+   outside the Sun's surface (radius about 696,000 km).
+   STATUS: DERIVED from published inputs, and consistent with the standard
+   statement that the Sun–Jupiter barycentre is just outside the Sun.
+   DERIVATION: a_J = 778.5 million km; m_J / (M_sun + m_J) = 0.0009548;
+   r = 778.5e6 x 0.0009548 / 1.0009548 = 7.43e5 km. Sun radius 695,700 km.
+   NOTE: the episode says "about 743,000 km" and shows both numbers on the
+   same card so the comparison is visible.
+
+6. No planet orbits a planet; the episode's phrasing is "no planet orbits a
+   planet", which is the standard two-body description.
+   STATUS: VERIFIED as physics.
+
+=====================================================================
+C. THE WOBBLE (S03, card 1)
+=====================================================================
+
+7. Jupiter's pull gives the Sun a reflex velocity of about 12.5 m/s.
+   STATUS: VERIFIED (standard value used throughout the radial-velocity
+   literature; the Sun's motion induced by Jupiter is ~12.5 m/s, by Saturn
+   ~2.7 m/s).
+   SOURCE: exoplanet radial-velocity review literature and NASA/JPL
+   "wobble" explainers.
+
+8. The first planet found around a Sun-like star, 51 Pegasi b, was announced
+   in 1995 by Michel Mayor and Didier Queloz, using radial velocity.
+   STATUS: VERIFIED. SOURCE: Mayor & Queloz, Nature 378, 355 (1995); Nobel
+   Prize in Physics 2019 citation.
+
+9. Radial velocity works because the star's light shifts as it moves toward
+   and away from us (Doppler).
+   STATUS: VERIFIED as method.
+
+=====================================================================
+D. THE GALACTIC MOTION (S04, S05, cards 2 and 4)
+=====================================================================
+
+10. The Sun orbits the centre of the Milky Way at roughly 230 km/s
+    (published values span about 220-250 km/s depending on the adopted
+    distance to the galactic centre).
+    STATUS: VERIFIED as a range; the episode says "about 230 km/s" and never
+    presents it as exact.
+
+11. One galactic orbit ("galactic year") takes 225-250 million years.
+    STATUS: VERIFIED as a range. SOURCE: standard galactic dynamics values
+    (IAU/NASA educational material; Gaia-based determinations sit near
+    225-235 Myr).
+
+12. The Sun has completed roughly 20 orbits since it formed 4.6 billion years
+    ago.
+    STATUS: DERIVED. 4.6e9 / 2.3e8 = 20.0.
+
+13. The Sun is about 26,000 light-years (8 kpc) from the galactic centre, in
+    the Orion Arm.
+    STATUS: VERIFIED. SOURCE: standard value from Gaia-based distance
+    determinations to the galactic centre (8.18 kpc = 26,700 ly); the episode
+    rounds to 26,000 ly.
+
+14. Earth's orbital speed is 29.8 km/s; Earth's equatorial rotation speed is
+    465 m/s.
+    STATUS: VERIFIED. SOURCE: NASA Earth fact sheet (29.78 km/s orbital;
+    0.4651 km/s equatorial rotation).
+
+=====================================================================
+E. "THE DAY THE EARTH SMILED" (S05, S09)
+=====================================================================
+
+15. Cassini photographed Earth as a point of light from about 1.4 billion km
+    on 19 July 2013 ("The Day the Earth Smiled"); the image used here is
+    PIA17172, a natural-colour view of Saturn's rings with Earth as a dot.
+    STATUS: VERIFIED. SOURCE: NASA/JPL-Caltech/SSI caption for PIA17172
+    (Earth at 1.44 billion km).
+
+=====================================================================
+F. THE MYTH (S07)
+=====================================================================
+
+16. The widely shared "solar system vortex" animation — planets trailing the
+    Sun in helical spirals like water from a hose — is not an accurate
+    representation of the planets' paths.
+    STATUS: VERIFIED as a correction of a popular visualisation. The planets
+    orbit close to a single plane (mutual inclinations of a few degrees; the
+    invariable plane), and the Sun's motion relative to the galaxy is not
+    perpendicular to that plane in the way the animation implies.
+    SOURCE: NASA/JPL and astronomical-community explanations of why the
+    "vortex" rendering is misleading; planetary orbital inclinations from the
+    NASA fact sheets.
+    NOTE: the episode does not claim the planets are stationary — it says they
+    orbit in nearly the same plane while the Sun moves through it.
+
+=====================================================================
+G. CLAIMS DELIBERATELY NOT MADE
+=====================================================================
+- No claim that the Sun orbits "a black hole" or any single object other than
+  the barycentre.
+- No exact value for the galactic orbital speed, only "about 230 km/s".
+- No claim about the Sun's motion relative to the cosmic microwave background
+  (about 370 km/s) — it is a different reference frame and would confuse the
+  story.
+- No claim about "the solar system travelling through the galaxy like a
+  comet"; the episode explicitly rejects that visualisation.
+- No artist's concepts, no simulation frames, no CGI. Every plate is a real
+  photograph or a real instrument image product.
+
+=====================================================================
+H. SOURCE LIST (as cited in the description)
+=====================================================================
+1. NASA Planetary Fact Sheets (masses, radii, orbital speeds, rotation).
+2. NASA Sun fact sheet (mass fraction, radius).
+3. NASA Moon fact sheet (Earth–Moon barycentre).
+4. Mayor & Queloz, Nature 378, 355 (1995) — 51 Pegasi b.
+5. Standard Galactic dynamics values for the Sun's orbital speed and the
+   galactic year (220-250 km/s; 225-250 Myr), as summarised in NASA/IAU
+   educational material.
+6. Gaia-based distance to the galactic centre (8.18 kpc).
+7. NASA/JPL-Caltech/SSI, PIA17172 — "The Day the Earth Smiled", 2013.

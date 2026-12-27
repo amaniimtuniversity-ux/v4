@@ -1,0 +1,126 @@
+EP93 — COMPLETION RECORD
+"The Sun Does Not Stay Still" · Unseen Reality · Episode 93
+Recorded: 27 November 2026 (IST)
+
+=====================================================================
+1. MASTER
+=====================================================================
+File:        ep93_sun_does_not_stay_still.mp4
+Size:        1,335,395,366 bytes (1.34 GB)
+Duration:    546.83 s (9:06.8)  [target 547.12 s — drift +0.29 s]
+Video:       H.264 High, 3840x2160, 30 fps, yuv420p, 19,416 kb/s
+Audio:       AAC-LC 48 kHz stereo, 112 kb/s
+Container:   MP4 (isom), overall 19,536 kb/s
+Loudness:    -16.0 LUFS integrated, LRA 2.8 LU, true peak -1.8 dBFS
+Render:      12 chapters + intro + outro + 4 data reels, REUSE_SEGMENTS=1 resume
+QC sheet:    qc93_master.jpg (16 frames, 640px tiles)
+
+Structure: 14 chapters / 44 shots / 16 chapter markers
+  S00 The Sun Is Moving · S01 One Planet Does Most of It ·
+  S02 Both Orbit a Point · S03 The Wobble Finds Worlds ·
+  X1 The Numbers: A Tiny Wobble · S04 The Bigger Motion ·
+  X2 The Numbers: Speed and Time · S05 Our Address ·
+  S06 Why It Matters · S07 The Animation Is Wrong ·
+  X3 The Numbers: Who Pulls Whom · S08 You Are Moving ·
+  X4 The Numbers: Three Speeds · S09 Look Again
+
+All on-screen text is English. Narration is Hinglish (10 clips,
+142.6 s of speech) — see ep93_narration_hinglish.txt.
+
+=====================================================================
+2. CHAPTER TIMES (from the built master, not the plan)
+=====================================================================
+00:00 Opening
+00:11 The Sun Is Moving
+00:30 One Planet Does Most of It
+00:52 Both Orbit a Point
+01:12 The Wobble Finds Worlds
+01:34 The Numbers: A Tiny Wobble
+02:50 The Bigger Motion
+03:10 The Numbers: Speed and Time
+04:26 Our Address
+04:44 Why It Matters
+05:04 The Animation Is Wrong
+05:25 The Numbers: Who Pulls Whom
+06:41 You Are Moving
+07:01 The Numbers: Three Speeds
+08:17 Look Again
+08:37 Closing
+
+=====================================================================
+3. SHORTS (vertical, 1080x1920, 30 fps, H.264 + AAC 48k)
+=====================================================================
+Built from the clean 4K plates with dedicated portrait layouts — NOT by
+cropping the horizontal master, so no burned-in text is clipped.
+ep93_short1.mp4  25.72 s   8.3 MB   "The Sun is moving" (743,000 km)
+ep93_short2.mp4  27.96 s  25.7 MB   "230 km/s, you feel nothing"
+ep93_short3.mp4  28.28 s  15.5 MB   "The vortex animation is wrong"
+
+Layout per short: plate with slow zoom (1.02 -> 1.095), bottom scrim panel,
+yellow kicker, auto-fitted hook (92 px down to 60 px, never overflows the
+900 px safe width), sub-line, credit, and a "FULL EPISODE · EP 93" CTA on
+the last scene. Two scenes per short, 0.5 s crossfade, narration clip per
+scene, music bed at 0.30 with a 1.2 s fade-out, alimiter 0.95.
+
+Hook text sits below y=1080 and above the bottom CTA, i.e. inside the
+central safe area, so the feed crop does not eat it.
+
+=====================================================================
+4. THUMBNAIL
+=====================================================================
+ep93_thumbnail.jpg — 3840x2160. SDO solar disc, "230 / KM/S" headline,
+"AND YOU FEEL NOTHING", inset plate labelled "OUR WHOLE WORLD: ONE PIXEL"
+(Cassini PIA17172). Visually checked at 1:1 and downscaled.
+
+=====================================================================
+5. IMAGERY AUDIT
+=====================================================================
+15 plates, all real NASA data, zero artist's concepts:
+SDO 171A full disc (GSFC_20171208_Archive_e001732) · SDO eclipse
+(e000010) · SDO prominence (PIA21650) · Blue Marble 2012 (e001386) ·
+ISS Expedition 40 city lights (iss040e091208) · Jupiter (PIA22946) ·
+Saturn (PIA06193) · Neptune (PIA01492) · Mercury (PIA19419) ·
+Venus (PIA23791) · galactic core (PIA03654) · galactic plane
+(PIA03239) · Cassini Pale Blue Dot (PIA17172).
+Credits are burned into every card and listed in
+ep93_CREDITS_AND_LICENSES.txt.
+
+Known limitations (accepted, documented):
+- Neptune plate (PIA01492) carries a thin white scale-bar remnant in the
+  lower-left corner; visible for a few seconds during the X3 second card.
+  Judged too small to justify a full 4K re-render of that chapter.
+- Mercury plate (PIA19419) is a false-colour mosaic grid, so the "planet"
+  reads as a texture rather than a globe. Flagged, not used as a hero.
+- EP93 makes no claim about the Sun's motion relative to the CMB, no
+  heliosphere numbers, and no vortex/helix visuals.
+
+=====================================================================
+6. KITS DELIVERED (English, except the narration file)
+=====================================================================
+ep93_youtube_upload_kit.txt       title, description, tags, 16 chapters, settings
+ep93_shorts_reels_kit.txt         three shorts, hooks, captions, post times
+ep93_fact_check_and_sources.txt   every number and its source
+ep93_CREDITS_AND_LICENSES.txt     per-image credit and licence status
+ep93_duplicate_check.txt          overlap check vs EP84-EP92
+ep93_trend_research.txt           what was trending, which pattern was copied
+ep93_release_notes.txt            what is new in this episode
+ep93_narration_hinglish.txt       narration script as recorded
+ur_studio/ep93_spec.json          the build spec (14 chapters / 44 shots)
+qc93_master.jpg                   frame sheet from the master
+
+=====================================================================
+7. CHECKLIST
+=====================================================================
+[x] 4K master inside the 8:45-10:30 window (9:06.8)
+[x] 3 vertical shorts, distinct hooks, hooks legible in feed crop
+[x] thumbnail 4K
+[x] upload kit with chapters generated from the finished file
+[x] shorts kit with real durations filled in
+[x] fact-check + sources
+[x] credits + licences
+[x] duplicate check against the previous nine episodes
+[x] release notes
+[x] completion record
+[x] narration file
+[x] spec JSON
+[x] published to amaniimtuniversity-ux/v4 with tag and release

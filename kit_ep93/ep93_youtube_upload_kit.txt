@@ -1,0 +1,115 @@
+EP93 — YOUTUBE UPLOAD KIT
+"The Sun Does Not Stay Still" · Unseen Reality · Episode 93
+
+=====================================================================
+1. TITLE (choose one)
+=====================================================================
+PRIMARY (recommended):
+The Sun Does Not Stay Still — 230 km/s, and You Feel Nothing
+
+ALTERNATIVES:
+- The Sun Is Not the Centre. Here Is What It Orbits.
+- Jupiter Makes the Sun Wobble at 12.5 m/s
+- You Are Moving at 230 km/s Right Now
+
+=====================================================================
+2. DESCRIPTION (paste as-is)
+=====================================================================
+The Sun is not the centre of the solar system, and it does not stand still.
+Two bodies orbit the point where they balance, and for the Sun and Jupiter that
+point sits about 743,000 km from the Sun's centre — outside the Sun itself.
+
+In this episode: why Jupiter alone is 2.5 times the mass of every other planet
+combined, what a barycentre actually is (the Earth–Moon one is inside the
+Earth), how the Sun's 12.5 m/s wobble became the tool that found the first
+exoplanet in 1995, and the much bigger motion — 230 km/s around the Milky Way,
+one lap every 225-250 million years, about 20 laps since the Sun formed. Plus:
+why the viral "solar system vortex" animation is wrong, and how fast you are
+moving right now (230 km/s + 30 km/s + 465 m/s).
+
+Chapters:
+00:00 Opening
+00:11 The Sun Is Moving
+00:30 One Planet Does Most of It
+00:52 Both Orbit a Point
+01:12 The Wobble Finds Worlds
+01:34 The Numbers: A Tiny Wobble
+02:50 The Bigger Motion
+03:10 The Numbers: Speed and Time
+04:26 Our Address
+04:44 Why It Matters
+05:04 The Animation Is Wrong
+05:25 The Numbers: Who Pulls Whom
+06:41 You Are Moving
+07:01 The Numbers: Three Speeds
+08:17 Look Again
+08:37 Closing
+
+Sources: NASA planetary fact sheets; Mayor & Queloz, Nature (1995); standard
+galactic-dynamics values for the Sun's orbital speed and the galactic year;
+Gaia-based distance to the galactic centre; NASA/JPL Cassini (PIA17172).
+
+Imagery: NASA/SDO, NASA/NOAA/GSFC, NASA/JPL-Caltech/SwRI/MSSS, NASA/JPL-Caltech/
+SSI, NASA/JPL, NASA/JHUAPL/Carnegie, NASA/JPL-Caltech/Spitzer, ISS Expedition 40
+crew photography. Public domain.
+Music: original score for this episode.
+Narration: Hinglish.
+
+#sun #nasa #space #milkyway #astronomy #science
+
+=====================================================================
+3. TAGS (comma-separated)
+=====================================================================
+sun moving, solar system barycentre, sun wobble, jupiter barycenter, how the
+solar system moves, solar system vortex myth, milky way orbit, galactic year,
+230 km/s, radial velocity method, 51 pegasi b, pale blue dot, sun facts hindi,
+space documentary hindi, nasa sun, astronomy explained, unseen reality,
+solar system facts, sun orbit galaxy, exoplanet discovery
+
+=====================================================================
+4. CHAPTERS
+=====================================================================
+00:00 Opening
+00:11 The Sun Is Moving
+00:30 One Planet Does Most of It
+00:52 Both Orbit a Point
+01:12 The Wobble Finds Worlds
+01:34 The Numbers: A Tiny Wobble
+02:50 The Bigger Motion
+03:10 The Numbers: Speed and Time
+04:26 Our Address
+04:44 Why It Matters
+05:04 The Animation Is Wrong
+05:25 The Numbers: Who Pulls Whom
+06:41 You Are Moving
+07:01 The Numbers: Three Speeds
+08:17 Look Again
+08:37 Closing
+
+---------------------------------------------------------------------
+5. SETTINGS
+---------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (narration Hinglish); title and description English
+Subtitles: upload the SRT generated from the narration file
+Visibility at publish: Public
+Comments: On (the myth-correction beat will draw replies — pin one)
+Monetisation: standard, no third-party claims
+End screen: EP91 (The Moon Is Leaving Us) and EP92 (Mars' water)
+Cards: at the data-card points (~02:20, ~04:20, ~06:20, ~08:00)
+Playlist: "Space, measured" or the main series playlist
+
+---------------------------------------------------------------------
+6. PINNED COMMENT
+---------------------------------------------------------------------
+The bit most people get wrong: the planets don't trail behind the Sun like a
+comet tail. They orbit in almost the same plane, and the Sun moves through it.
+Which one did you believe before this video?
+
+---------------------------------------------------------------------
+7. SHORTS TO PUBLISH ALONGSIDE
+---------------------------------------------------------------------
+short1 — "The Sun is moving" (cold open, barycentre outside the Sun)
+short2 — "230 km/s" (the galactic motion)
+short3 — "The vortex is a myth" (myth correction)
+Captions and hook lines: ep93_shorts_reels_kit.txt

@@ -1,0 +1,63 @@
+EP93 — SHORTS / REELS KIT
+Three vertical 1080x1920 cuts, published the same day as the master.
+
+=====================================================================
+SHORT 1 — "THE SUN IS MOVING"
+DURATION: 25.72 s
+=====================================================================
+HOOK (first 2 s on screen):
+  THE SUN IS MOVING.
+  AND ITS ORBIT IS OUTSIDE ITSELF.
+
+CAPTION / DESCRIPTION:
+Two bodies orbit the point where they balance. For the Sun and Jupiter, that
+point is about 743,000 km from the Sun's centre — outside the Sun's surface.
+#sun #space #nasa #astronomy
+
+HASHTAGS: #sun #space #nasa #astronomy #science #physics
+POST TIME: 7:30 p.m. IST
+PINNED COMMENT: Jupiter does most of the pulling. 318 Earth masses.
+
+=====================================================================
+SHORT 2 — "230 KM/S"
+DURATION: 27.96 s
+=====================================================================
+HOOK (first 2 s on screen):
+  230 KM/S.
+  YOU FEEL NOTHING.
+
+CAPTION / DESCRIPTION:
+The Sun — and everything orbiting it, including you — moves around the Milky
+Way at about 230 km/s. One lap takes 225-250 million years. The Sun has done
+about 20 of them.
+#milkyway #space #science #astronomy
+
+HASHTAGS: #milkyway #space #science #astronomy #physics #nasa
+POST TIME: 8:30 p.m. IST
+PINNED COMMENT: Add Earth's 29.8 km/s and the 465 m/s of spin on top.
+
+=====================================================================
+SHORT 3 — "THE VORTEX IS A MYTH"
+DURATION: 28.28 s
+=====================================================================
+HOOK (first 2 s on screen):
+  THAT VORTEX ANIMATION
+  IS WRONG.
+
+CAPTION / DESCRIPTION:
+The viral spiral showing planets trailing the Sun like water from a hose isn't
+how the solar system moves. The planets orbit close to one plane; the Sun moves
+through that plane. No helix.
+#space #science #astronomy #physics
+
+HASHTAGS: #space #science #astronomy #physics #myth #nasa
+POST TIME: 9:30 p.m. IST
+PINNED COMMENT: It's a beautiful animation. It just isn't the solar system.
+
+=====================================================================
+FILE / SPECS
+=====================================================================
+1080x1920, 30 fps, H.264, AAC 48 kHz stereo.
+Files: ep93_short1.mp4, ep93_short2.mp4, ep93_short3.mp4
+Text overlays are burned in. Keep the first 2 seconds untouched so the hook
+survives the feed crop.

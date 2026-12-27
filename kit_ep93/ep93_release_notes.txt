@@ -1,0 +1,79 @@
+EP93 — RELEASE NOTES
+Tag: ep93 · Release: "EP93 — The Sun Does Not Stay Still"
+Repository: amaniimtuniversity-ux/v4
+
+---------------------------------------------------------------------
+WHAT SHIPPED
+---------------------------------------------------------------------
+Master:      ep93_sun_does_not_stay_still.mp4 — 4K UHD (3840x2160), 30 fps,
+             H.264 + AAC 48 kHz stereo
+Thumbnail:   ep93_thumbnail.jpg — 3840x2160
+Shorts:      ep93_short1.mp4, ep93_short2.mp4, ep93_short3.mp4 — 1080x1920
+Spec:        ur_studio/ep93_spec.json (10 narration clips, 14 chapters)
+Kits:        kit_ep93/ — upload kit, shorts kit, fact check, credits,
+             duplicate check, trend research, narration, release notes,
+             completion record, publish verification
+
+---------------------------------------------------------------------
+SUBJECT
+---------------------------------------------------------------------
+The solar system's motion, told through measurement: two bodies orbit their
+common centre of mass, so the Sun orbits a point about 743,000 km from its own
+centre — outside its surface — because Jupiter is 2.5 times the mass of every
+other planet combined. That 12.5 m/s reflex motion is the same signal that found
+51 Pegasi b in 1995. On top of it, the whole system runs at about 230 km/s
+around the Milky Way, one lap every 225-250 million years.
+
+The episode also corrects the viral "solar system vortex" animation, which
+shows the planets trailing the Sun in a helix.
+
+---------------------------------------------------------------------
+STRUCTURE
+---------------------------------------------------------------------
+Cold open (4 shots) -> One Planet Does Most of It -> Both Orbit a Point ->
+The Wobble Finds Worlds -> DATA CARD 1 -> The Bigger Motion -> Our Address ->
+DATA CARD 2 -> Why It Matters -> The Animation Is Wrong -> DATA CARD 3 ->
+You Are Moving -> DATA CARD 4 -> Look Again.
+
+---------------------------------------------------------------------
+PACING NOTES
+---------------------------------------------------------------------
+- Counterintuitive claim in the first eight seconds, no greeting.
+- Four data-card reels at roughly 2/4/6/8 minutes.
+- Myth correction placed at ~06:15, where most explainers have already lost
+  the viewer; it is the comment driver.
+- Closing asks which number the viewer stopped at.
+
+---------------------------------------------------------------------
+VERIFICATION
+---------------------------------------------------------------------
+- 16 checked claims in kit_ep93/ep93_fact_check_and_sources.txt.
+- Two figures are DERIVED and labelled as such in the fact sheet: the 2.5x mass
+  ratio (from NASA fact-sheet masses) and the ~20 galactic orbits (4.6 Gyr /
+  ~230 Myr). Both are also derivable from the numbers shown on screen.
+- The barycentre cards always show the body's radius next to the barycentre
+  distance, so "outside the Sun" is checkable by the viewer.
+- Zero artist's concepts, zero simulations: 15 real photographs and instrument
+  products (15 plates, 15 used).
+
+---------------------------------------------------------------------
+EDITORIAL NOTE (why not IMAP)
+---------------------------------------------------------------------
+The biggest heliophysics story of December 2026 was IMAP's first results
+(8 Dec): a filament at the heliosphere's edge. It was the first choice for this
+episode. Every image of that boundary in NASA's own release is captioned
+"artist's concept" or is a model visualisation, which our imagery rule forbids.
+It is held for a future episode only if the owner decides that NASA instrument
+data maps (ENA sky maps) are acceptable without conceptual renders.
+
+---------------------------------------------------------------------
+KNOWN LIMITATIONS
+---------------------------------------------------------------------
+- One plate is a 2.56x upscale (SDO prominence close-up) and is soft at 4K; it
+  is held under a caption and used as texture, not as a subject.
+- Blue Marble 2012 is a multi-pass satellite composite, not a single-exposure
+  photograph. It is used as Earth imagery only, never as a "view from space at
+  this moment".
+- Galactic values are published ranges; the episode speaks the rounded value
+  and shows the range.
+- Data reels run ~76 s each (house format since EP88).
