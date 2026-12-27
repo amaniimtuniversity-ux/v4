@@ -1,0 +1,34 @@
+EP92 — PUBLISH VERIFICATION
+Tag: ep92 · Release id: 499708423
+Repo: amaniimtuniversity-ux/v4 (first release in this repository)
+Commit at publish: 427fdb2
+
+RELEASE
+  URL    https://github.com/amaniimtuniversity-ux/v4/releases/tag/ep92
+  Assets 17, all state=uploaded
+
+ASSET SIZES (bytes)
+  ep92_where_did_mars_water_go.mp4   1,029,730,527
+  ep92_thumbnail.jpg                       705,026
+  ep92_short1.mp4                        6.6 MB
+  ep92_short2.mp4                        4.1 MB
+  ep92_short3.mp4                        5.5 MB
+  ep92_spec.json, upload kit, shorts kit, fact check, credits,
+  duplicate check, trend research, narration, release notes,
+  completion record, plate QC, master QC   (see release page)
+
+RANGE CHECK (curl -r 0-1023 against the download URL)
+  ep92_where_did_mars_water_go.mp4   206
+  ep92_thumbnail.jpg                 206
+  ep92_short2.mp4                    206
+  ep92_fact_check_and_sources.txt    206
+
+MASTER TECHNICALS
+  547.17 s, 3840x2160, 30 fps, H.264 High, AAC 48 kHz stereo 112 kb/s,
+  -15.9 LUFS, LRA 3.0 LU, true peak -1.8 dBFS
+
+SHORTS
+  21.22 s / 18.80 s / 20.10 s, 1080x1920
+
+STATUS: published to v4. Master, thumbnail and shorts verified downloadable.
+Next episode opens EP93 (will also publish here unless told otherwise).
