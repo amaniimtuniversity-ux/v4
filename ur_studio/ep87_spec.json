@@ -1,0 +1,879 @@
+{
+ "ep": 87,
+ "title": "The Spy Glass",
+ "tagline": "A spy agency's spare mirror just took the biggest picture of the sky",
+ "cta": "What should Roman point at first? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep87",
+ "music": "/home/user/.cache/ep87/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep87_the_spy_glass.mp4",
+ "short_prefix": "/home/user/ep87_short",
+ "short_chapters": [
+  "S01",
+  "S04",
+  "S07"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep87/audio/S00.mp3",
+   "title": "A Spy Glass",
+   "sub": "Roman, first light",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/mw_core.jpg",
+     "caption": "300 MILLION STARS.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "One mosaic, 28 fields of view, 10 billion pixels.",
+     "stat": [
+      "10 Gpx",
+      "one image"
+     ],
+     "dim": null,
+     "kicker": "ROMAN · FIRST LIGHT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/carina.jpg",
+     "caption": "1.3 BILLION PIXELS IN 9 HOURS.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "A swath of the Carina Nebula older telescopes would have needed a month for.",
+     "stat": [
+      "9 h",
+      "Carina"
+     ],
+     "dim": null,
+     "kicker": "ROMAN · FIRST LIGHT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "THIS IS THE MACHINE.",
+     "credit": "NASA/Chris Gunn",
+     "note": "The Nancy Grace Roman Space Telescope, assembled at NASA Goddard.",
+     "stat": [
+      "2.4 m",
+      "mirror"
+     ],
+     "dim": null,
+     "kicker": "ROMAN · FIRST LIGHT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/launch_sun.jpg",
+     "caption": "AND IT ALMOST NEVER FLEW.",
+     "credit": "NASA/SpaceX",
+     "note": "Launched 30 August 2026, after four attempts to cancel it.",
+     "stat": [
+      "2026",
+      "launch"
+     ],
+     "dim": null,
+     "kicker": "ROMAN · FIRST LIGHT",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep87/audio/S01.mp3",
+   "title": "The Gift",
+   "sub": "Two assemblies, free",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_ship.jpg",
+     "caption": "A GIFT FROM A SPY AGENCY.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The National Reconnaissance Office offered NASA two unused 2.4-metre telescope assemblies.",
+     "stat": [
+      "2",
+      "assemblies"
+     ],
+     "dim": null,
+     "kicker": "01 · THE GIFT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/transport.jpg",
+     "caption": "THEY WERE BUILT FOR SOMETHING ELSE.",
+     "credit": "NASA/KSC",
+     "note": "Part of a reconnaissance programme scrapped in 2005; the optics sat unused.",
+     "stat": [
+      "2005",
+      "programme cut"
+     ],
+     "dim": null,
+     "kicker": "01 · THE GIFT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/arrival.jpg",
+     "caption": "NASA SAID YES.",
+     "credit": "NASA/Joel Kowsky",
+     "note": "Announced publicly on 4 June 2012: optics, supports, a steerable secondary.",
+     "stat": [
+      "2012",
+      "announced"
+     ],
+     "dim": null,
+     "kicker": "01 · THE GIFT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_panel.jpg",
+     "caption": "IT WAS NOT A TELESCOPE YET.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "More than a thousand technicians and engineers then built everything else.",
+     "stat": [
+      "2012",
+      "to 2026"
+     ],
+     "dim": null,
+     "kicker": "01 · THE GIFT",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/.cache/ep87/audio/S02.mp3",
+   "title": "What Was Missing",
+   "sub": "No camera, no bus, no rocket",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_masks.jpg",
+     "caption": "NO CAMERA. NO BUS. NO ROCKET.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Optics, mirror supports and thermal control arrived. Nothing else.",
+     "stat": [
+      "0",
+      "instruments"
+     ],
+     "dim": null,
+     "kicker": "02 · MISSING",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/plaque.jpg",
+     "caption": "$75K TO $100K A YEAR.",
+     "credit": "NASA/KSC",
+     "note": "Storage cost for surplus hardware sitting in Rochester, New York.",
+     "stat": [
+      "storage",
+      "cost"
+     ],
+     "dim": null,
+     "kicker": "02 · MISSING",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/solar.jpg",
+     "caption": "THE GLASS WAS THE CHEAP PART.",
+     "credit": "NASA/KSC",
+     "note": "Reusing the optics saved money; the instruments and launch did not.",
+     "stat": [
+      "$4.3B",
+      "total"
+     ],
+     "dim": null,
+     "kicker": "02 · MISSING",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/.cache/ep87/audio/S03.mp3",
+   "title": "The Mirror, Rebuilt",
+   "sub": "2.4 m, 1.2 nm, 186 kg",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "THEY DID NOT JUST CLEAN IT.",
+     "credit": "NASA/Chris Gunn",
+     "note": "The primary mirror was reshaped and refigured for Roman's science.",
+     "stat": [
+      "rebuilt",
+      "not reused"
+     ],
+     "dim": null,
+     "kicker": "03 · THE MIRROR",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_masks.jpg",
+     "caption": "SILVER, 400 NANOMETRES THICK.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A coating chosen for near-infrared reflectivity.",
+     "stat": [
+      "400 nm",
+      "silver"
+     ],
+     "dim": null,
+     "kicker": "03 · THE MIRROR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "AVERAGE BUMP: 1.2 NANOMETRES.",
+     "credit": "NASA/Chris Gunn",
+     "note": "Enlarge the mirror to Earth's diameter and the bump would be 6 millimetres.",
+     "stat": [
+      "1.2 nm",
+      "smooth"
+     ],
+     "dim": null,
+     "kicker": "03 · THE MIRROR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_panel.jpg",
+     "caption": "186 KG. UNDER A QUARTER OF HUBBLE'S.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The same 2.4-metre diameter, at a fraction of the mass.",
+     "stat": [
+      "186 kg",
+      "mass"
+     ],
+     "dim": null,
+     "kicker": "03 · THE MIRROR",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/.cache/ep87/audio/X1.mp3",
+   "title": "By the Numbers",
+   "sub": "Ten billion pixels",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/mw_core.jpg",
+     "caption": "10 billion pixels.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "The largest image NASA released on 7 December 2026.",
+     "stat": [
+      "10 Gpx",
+      "largest"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/carina.jpg",
+     "caption": "1.3 billion pixels, 9 hours.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Three fields of the Carina Nebula Complex, stitched.",
+     "stat": [
+      "9 h",
+      "Carina"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/abell.jpg",
+     "caption": "800 million light-years.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Abell 3128: the only first image that also carries spectra.",
+     "stat": [
+      "spectra",
+      "included"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/.cache/ep87/audio/S04.mp3",
+   "title": "The Camera",
+   "sub": "300 megapixels, 100x the sky",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/solar.jpg",
+     "caption": "18 DETECTORS. EACH ONE A 4K SENSOR.",
+     "credit": "NASA/KSC",
+     "note": "Roughly the size of a saltine cracker, wired into one camera.",
+     "stat": [
+      "300 MP",
+      "camera"
+     ],
+     "dim": null,
+     "kicker": "04 · THE CAMERA",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/mw_core.jpg",
+     "caption": "100 TIMES HUBBLE'S FIELD OF VIEW.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Same sharpness, at least 100 times more sky in every frame.",
+     "stat": [
+      "100x",
+      "field"
+     ],
+     "dim": null,
+     "kicker": "04 · THE CAMERA",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/galcenter.jpg",
+     "caption": "AND SURVEYS A THOUSAND TIMES FASTER.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Sky that would take Hubble decades, Roman covers in a year.",
+     "stat": [
+      "1,000x",
+      "speed"
+     ],
+     "dim": null,
+     "kicker": "04 · THE CAMERA",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_masks.jpg",
+     "caption": "TWO INSTRUMENTS, ONE TELESCOPE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The Wide Field Instrument and the Coronagraph Instrument share the optics.",
+     "stat": [
+      "2",
+      "instruments"
+     ],
+     "dim": null,
+     "kicker": "04 · THE CAMERA",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/.cache/ep87/audio/S05.mp3",
+   "title": "Nearly Cancelled",
+   "sub": "Three zero-dollar budgets",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/pad.jpg",
+     "caption": "THREE TIMES THE ANSWER WAS ZERO.",
+     "credit": "NASA/SpaceX",
+     "note": "The FY2019, FY2020 and FY2021 budget requests proposed no funding.",
+     "stat": [
+      "3",
+      "zero budgets"
+     ],
+     "dim": null,
+     "kicker": "05 · NEARLY CANCELLED",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/transport.jpg",
+     "caption": "APRIL 2025: ON THE CANCELLATION LIST.",
+     "credit": "NASA/KSC",
+     "note": "A finished observatory, listed for cuts weeks before shipping.",
+     "stat": [
+      "2025",
+      "listed"
+     ],
+     "dim": null,
+     "kicker": "05 · NEARLY CANCELLED",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_panel.jpg",
+     "caption": "MAY 2025: IT SURVIVED.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The revised budget kept the mission alive.",
+     "stat": [
+      "survived",
+      "budget"
+     ],
+     "dim": null,
+     "kicker": "05 · NEARLY CANCELLED",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "$4.316 BILLION, LIFE-CYCLE.",
+     "credit": "NASA/Chris Gunn",
+     "note": "GAO's replanned cost; the Falcon Heavy contract was about $255 million.",
+     "stat": [
+      "$4.3B",
+      "cost"
+     ],
+     "dim": null,
+     "kicker": "05 · NEARLY CANCELLED",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/.cache/ep87/audio/X2.mp3",
+   "title": "What the Rocket Carried",
+   "sub": "1,350,144 names",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_panel.jpg",
+     "caption": "A thousand people. Millions of parts.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Roman was assembled from components built and tested in parallel.",
+     "stat": [
+      "team",
+      "Goddard"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/plaque.jpg",
+     "caption": "1,350,144 names.",
+     "credit": "NASA/KSC",
+     "note": "A memory card bonded to the spacecraft holds names submitted by the public.",
+     "stat": [
+      "plaque",
+      "July 2026"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/solar.jpg",
+     "caption": "Six panels, one sunshade.",
+     "credit": "NASA/KSC",
+     "note": "The array doubles as a thermal shield for the instruments.",
+     "stat": [
+      "6",
+      "panels"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/.cache/ep87/audio/S06.mp3",
+   "title": "Launch Day",
+   "sub": "30 August 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/pad.jpg",
+     "caption": "30 AUGUST 2026, 7:26 A.M. EDT.",
+     "credit": "NASA/SpaceX",
+     "note": "Falcon Heavy, Launch Complex 39A, Kennedy Space Center.",
+     "stat": [
+      "Falcon Heavy",
+      "27 engines"
+     ],
+     "dim": null,
+     "kicker": "06 · LAUNCH",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/launch_sun.jpg",
+     "caption": "31 MINUTES TO SEPARATION.",
+     "credit": "NASA/SpaceX",
+     "note": "Then a three-month cruise to the second Sun-Earth Lagrange point.",
+     "stat": [
+      "31 min",
+      "separation"
+     ],
+     "dim": null,
+     "kicker": "06 · LAUNCH",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "NINE MONTHS EARLY.",
+     "credit": "NASA/Chris Gunn",
+     "note": "The commitment was May 2027; the hardware was ready in 2026.",
+     "stat": [
+      "9 months",
+      "early"
+     ],
+     "dim": null,
+     "kicker": "06 · LAUNCH",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/pad.jpg",
+     "caption": "ONE AND A HALF MILLION KILOMETRES.",
+     "credit": "NASA/SpaceX",
+     "note": "At L2 there is no servicing mission. Not ever.",
+     "stat": [
+      "1.5M km",
+      "L2"
+     ],
+     "dim": null,
+     "kicker": "06 · LAUNCH",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/.cache/ep87/audio/S07.mp3",
+   "title": "Two Weeks Ago",
+   "sub": "Seven images, 7 December 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/carina.jpg",
+     "caption": "CARINA: 19,000 SQUARE LIGHT-YEARS.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Three fields stitched in 9 hours, more than a billion pixels.",
+     "stat": [
+      "9 h",
+      "Carina"
+     ],
+     "dim": null,
+     "kicker": "07 · FIRST IMAGES",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/galcenter.jpg",
+     "caption": "THE GALACTIC CORE: 300 MILLION STARS.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "28 fields, 10 billion pixels, the largest image of the release.",
+     "stat": [
+      "300 M",
+      "stars"
+     ],
+     "dim": null,
+     "kicker": "07 · FIRST IMAGES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/mw_core.jpg",
+     "caption": "LARGE MAGELLANIC CLOUD: 2.5 TERABYTES.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "28 hours with all eight filters, 10 to 15 million stars.",
+     "stat": [
+      "2.5 TB",
+      "data"
+     ],
+     "dim": null,
+     "kicker": "07 · FIRST IMAGES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/fornax.jpg",
+     "caption": "FORNAX A AND NGC 1317.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Two galaxies in one frame, 9 hours — shells from an ancient merger.",
+     "stat": [
+      "9 h",
+      "2 galaxies"
+     ],
+     "dim": null,
+     "kicker": "07 · FIRST IMAGES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/abell.jpg",
+     "caption": "ABELL 3128: THE DEEP FIELD.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Hundreds of thousands of galaxies behind a handful of foreground stars.",
+     "stat": [
+      "spectra",
+      "included"
+     ],
+     "dim": null,
+     "kicker": "07 · FIRST IMAGES",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/.cache/ep87/audio/X3.mp3",
+   "title": "No Service Calls",
+   "sub": "1.5 million km away",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "L2 is 1.5 million km away.",
+     "credit": "NASA/Chris Gunn",
+     "note": "Far enough that no astronaut will ever reach it.",
+     "stat": [
+      "1.5M km",
+      "L2"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_ship.jpg",
+     "caption": "Nothing can be fixed.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Every deployment has to work the first time.",
+     "stat": [
+      "no",
+      "repairs"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/carina.jpg",
+     "caption": "So it has to be right.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Which is why the mirror was tested for a month in vacuum.",
+     "stat": [
+      "vacuum",
+      "tested"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep87/audio/S08.mp3",
+   "title": "The Dark Universe",
+   "sub": "Dark energy and 100,000 planets",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/mw_core.jpg",
+     "caption": "DARK ENERGY: MAP IT, THEN EXPLAIN IT.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "The high-latitude survey traces how cosmic expansion changed.",
+     "stat": [
+      "5 yr",
+      "primary mission"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_masks.jpg",
+     "caption": "THE CORONAGRAPH CANCELLED A STAR.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Beta Carinae, 113 light-years away, its light suppressed on purpose.",
+     "stat": [
+      "dark hole",
+      "Beta Car"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/abell.jpg",
+     "caption": "MICROLENSING: CLOSE TO 100,000 PLANETS.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Roman is expected to find about 100,000 exoplanets.",
+     "stat": [
+      "~100,000",
+      "planets"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/fornax.jpg",
+     "caption": "EVERY IMAGE IS A SURVEY.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Not a postcard — a slice of sky measured, not just photographed.",
+     "stat": [
+      "survey",
+      "not postcard"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/.cache/ep87/audio/X4.mp3",
+   "title": "The Data Is Yours",
+   "sub": "Open on day one",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/plaque.jpg",
+     "caption": "Science operations begin 1 January 2027.",
+     "credit": "NASA/KSC",
+     "note": "Commissioning ends; the surveys start.",
+     "stat": [
+      "2027",
+      "science ops"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/carina.jpg",
+     "caption": "The data goes public.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Images and every transient found during commissioning, released.",
+     "stat": [
+      "open",
+      "data"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/abell.jpg",
+     "caption": "Billions of galaxies.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "That is the plan: the sky in bulk, not in postcards.",
+     "stat": [
+      "billions",
+      "galaxies"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep87/audio/S09.mp3",
+   "title": "So, What Now?",
+   "sub": "The question we should ask",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/mw_core.jpg",
+     "caption": "SO: WHAT SHOULD WE POINT IT AT NEXT?",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "The surveys are planned. The questions are ours.",
+     "stat": [
+      "choice",
+      "question"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/goddard.jpg",
+     "caption": "A SPY MIRROR. A CANCELLED MISSION. SEVEN IMAGES.",
+     "credit": "NASA/Chris Gunn",
+     "note": "Built from surplus hardware nobody wanted.",
+     "stat": [
+      "2012",
+      "to 2026"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/fornax.jpg",
+     "caption": "AND A TEN-YEAR SURVEY AHEAD.",
+     "credit": "NASA/STScI/Caltech-IPAC",
+     "note": "Five years of prime mission, with fuel for more.",
+     "stat": [
+      "10 yr",
+      "planned"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep87/plate/cgi_panel.jpg",
+     "caption": "SOURCES AND CREDITS: DESCRIPTION.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Every number in this episode is referenced.",
+     "stat": [
+      "sources",
+      "linked"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

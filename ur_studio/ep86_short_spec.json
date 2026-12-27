@@ -1,0 +1,865 @@
+{
+ "ep": 86,
+ "title": "The Rock Mars Kept",
+ "tagline": "Perseverance found the chemistry of life — and no way to bring it home",
+ "cta": "Earth problems first, or a rock 225 million km away? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep86",
+ "music": "/home/user/.cache/ep86/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep86_the_rock_mars_kept.mp4",
+ "short_prefix": "/home/user/ep86_short",
+ "short_chapters": [
+  "S01",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep86/audio/S00.mp3",
+   "title": "A Rock, and No Way Home",
+   "sub": "Mars, 2024-2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "THIS ROCK.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "A mudstone in Jezero crater, drilled on sol 1215.",
+     "stat": [
+      "sol 1215",
+      "2024"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_cheyava.jpg",
+     "caption": "THESE MOLECULES.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Complex carbon, detected hundreds of times on its surface.",
+     "stat": [
+      "SHERLOC",
+      "organics"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes33.jpg",
+     "caption": "AND NO WAY HOME.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The sample is sealed in a tube. Nothing is funded to fetch it.",
+     "stat": [
+      "0",
+      "return missions"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/dustdevil.jpg",
+     "caption": "PERSEVERANCE.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Still driving. Still drilling. Still waiting.",
+     "stat": [
+      "since 2021",
+      "rover"
+     ],
+     "dim": null,
+     "kicker": "MARS · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep86/audio/S01.mp3",
+   "title": "The Rock: Cheyava Falls",
+   "sub": "Iron phosphate, iron sulfide, one mystery",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "Cheyava Falls: red rock, pale rings.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "The \"leopard spots\" are millimetre-scale reaction fronts.",
+     "stat": [
+      "leopard spots",
+      "mm-scale"
+     ],
+     "dim": null,
+     "kicker": "01 · THE ROCK",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/office.jpg",
+     "caption": "Inside the rings: vivianite and greigite.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Iron phosphate and iron sulfide, side by side.",
+     "stat": [
+      "vivianite",
+      "greigite"
+     ],
+     "dim": null,
+     "kicker": "01 · THE ROCK",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_cheyava.jpg",
+     "caption": "On Earth, microbes can make that pattern.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Electron transfer between sediment and organic matter.",
+     "stat": [
+      "Earth analogue",
+      "microbes"
+     ],
+     "dim": null,
+     "kicker": "01 · THE ROCK",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tube241.jpg",
+     "caption": "On Mars? Possible — not proven.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "NASA calls it a potential biosignature, not evidence of life.",
+     "stat": [
+      "potential",
+      "biosignature"
+     ],
+     "dim": null,
+     "kicker": "01 · THE ROCK",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 3,
+   "audio": "/home/user/.cache/ep86/audio/X1.mp3",
+   "title": "What the Instruments Saw",
+   "sub": "SHERLOC, PIXL, Mastcam-Z",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "SHERLOC: a laser on the arm.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Deep-UV Raman mapping of minerals and organics.",
+     "stat": [
+      "Raman",
+      "UV laser"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/office.jpg",
+     "caption": "PIXL: X-rays at micrometre scale.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Element-by-element maps of the same rock.",
+     "stat": [
+      "XRF",
+      "elements"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_cheyava.jpg",
+     "caption": "Mastcam-Z: the context.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Where the rover stood, and what it was looking at.",
+     "stat": [
+      "cameras",
+      "context"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 4,
+   "audio": "/home/user/.cache/ep86/audio/S02.mp3",
+   "title": "Jezero: An Ancient River",
+   "sub": "45 km wide, one river delta",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/delta.jpg",
+     "caption": "Jezero crater: 45 km across.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "A lake once filled it; a river fed it.",
+     "stat": [
+      "45 km",
+      "palaeolake"
+     ],
+     "dim": null,
+     "kicker": "02 · JEZERO",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/jezero_climb.jpg",
+     "caption": "Neretva Vallis carried the water.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Clay and sediment piled up in the delta, 3.5 billion years ago.",
+     "stat": [
+      "river delta",
+      "3.5 Gyr"
+     ],
+     "dim": null,
+     "kicker": "02 · JEZERO",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/vanzyl.jpg",
+     "caption": "Water in, mud down, chemistry on.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "That is why Perseverance landed here in 2021.",
+     "stat": [
+      "2021",
+      "landing site"
+     ],
+     "dim": null,
+     "kicker": "02 · JEZERO",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/office.jpg",
+     "caption": "Bright Angel: the outcrop.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Light-toned rock along the old river channel.",
+     "stat": [
+      "Bright Angel",
+      "outcrop"
+     ],
+     "dim": null,
+     "kicker": "02 · JEZERO",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 5,
+   "audio": "/home/user/.cache/ep86/audio/S03.mp3",
+   "title": "The Carbon Paper",
+   "sub": "Science Advances, June 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "June 2026: a new paper.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Science Advances, hundreds of organic detections.",
+     "stat": [
+      "2026",
+      "Science Advances"
+     ],
+     "dim": null,
+     "kicker": "03 · THE CARBON",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/office.jpg",
+     "caption": "Macromolecular carbon: big carbon networks.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "The D and G bands near 1350 and 1600 cm-1.",
+     "stat": [
+      "D + G",
+      "bands"
+     ],
+     "dim": null,
+     "kicker": "03 · THE CARBON",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_cheyava.jpg",
+     "caption": "Two rocks, two different histories.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "One with clay; one with carbonate and sulfate.",
+     "stat": [
+      "2",
+      "histories"
+     ],
+     "dim": null,
+     "kicker": "03 · THE CARBON",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/delta.jpg",
+     "caption": "The strongest organic signal in Jezero.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Not a one-off delivery — organic chemistry recurred.",
+     "stat": [
+      "recurring",
+      "chemistry"
+     ],
+     "dim": null,
+     "kicker": "03 · THE CARBON",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 6,
+   "audio": "/home/user/.cache/ep86/audio/X2.mp3",
+   "title": "Spots Under the Lens",
+   "sub": "Microscopic, millimetre-scale",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "Millimetre-scale rings.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Iron phosphate rims around iron sulfide cores.",
+     "stat": [
+      "mm",
+      "rings"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tube241.jpg",
+     "caption": "A core, sealed and logged.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Sample 25: \"Sapphire Canyon\".",
+     "stat": [
+      "sample 25",
+      "sealed"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/office.jpg",
+     "caption": "Dust cleared, rock untouched.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "The shallowest organic detection ever made on Mars.",
+     "stat": [
+      "shallowest",
+      "detection"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 7,
+   "audio": "/home/user/.cache/ep86/audio/S04.mp3",
+   "title": "Organics Are Not Life",
+   "sub": "What the rover cannot tell us",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes33.jpg",
+     "caption": "Read this carefully.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Organic carbon is not a fossil.",
+     "stat": [
+      "not",
+      "a fossil"
+     ],
+     "dim": null,
+     "kicker": "04 · NOT LIFE",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_tubes.jpg",
+     "caption": "Meteorites, volcanoes, hot water.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "All three can build the same molecules.",
+     "stat": [
+      "abiotic",
+      "routes"
+     ],
+     "dim": null,
+     "kicker": "04 · NOT LIFE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tube241.jpg",
+     "caption": "The rover cannot separate the two.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Biology and geology look identical to its instruments.",
+     "stat": [
+      "in situ",
+      "limits"
+     ],
+     "dim": null,
+     "kicker": "04 · NOT LIFE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/team.jpg",
+     "caption": "NASA says it plainly: not evidence of life.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A potential biosignature needs Earth labs.",
+     "stat": [
+      "needs",
+      "Earth labs"
+     ],
+     "dim": null,
+     "kicker": "04 · NOT LIFE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 8,
+   "audio": "/home/user/.cache/ep86/audio/S05.mp3",
+   "title": "43 Tubes, 30 Sealed",
+   "sub": "Two worlds, one depot",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes_install.jpg",
+     "caption": "43 tubes went to Mars.",
+     "credit": "NASA/JPL-Caltech/KSC",
+     "note": "38 for samples, 5 witness tubes.",
+     "stat": [
+      "43",
+      "tubes"
+     ],
+     "dim": null,
+     "kicker": "05 · TUBES",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes33.jpg",
+     "caption": "30 are filled.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Rock, regolith, and one atmospheric sample.",
+     "stat": [
+      "30",
+      "filled"
+     ],
+     "dim": null,
+     "kicker": "05 · TUBES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/depot.jpg",
+     "caption": "10 lie on the ground at Three Forks.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "The first sample depot on another world.",
+     "stat": [
+      "Three Forks",
+      "depot"
+     ],
+     "dim": null,
+     "kicker": "05 · TUBES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/watson.jpg",
+     "caption": "Each tube has a serial number.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Logged, photographed, and left for a future mission.",
+     "stat": [
+      "serial",
+      "logged"
+     ],
+     "dim": null,
+     "kicker": "05 · TUBES",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 9,
+   "audio": "/home/user/.cache/ep86/audio/X3.mp3",
+   "title": "Sealed for Earth",
+   "sub": "Sterile tubes, Martian rock",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_tubes.jpg",
+     "caption": "A selfie with nine tubes.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The rover photographed its own depot.",
+     "stat": [
+      "nine",
+      "tubes"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes_install.jpg",
+     "caption": "Sterile before launch.",
+     "credit": "NASA/JPL-Caltech/KSC",
+     "note": "Tubes sealed in a clean room, then opened only on Mars.",
+     "stat": [
+      "cleanroom",
+      "sterile"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/depot.jpg",
+     "caption": "Two worlds, one depot.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Backup copies in case the rover fails.",
+     "stat": [
+      "backup",
+      "depot"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 10,
+   "audio": "/home/user/.cache/ep86/audio/S06.mp3",
+   "title": "The Mission That Was Cancelled",
+   "sub": "The FY2026 budget",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/landing.jpg",
+     "caption": "Mars Sample Return was the plan.",
+     "credit": "NASA/Bill Ingalls",
+     "note": "NASA and ESA: bring the tubes home.",
+     "stat": [
+      "NASA + ESA",
+      "plan"
+     ],
+     "dim": null,
+     "kicker": "06 · CANCELLED",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/team.jpg",
+     "caption": "Cost grew to $8-11 billion.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The architecture stayed unaffordable.",
+     "stat": [
+      "$8-11B",
+      "cost"
+     ],
+     "dim": null,
+     "kicker": "06 · CANCELLED",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_tubes.jpg",
+     "caption": "January 2026: the budget ended it.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The FY2026 law did not support the programme.",
+     "stat": [
+      "FY2026",
+      "cancelled"
+     ],
+     "dim": null,
+     "kicker": "06 · CANCELLED",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes33.jpg",
+     "caption": "$110M kept the technology alive.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "A new architecture team reports at the end of 2027.",
+     "stat": [
+      "2027",
+      "new plan"
+     ],
+     "dim": null,
+     "kicker": "06 · CANCELLED",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 11,
+   "audio": "/home/user/.cache/ep86/audio/S07.mp3",
+   "title": "The Rover Keeps Driving",
+   "sub": "A marathon on Mars",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/dustdevil.jpg",
+     "caption": "The rover did not stop.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "A dust devil photobombed its 1,500th sol selfie.",
+     "stat": [
+      "sol 1500",
+      "dust devil"
+     ],
+     "dim": null,
+     "kicker": "07 · STILL HERE",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/vanzyl.jpg",
+     "caption": "A marathon on Mars.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "More than 42 km driven by June 2026.",
+     "stat": [
+      "42.2 km",
+      "driven"
+     ],
+     "dim": null,
+     "kicker": "07 · STILL HERE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "October 2026: \"Singita\".",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "The first new sample in more than a year.",
+     "stat": [
+      "sol 2018",
+      "new core"
+     ],
+     "dim": null,
+     "kicker": "07 · STILL HERE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tube241.jpg",
+     "caption": "Five empty tubes left.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Room for the best rocks still to come.",
+     "stat": [
+      "5",
+      "empty tubes"
+     ],
+     "dim": null,
+     "kicker": "07 · STILL HERE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 12,
+   "audio": "/home/user/.cache/ep86/audio/X4.mp3",
+   "title": "Still Working",
+   "sub": "Sol 2018 and counting",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/jezero_climb.jpg",
+     "caption": "The climb out of Jezero.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "The crater rim, mapped metre by metre.",
+     "stat": [
+      "rim",
+      "mapped"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/dustdevil.jpg",
+     "caption": "Wind, dust, and a working rover.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Four years past its prime mission.",
+     "stat": [
+      "4+ yr",
+      "extended"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/delta.jpg",
+     "caption": "And the delta behind it.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Where the story started.",
+     "stat": [
+      "delta",
+      "Jezero"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 13,
+   "audio": "/home/user/.cache/ep86/audio/S08.mp3",
+   "title": "The Bigger Picture",
+   "sub": "Samples, stranded",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/tubes33.jpg",
+     "caption": "One side: samples that could answer it.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The best suite of Mars rocks ever collected.",
+     "stat": [
+      "best",
+      "samples"
+     ],
+     "dim": null,
+     "kicker": "08 · PICTURE",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_tubes.jpg",
+     "caption": "Other side: no funded way home.",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "The tubes wait on the surface.",
+     "stat": [
+      "unfunded",
+      "return"
+     ],
+     "dim": null,
+     "kicker": "08 · PICTURE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/delta.jpg",
+     "caption": "China may try in 2028.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Tianwen-3 targets its own samples, not these.",
+     "stat": [
+      "Tianwen-3",
+      "2028"
+     ],
+     "dim": null,
+     "kicker": "08 · PICTURE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/cheyava_ws.jpg",
+     "caption": "The rock stays.",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS",
+     "note": "Sealed, logged, and out of reach.",
+     "stat": [
+      "Mars",
+      "2026"
+     ],
+     "dim": null,
+     "kicker": "08 · PICTURE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep86/audio/S09.mp3",
+   "title": "So, What Now?",
+   "sub": "The question we should ask",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/selfie_cheyava.jpg",
+     "caption": "So: what would you spend it on?",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "note": "Earth problems, or a rock 225 million km away?",
+     "stat": [
+      "choice",
+      "question"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/landing.jpg",
+     "caption": "Mission control, 18 February 2021.",
+     "credit": "NASA/Bill Ingalls",
+     "note": "They got the rover there. Getting samples back is harder.",
+     "stat": [
+      "2021",
+      "JPL"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep86/plate/team.jpg",
+     "caption": "Sources and credits: description.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Every number in this episode is referenced.",
+     "stat": [
+      "sources",
+      "linked"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

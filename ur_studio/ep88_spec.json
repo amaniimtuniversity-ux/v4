@@ -1,0 +1,879 @@
+{
+ "ep": 88,
+ "title": "Saturn Has 293 Moons",
+ "tagline": "One planet, 293 moons — and only eight you would call a world",
+ "cta": "Which moon would you visit? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep88",
+ "music": "/home/user/.cache/ep88/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep88_saturn_293_moons.mp4",
+ "short_prefix": "/home/user/ep88_short",
+ "short_chapters": [
+  "S00",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep88/audio/S00.mp3",
+   "title": "293 Moons",
+   "sub": "Saturn, and everything circling it",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "SATURN HAS 293 MOONS.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Confirmed by the IAU, as counted in June 2026.",
+     "stat": [
+      "293",
+      "moons"
+     ],
+     "dim": null,
+     "kicker": "SATURN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/ring_moons.jpg",
+     "caption": "EARTH HAS ONE.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Mars has 2. Jupiter has 115. Saturn has 293.",
+     "stat": [
+      "1",
+      "Earth"
+     ],
+     "dim": null,
+     "kicker": "SATURN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/mimas.jpg",
+     "caption": "ONLY EIGHT ARE BIG.",
+     "credit": "NASA/JPL/SSI",
+     "note": "The other 285 are fragments, a few kilometres across.",
+     "stat": [
+      "8",
+      "big moons"
+     ],
+     "dim": null,
+     "kicker": "SATURN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus_geysers.jpg",
+     "caption": "AND ONE OF THEM IS SHOOTING WATER INTO SPACE.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Enceladus, seen from Cassini, backlit by the Sun.",
+     "stat": [
+      "plumes",
+      "Enceladus"
+     ],
+     "dim": null,
+     "kicker": "SATURN · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep88/audio/S01.mp3",
+   "title": "The Count",
+   "sub": "Saturn 293, Jupiter 115",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "293. 115. 29. 16. 2. 1.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Saturn, Jupiter, Uranus, Neptune, Mars, Earth.",
+     "stat": [
+      "293",
+      "Saturn"
+     ],
+     "dim": null,
+     "kicker": "01 · THE COUNT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/dione_mosaic.jpg",
+     "caption": "ONLY 25 SATELLITES ARE REGULAR.",
+     "credit": "NASA/JPL/SSI/LPI",
+     "note": "They orbit close, in Saturn's equatorial plane, and formed with the planet.",
+     "stat": [
+      "25",
+      "regular"
+     ],
+     "dim": null,
+     "kicker": "01 · THE COUNT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/phoebe_close.jpg",
+     "caption": "268 ARE IRREGULAR.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Far out, tilted, and often orbiting backwards.",
+     "stat": [
+      "268",
+      "irregular"
+     ],
+     "dim": null,
+     "kicker": "01 · THE COUNT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/rhea_globe.jpg",
+     "caption": "SATURN ALONE HAS MORE MOONS THAN EVERY OTHER PLANET COMBINED.",
+     "credit": "NASA/JPL/SSI",
+     "note": "293 against 163 for all the other planets.",
+     "stat": [
+      "293",
+      "vs 163"
+     ],
+     "dim": null,
+     "kicker": "01 · THE COUNT",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/.cache/ep88/audio/S02.mp3",
+   "title": "How You Find One",
+   "sub": "Magnitude 27, three kilometres wide",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/ring_moons.jpg",
+     "caption": "THE NEW ONES ARE BARELY THERE.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Apparent magnitude 25 to 27. A few kilometres wide.",
+     "stat": [
+      "mag 25-27",
+      "faint"
+     ],
+     "dim": null,
+     "kicker": "02 · FINDING THEM",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_rings.jpg",
+     "caption": "SO ASTRONOMERS STACK THE SKY.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Many long exposures, shifted to follow Saturn, then added together.",
+     "stat": [
+      "shift",
+      "and stack"
+     ],
+     "dim": null,
+     "kicker": "02 · FINDING THEM",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/pan.jpg",
+     "caption": "MARCH 2025: 128 MOONS IN ONE DAY.",
+     "credit": "NASA/JPL/SSI",
+     "note": "The IAU confirmed them all at once. The count reached 274.",
+     "stat": [
+      "128",
+      "one day"
+     ],
+     "dim": null,
+     "kicker": "02 · FINDING THEM",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 4,
+   "audio": "/home/user/.cache/ep88/audio/X1.mp3",
+   "title": "By the Numbers",
+   "sub": "Two numbers that matter",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "293 confirmed moons.",
+     "credit": "NASA/JPL/SSI",
+     "note": "NASA's figure, as of August 2026.",
+     "stat": [
+      "293",
+      "confirmed"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/dione_mosaic.jpg",
+     "caption": "25 regular. 268 irregular.",
+     "credit": "NASA/JPL/SSI/LPI",
+     "note": "Two different families, two different histories.",
+     "stat": [
+      "25 / 268",
+      "families"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/rhea_globe.jpg",
+     "caption": "Only 63 have names.",
+     "credit": "NASA/JPL/SSI",
+     "note": "67 carry permanent numbers. The rest are still S/ labels.",
+     "stat": [
+      "63",
+      "named"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 5,
+   "audio": "/home/user/.cache/ep88/audio/S03.mp3",
+   "title": "Titan",
+   "sub": "Bigger than Mercury",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/titan_haze.jpg",
+     "caption": "TITAN: 5,150 KILOMETRES.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Wider than Mercury, and second only to Ganymede.",
+     "stat": [
+      "5,150 km",
+      "Titan"
+     ],
+     "dim": null,
+     "kicker": "03 · TITAN",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/titan_lakes.jpg",
+     "caption": "THE ONLY MOON WITH A REAL ATMOSPHERE.",
+     "credit": "NASA/JPL/ASI/Univ. Arizona",
+     "note": "95% nitrogen, surface pressure about 1.5 times Earth's.",
+     "stat": [
+      "95% N2",
+      "atmosphere"
+     ],
+     "dim": null,
+     "kicker": "03 · TITAN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/titan_haze.jpg",
+     "caption": "AND LAKES ON THE SURFACE.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Methane and ethane. It rains methane there, not water.",
+     "stat": [
+      "CH4",
+      "lakes"
+     ],
+     "dim": null,
+     "kicker": "03 · TITAN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/titan_lakes.jpg",
+     "caption": "RADAR SAW THEM FIRST.",
+     "credit": "NASA/JPL/ASI/Univ. Arizona",
+     "note": "Cassini mapped dark, flat, liquid-filled basins near the poles.",
+     "stat": [
+      "lakes",
+      "radar"
+     ],
+     "dim": null,
+     "kicker": "03 · TITAN",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/.cache/ep88/audio/S04.mp3",
+   "title": "Enceladus",
+   "sub": "A plume you can fly through",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus_geysers.jpg",
+     "caption": "ENCELADUS: 504 KILOMETRES.",
+     "credit": "NASA/JPL/SSI",
+     "note": "And it is venting its ocean straight into space.",
+     "stat": [
+      "504 km",
+      "Enceladus"
+     ],
+     "dim": null,
+     "kicker": "04 · ENCELADUS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus_crescent.jpg",
+     "caption": "CASSINI FLEW THROUGH THE PLUMES.",
+     "credit": "NASA/JPL/SSI",
+     "note": "It tasted the spray without ever landing.",
+     "stat": [
+      "fly",
+      "through"
+     ],
+     "dim": null,
+     "kicker": "04 · ENCELADUS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus.jpg",
+     "caption": "961 SALT GRAINS, FIVE KINDS OF SALT.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Sodium chloride, carbonate, phosphate, hydroxide, potassium.",
+     "stat": [
+      "5",
+      "salt types"
+     ],
+     "dim": null,
+     "kicker": "04 · ENCELADUS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_rings.jpg",
+     "caption": "AND FRESHLY MADE ORGANICS.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Grains minutes old, carrying carbon chemistry from the ocean.",
+     "stat": [
+      "minutes",
+      "old"
+     ],
+     "dim": null,
+     "kicker": "04 · ENCELADUS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 7,
+   "audio": "/home/user/.cache/ep88/audio/X2.mp3",
+   "title": "Ocean Worlds",
+   "sub": "Oceans under ice",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus_crescent.jpg",
+     "caption": "An ocean 26-31 km deep.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Under an ice shell, over a rocky core.",
+     "stat": [
+      "26-31 km",
+      "deep"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/mimas.jpg",
+     "caption": "And Mimas has one too.",
+     "credit": "NASA/JPL/SSI",
+     "note": "20-30 km below the ice, found in 2024.",
+     "stat": [
+      "20-30 km",
+      "below"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus.jpg",
+     "caption": "Both have the ingredients.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Water, salt, carbon, and an energy source.",
+     "stat": [
+      "water",
+      "carbon"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 8,
+   "audio": "/home/user/.cache/ep88/audio/S05.mp3",
+   "title": "Mimas",
+   "sub": "The Death Star with an ocean",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/mimas.jpg",
+     "caption": "MIMAS LOOKS LIKE THE DEATH STAR.",
+     "credit": "NASA/JPL/SSI",
+     "note": "A 130-kilometre crater: one third of its own diameter.",
+     "stat": [
+      "130 km",
+      "crater"
+     ],
+     "dim": null,
+     "kicker": "05 · MIMAS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/rhea_globe.jpg",
+     "caption": "AND NOTHING ELSE ON ITS SURFACE.",
+     "credit": "NASA/JPL/SSI",
+     "note": "No cracks, no smooth plains, no sign of an ocean.",
+     "stat": [
+      "no",
+      "signs"
+     ],
+     "dim": null,
+     "kicker": "05 · MIMAS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/dione_mosaic.jpg",
+     "caption": "UNTIL THE ORBIT GAVE IT AWAY.",
+     "credit": "NASA/JPL/SSI/LPI",
+     "note": "Small wobbles in its motion required a hidden, liquid layer.",
+     "stat": [
+      "wobble",
+      "libration"
+     ],
+     "dim": null,
+     "kicker": "05 · MIMAS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "ITS OCEAN IS 5-15 MILLION YEARS OLD.",
+     "credit": "NASA/JPL/SSI",
+     "note": "So young the surface has not had time to react.",
+     "stat": [
+      "5-15 Myr",
+      "young"
+     ],
+     "dim": null,
+     "kicker": "05 · MIMAS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/.cache/ep88/audio/S06.mp3",
+   "title": "The Weird Ones",
+   "sub": "Two faces, a sponge, a ravioli",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/iapetus_glob.jpg",
+     "caption": "IAPETUS HAS TWO FACES.",
+     "credit": "NASA/JPL/SSI",
+     "note": "One hemisphere near-white, the other almost black.",
+     "stat": [
+      "2",
+      "colours"
+     ],
+     "dim": null,
+     "kicker": "06 · WEIRD ONES",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/iapetus_glob.jpg",
+     "caption": "AND A RIDGE 1,300 KILOMETRES LONG.",
+     "credit": "NASA/JPL/SSI",
+     "note": "A wall of ice running along its equator.",
+     "stat": [
+      "1,300 km",
+      "ridge"
+     ],
+     "dim": null,
+     "kicker": "06 · WEIRD ONES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/hyperion_fc.jpg",
+     "caption": "HYPERION IS A SPONGE.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Deep pits everywhere, and a density lower than water ice.",
+     "stat": [
+      "porous",
+      "Hyperion"
+     ],
+     "dim": null,
+     "kicker": "06 · WEIRD ONES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/pan.jpg",
+     "caption": "PAN IS A RAVIOLI.",
+     "credit": "NASA/JPL/SSI",
+     "note": "A ridge of ring material piled up around its equator.",
+     "stat": [
+      "ravioli",
+      "Pan"
+     ],
+     "dim": null,
+     "kicker": "06 · WEIRD ONES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/phoebe_close.jpg",
+     "caption": "PHOEBE ORBITS BACKWARDS.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Dark, cratered, and probably not born at Saturn at all.",
+     "stat": [
+      "retrograde",
+      "Phoebe"
+     ],
+     "dim": null,
+     "kicker": "06 · WEIRD ONES",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 10,
+   "audio": "/home/user/.cache/ep88/audio/X3.mp3",
+   "title": "Three Odd Shapes",
+   "sub": "Iapetus, Hyperion, Pan",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/iapetus_glob.jpg",
+     "caption": "One moon, two hemispheres.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Iapetus: a boundary you can see from Earth.",
+     "stat": [
+      "Iapetus",
+      "dichotomy"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/hyperion_fc.jpg",
+     "caption": "A moon that is mostly holes.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Hyperion's craters have flat floors and no rims.",
+     "stat": [
+      "Hyperion",
+      "sponge"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/pan.jpg",
+     "caption": "A moon shaped by its own ring.",
+     "credit": "NASA/JPL/SSI",
+     "note": "An equatorial ridge, built from ring debris.",
+     "stat": [
+      "Pan",
+      "equator"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 11,
+   "audio": "/home/user/.cache/ep88/audio/S07.mp3",
+   "title": "Where They Came From",
+   "sub": "Captured, then shattered",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/phoebe_close.jpg",
+     "caption": "MOST OF THE 293 WERE NOT BORN AT SATURN.",
+     "credit": "NASA/JPL/SSI",
+     "note": "They were captured, then broken apart.",
+     "stat": [
+      "captured",
+      "then shattered"
+     ],
+     "dim": null,
+     "kicker": "07 · ORIGINS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/ring_moons.jpg",
+     "caption": "210 ORBIT THE WRONG WAY.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Retrograde. Against the direction Saturn spins.",
+     "stat": [
+      "210",
+      "retrograde"
+     ],
+     "dim": null,
+     "kicker": "07 · ORIGINS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_rings.jpg",
+     "caption": "ONE COLLISION, A FEW HUNDRED MILLION YEARS AGO.",
+     "credit": "NASA/JPL/SSI",
+     "note": "The fragments scatter, and keep scattering.",
+     "stat": [
+      "1",
+      "collision"
+     ],
+     "dim": null,
+     "kicker": "07 · ORIGINS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/dione_mosaic.jpg",
+     "caption": "THE COUNT IS A FOSSIL RECORD.",
+     "credit": "NASA/JPL/SSI/LPI",
+     "note": "Each number is a piece of one old break-up.",
+     "stat": [
+      "fossil",
+      "record"
+     ],
+     "dim": null,
+     "kicker": "07 · ORIGINS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep88/audio/S08.mp3",
+   "title": "The Number Will Change",
+   "sub": "No definition of a moon",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_rings.jpg",
+     "caption": "THERE IS NO OFFICIAL DEFINITION OF A MOON.",
+     "credit": "NASA/JPL/SSI",
+     "note": "The IAU has never drawn the line.",
+     "stat": [
+      "no",
+      "definition"
+     ],
+     "dim": null,
+     "kicker": "08 · THE COUNT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "150 MOONLETS ARE EMBEDDED IN THE RINGS.",
+     "credit": "NASA/JPL/SSI",
+     "note": "They are not counted. Nobody agrees where a particle ends.",
+     "stat": [
+      "150+",
+      "moonlets"
+     ],
+     "dim": null,
+     "kicker": "08 · THE COUNT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/ring_moons.jpg",
+     "caption": "THE SEARCH IS NOT FINISHED.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Complete to 3 km at Saturn. 8 km at Uranus. 14 km at Neptune.",
+     "stat": [
+      "3 km",
+      "limit"
+     ],
+     "dim": null,
+     "kicker": "08 · THE COUNT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/titan_haze.jpg",
+     "caption": "SO 293 IS A DATE, NOT A FACT.",
+     "credit": "NASA/JPL/SSI",
+     "note": "The next survey will change it again.",
+     "stat": [
+      "293",
+      "June 2026"
+     ],
+     "dim": null,
+     "kicker": "08 · THE COUNT",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/.cache/ep88/audio/X4.mp3",
+   "title": "Still Counting",
+   "sub": "Where the search stops",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "Saturn: 293. Jupiter: 115.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Both are still growing.",
+     "stat": [
+      "293 / 115",
+      "counts"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/rhea_globe.jpg",
+     "caption": "Rhea: 1,527 km across.",
+     "credit": "NASA/JPL/SSI",
+     "note": "The second-largest moon of Saturn, and almost all ice.",
+     "stat": [
+      "1,527 km",
+      "Rhea"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/dione_mosaic.jpg",
+     "caption": "Dione: bright ice cliffs.",
+     "credit": "NASA/JPL/SSI/LPI",
+     "note": "Wispy terrain, and a possible ocean deep inside.",
+     "stat": [
+      "Dione",
+      "ice"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep88/audio/S09.mp3",
+   "title": "Rocks or Worlds?",
+   "sub": "What gets counted",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/saturn_equinox.jpg",
+     "caption": "SO WHICH NUMBER MATTERS?",
+     "credit": "NASA/JPL/SSI",
+     "note": "The 293, or the eight you could stand on?",
+     "stat": [
+      "293",
+      "or 8"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/mimas.jpg",
+     "caption": "MIMAS HIDES AN OCEAN NOBODY EXPECTED.",
+     "credit": "NASA/JPL/SSI",
+     "note": "Because its orbit wobbled.",
+     "stat": [
+      "hidden",
+      "ocean"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/enceladus_geysers.jpg",
+     "caption": "ENCELADUS IS ALREADY THROWING ITS OCEAN AT US.",
+     "credit": "NASA/JPL/SSI",
+     "note": "All we have to do is catch it.",
+     "stat": [
+      "free",
+      "sample"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep88/plate/iapetus_glob.jpg",
+     "caption": "AND THE REST ARE STILL WAITING FOR NAMES.",
+     "credit": "NASA/JPL/SSI",
+     "note": "226 of the 293 have a label, not a name.",
+     "stat": [
+      "226",
+      "unnamed"
+     ],
+     "dim": null,
+     "kicker": "09 · NOW",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "ep": 83,
+ "title": "Psyche: Ek Grah Ka Dil",
+ "tagline": "Ek pathar, 1852 se, jo shayad kisi duniya ka core hai",
+ "cta": "Agar woh sach mein core hai \u2014 aap kya jaanna chahenge? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep83",
+ "music": "/home/user/.cache/ep83/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep83_psyche.mp4",
+ "short_prefix": "/home/user/ep83_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep83/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Ek pathar jo loha jaisa dikhta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "metal meteorite",
+      "analogue"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launch.jpg",
+     "caption": "Ab ek spacecraft uski taraf ja raha hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Psyche",
+      "2023"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/ceres.jpg",
+     "caption": "Belt mein \u2014 Mars aur Jupiter ke beech.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "main belt",
+      "2.5-3.3 AU"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep83/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launchprep.jpg",
+     "caption": "Athara sau bawan: pehli baar dekha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "17 Mar 1852",
+      "de Gasparis"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Loha aur nickel: Mars par mila sample.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "iron meteorite",
+      "Curiosity"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/ceres.jpg",
+     "caption": "Ek chakkar, chaar point do ghante.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4.2 h",
+      "rotation"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep83/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/imager.jpg",
+     "caption": "Do aankhein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/magnetometer.jpg",
+     "caption": "Ek mast.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsnhybrid.jpg",
+     "caption": "Ek dish.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep83/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Das hazaar quadrillion: ek thought experiment.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2017",
+      "estimate"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/grns.jpg",
+     "caption": "Sirf tees se saath percent metal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30-60%",
+      "by volume"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/ceres.jpg",
+     "caption": "Itna metal aaya to keemat zero.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "supply",
+      "price"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep83/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Core: do hazaar nau sau kilometer neeche.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2,900 km",
+      "5,400 C"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/grns.jpg",
+     "caption": "Elements: yahi andar se aate hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "spectrometer",
+      "gamma + neutron"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launch.jpg",
+     "caption": "Jawab 2029 mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Psyche",
+      "arrival"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep83/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsoc.jpg",
+     "caption": "Ek laser.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/imager.jpg",
+     "caption": "Ek camera.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launchprep.jpg",
+     "caption": "Ek safed kamra.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep83/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thruster.jpg",
+     "caption": "Chaar Hall thrusters, ek samay ek.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "SPT-140",
+      "Hall effect"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launch.jpg",
+     "caption": "Terah October, do hazaar teis.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 Oct 2023",
+      "Falcon Heavy"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thrusters2.jpg",
+     "caption": "Do sau pachaas millinewton.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "250 mN",
+      "\u2248 1 AA battery"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep83/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/marsmosaic.jpg",
+     "caption": "Mars, Psyche ki camera se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "15 May 2026",
+      "flyby"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/imager.jpg",
+     "caption": "Char hazaar chhe sau nau kilometer se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4,609 km",
+      "closest"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsnhybrid.jpg",
+     "caption": "Doppler: raasta sahi hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "DSN",
+      "confirmed"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep83/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thrusters2.jpg",
+     "caption": "Ek nozzle.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/magnetometer.jpg",
+     "caption": "Ek magnetometer.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsnhybrid.jpg",
+     "caption": "Ek bada antenna.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep83/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Asteroid pehli baar: paanch sau pixel.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2029",
+      "first image"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/grns.jpg",
+     "caption": "Chhabbis mahine, paanch orbits.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Aug 2029",
+      "Nov 2031"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thruster.jpg",
+     "caption": "July ke aakhir: capture.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jul 2029",
+      "arrival"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep83/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/imager.jpg",
+     "caption": "Do imager, alag wavelength.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "imager",
+      "pair"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/magnetometer.jpg",
+     "caption": "Purana field? Dynamo ka nishaan.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "magnetometer",
+      "dynamo"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/grns.jpg",
+     "caption": "Elements ki list, orbit se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "GRNS",
+      "composition"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep83/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsoc.jpg",
+     "caption": "DSOC: laser, radio ki jagah.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "first light",
+      "Nov 2023"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsnhybrid.jpg",
+     "caption": "Goldstone: hybrid antenna.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "DSS-23",
+      "optical + radio"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/laserbeacon.jpg",
+     "caption": "Do sau sarsath megabit, deep space se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Dec 2023",
+      "267 Mbps"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep83/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launch.jpg",
+     "caption": "Ek pathar, ek sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2029",
+      "Psyche"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Na khadaan, na sona.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "science",
+      "not mining"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launchprep.jpg",
+     "caption": "Aur ek dil, jo abhi bhi khula hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "core?",
+      "2029"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep83/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/dsnhybrid.jpg",
+     "caption": "Ek dish, aasman ki taraf.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/marsmosaic.jpg",
+     "caption": "Ek nazara.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/ceres.jpg",
+     "caption": "Aur ek pathar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

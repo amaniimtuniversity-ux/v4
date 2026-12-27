@@ -1,0 +1,851 @@
+{
+ "ep": 89,
+ "title": "The Camera That Films the Sky",
+ "tagline": "3,200 megapixels, 10 years, and one very large map of the universe",
+ "cta": "What would you point it at? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep89",
+ "music": "/home/user/.cache/ep89/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep89_camera_that_films_the_sky.mp4",
+ "short_prefix": "/home/user/ep89_short",
+ "short_chapters": [
+  "S00",
+  "S03",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep89/audio/S00.mp3",
+   "title": "3.2 Gigapixels",
+   "sub": "Rubin, and the sky it is filming",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_milkyway.jpg",
+     "caption": "THIS CAMERA IS 3,200 MEGAPIXELS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The largest digital camera ever built for astronomy, on Cerro Pachón in Chile.",
+     "stat": [
+      "3,200",
+      "megapixels"
+     ],
+     "dim": null,
+     "kicker": "RUBIN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_globe.jpg",
+     "caption": "IT FOUND 50,000 ASTEROIDS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Nearly all of them new. Count from 8 December 2026.",
+     "stat": [
+      "50,000",
+      "asteroids"
+     ],
+     "dim": null,
+     "kicker": "RUBIN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_twilight.jpg",
+     "caption": "IN SIX MONTHS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The survey began in June 2026 and runs for ten years.",
+     "stat": [
+      "6",
+      "months"
+     ],
+     "dim": null,
+     "kicker": "RUBIN · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/trifid.jpg",
+     "caption": "AND IT HAS BARELY STARTED.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The Trifid and Lagoon nebulae, first Rubin images, June 2025.",
+     "stat": [
+      "first",
+      "look"
+     ],
+     "dim": null,
+     "kicker": "RUBIN · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep89/audio/S01.mp3",
+   "title": "The Camera",
+   "sub": "3,200 megapixels, 189 sensors",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/lens.jpg",
+     "caption": "A 1.5-METRE LENS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Three mirrors, one lens, and a filter wheel that swaps in seconds.",
+     "stat": [
+      "1.5 m",
+      "lens"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CAMERA",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/camera.jpg",
+     "caption": "189 SENSORS. 3.2 GIGAPIXELS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The focal plane is the size of a car.",
+     "stat": [
+      "189",
+      "CCDs"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CAMERA",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/virgo.jpg",
+     "caption": "ONE IMAGE, 400 ULTRA HD SCREENS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "That is how much sky goes into a single exposure.",
+     "stat": [
+      "400",
+      "TVs"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CAMERA",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "AND 20 TERABYTES EVERY NIGHT.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "About the size of five million songs, filmed through a hole in a dome.",
+     "stat": [
+      "20 TB",
+      "per night"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CAMERA",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/.cache/ep89/audio/S02.mp3",
+   "title": "The Mountain",
+   "sub": "Cerro Pachón, 2,682 m",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/daytime.jpg",
+     "caption": "CERRO PACHÓN, 2,682 METRES.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Chile. Built for about 800 million dollars.",
+     "stat": [
+      "2,682 m",
+      "Chile"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MOUNTAIN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_twilight.jpg",
+     "caption": "AN 8.4-METRE MIRROR.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The Simonyi Survey Telescope. Two mirrors and a camera that auto-focuses itself.",
+     "stat": [
+      "8.4 m",
+      "mirror"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MOUNTAIN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "40 FULL MOONS PER SHOT.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "That is the field of view, every 30 seconds.",
+     "stat": [
+      "40×",
+      "full Moon"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MOUNTAIN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_milkyway.jpg",
+     "caption": "AND IT CAN MOVE IN SECONDS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Point, shoot, move, repeat. All night, every clear night.",
+     "stat": [
+      "seconds",
+      "to move"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MOUNTAIN",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/.cache/ep89/audio/S03.mp3",
+   "title": "The Haul",
+   "sub": "50,000 asteroids in months",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_dist.jpg",
+     "caption": "THE FIRST SIX WEEKS FOUND 11,000.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Summer 2025 test data. 1.5 months of the sky.",
+     "stat": [
+      "11,000",
+      "asteroids"
+     ],
+     "dim": null,
+     "kicker": "03 · THE HAUL",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_globe.jpg",
+     "caption": "BY DECEMBER, 50,000.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "A map of new asteroid discoveries, 8 December 2026.",
+     "stat": [
+      "50,000",
+      "new"
+     ],
+     "dim": null,
+     "kicker": "03 · THE HAUL",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_info.jpg",
+     "caption": "33 OF THEM COME NEAR EARTH.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The largest is about 500 metres across. None is a threat.",
+     "stat": [
+      "33",
+      "near-Earth"
+     ],
+     "dim": null,
+     "kicker": "03 · THE HAUL",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/ed138_orbit.jpg",
+     "caption": "AND 380 ARE BEYOND NEPTUNE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Trans-Neptunian objects, in orbits nobody had mapped.",
+     "stat": [
+      "380",
+      "TNOs"
+     ],
+     "dim": null,
+     "kicker": "03 · THE HAUL",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/.cache/ep89/audio/X1.mp3",
+   "title": "The Hardware",
+   "sub": "Eight metres, three gigapixels",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/camera.jpg",
+     "caption": "One camera, 189 sensors.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The largest focal plane astronomy has ever flown or built.",
+     "stat": [
+      "189",
+      "CCDs"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_twilight.jpg",
+     "caption": "8.4-metre mirror.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "A mountain in Chile, a mirror the size of a living room.",
+     "stat": [
+      "8.4 m",
+      "mirror"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/lens.jpg",
+     "caption": "3,200 megapixels.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "One image is bigger than a wall of screens.",
+     "stat": [
+      "3.2",
+      "gigapixels"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/.cache/ep89/audio/S04.mp3",
+   "title": "The Distant One",
+   "sub": "A dwarf planet candidate",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/ed138_mosaic.jpg",
+     "caption": "A DWARF PLANET CANDIDATE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "2026 ED138, found in Rubin data in 2026. Not yet confirmed.",
+     "stat": [
+      "2026",
+      "ED138"
+     ],
+     "dim": null,
+     "kicker": "04 · FAR OUT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/ed138_orbit.jpg",
+     "caption": "FURTHER OUT THAN ANYTHING FINDS US.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Its orbit keeps it in the cold outer dark, for thousands of years at a time.",
+     "stat": [
+      "beyond",
+      "Neptune"
+     ],
+     "dim": null,
+     "kicker": "04 · FAR OUT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "AND ONE THAT TAKES 8,000 YEARS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "2025 NQ585: a 10-kilometre object on an 8,000-year orbit, from near the Oort Cloud.",
+     "stat": [
+      "8,000",
+      "years"
+     ],
+     "dim": null,
+     "kicker": "04 · FAR OUT",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/.cache/ep89/audio/S05.mp3",
+   "title": "Finding Them",
+   "sub": "Software does the searching",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/supernova.jpg",
+     "caption": "A SKY THIS FULL CANNOT BE SEARCHED BY EYE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Hundreds of thousands of galaxies in one field. The moving dots matter.",
+     "stat": [
+      "hundreds",
+      "of thousands"
+     ],
+     "dim": null,
+     "kicker": "05 · FINDING",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_dist.jpg",
+     "caption": "SOFTWARE FINDS THE MOTION.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "THOR fits orbits instead of pairs of pictures — even a single night is enough.",
+     "stat": [
+      "THOR",
+      "orbits"
+     ],
+     "dim": null,
+     "kicker": "05 · FINDING",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_globe.jpg",
+     "caption": "648 MILLION DETECTIONS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Narrowed to 96 million that could be moving. 4,825 confirmed new asteroids.",
+     "stat": [
+      "648M",
+      "detections"
+     ],
+     "dim": null,
+     "kicker": "05 · FINDING",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "35 YEARS OF COMPUTING. DONE IN 5 DAYS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Run on cloud machines, because a single processor would still be going.",
+     "stat": [
+      "5",
+      "days"
+     ],
+     "dim": null,
+     "kicker": "05 · FINDING",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/.cache/ep89/audio/X2.mp3",
+   "title": "What It Found",
+   "sub": "Asteroids, near and far",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_globe.jpg",
+     "caption": "50,000 asteroids.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "New discoveries, as of 8 December 2026.",
+     "stat": [
+      "50,000",
+      "new"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_info.jpg",
+     "caption": "33 near-Earth objects.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "All new. None currently a threat.",
+     "stat": [
+      "33",
+      "NEOs"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/ed138_orbit.jpg",
+     "caption": "380 beyond Neptune.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Including one dwarf planet candidate.",
+     "stat": [
+      "380",
+      "TNOs"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/.cache/ep89/audio/S06.mp3",
+   "title": "The Fast One",
+   "sub": "One spin every 1.9 minutes",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/supernova.jpg",
+     "caption": "ONE ASTEROID SPINS EVERY 1.9 MINUTES.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "A large asteroid. Being that fast should tear it apart.",
+     "stat": [
+      "1.9",
+      "min per spin"
+     ],
+     "dim": null,
+     "kicker": "06 · FAST ONE",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_dist.jpg",
+     "caption": "IT IS THE FASTEST KNOWN OF ITS SIZE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Found by a team at the University of Washington, in the first Rubin data.",
+     "stat": [
+      "fastest",
+      "known"
+     ],
+     "dim": null,
+     "kicker": "06 · FAST ONE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/trifid.jpg",
+     "caption": "AND IT IS STILL IN ONE PIECE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Which tells us how strong a pile of rubble can be.",
+     "stat": [
+      "one",
+      "piece"
+     ],
+     "dim": null,
+     "kicker": "06 · FAST ONE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/.cache/ep89/audio/S07.mp3",
+   "title": "Alerts",
+   "sub": "10 million a night",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/sn_ann.jpg",
+     "caption": "EVERY NIGHT, 10 MILLION ALERTS.",
+     "credit": "RubinObs/NOIRLab · Blanco/DECam",
+     "note": "Each one: something in the sky changed since last time.",
+     "stat": [
+      "10M",
+      "alerts a night"
+     ],
+     "dim": null,
+     "kicker": "07 · ALERTS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/supernova.jpg",
+     "caption": "SENT OUT IN ABOUT A MINUTE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Fast enough that other telescopes can swing round and watch.",
+     "stat": [
+      "60 s",
+      "to alert"
+     ],
+     "dim": null,
+     "kicker": "07 · ALERTS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/sn_ann.jpg",
+     "caption": "A SUPERNOVA, BEFORE AND AFTER.",
+     "credit": "RubinObs/NOIRLab · Blanco/DECam",
+     "note": "SN 2026gzf: the same galaxy, months apart, and a new point of light.",
+     "stat": [
+      "SN 2026gzf",
+      "before/after"
+     ],
+     "dim": null,
+     "kicker": "07 · ALERTS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "AND SOMETIMES, A RIDDLE.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "In 2025 Rubin joined the hunt for a gravitational-wave source, and helped rule out 450 candidates. It is still unexplained.",
+     "stat": [
+      "450",
+      "ruled out"
+     ],
+     "dim": null,
+     "kicker": "07 · ALERTS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/.cache/ep89/audio/X3.mp3",
+   "title": "Every Night",
+   "sub": "20 TB, 1,000 images, 10M alerts",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/camera.jpg",
+     "caption": "20 TB a night.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Written, processed and shipped to astronomers.",
+     "stat": [
+      "20 TB",
+      "per night"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "Up to 1,000 images a night.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Each one 3.2 gigapixels.",
+     "stat": [
+      "1,000",
+      "images"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_globe.jpg",
+     "caption": "10 million alerts a night.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The sky as a live feed.",
+     "stat": [
+      "10M",
+      "alerts"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep89/audio/S08.mp3",
+   "title": "Dark Matter",
+   "sub": "Vera Rubin, and the missing mass",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/virgo.jpg",
+     "caption": "VERA RUBIN FOUND THE MISSING MASS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Galaxies spin too fast for the matter we can see. Something else is there.",
+     "stat": [
+      "dark",
+      "matter"
+     ],
+     "dim": null,
+     "kicker": "08 · DARK MATTER",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/trifid.jpg",
+     "caption": "HER TELESCOPE MAPS 20 BILLION GALAXIES.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Over ten years, in six colours, from one mountain.",
+     "stat": [
+      "20 bn",
+      "galaxies"
+     ],
+     "dim": null,
+     "kicker": "08 · DARK MATTER",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/trifid_ex.jpg",
+     "caption": "AND 200 MILLION STARS IN OUR GALAXY.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "A 3D map of the Milky Way, built one exposure at a time.",
+     "stat": [
+      "200 M",
+      "stars"
+     ],
+     "dim": null,
+     "kicker": "08 · DARK MATTER",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_milkyway.jpg",
+     "caption": "TO SEE HOW DARK ENERGY WORKS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "By measuring how the expansion of the universe has changed.",
+     "stat": [
+      "dark",
+      "energy"
+     ],
+     "dim": null,
+     "kicker": "08 · DARK MATTER",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/.cache/ep89/audio/X4.mp3",
+   "title": "Ten Years",
+   "sub": "800 visits per patch of sky",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_twilight.jpg",
+     "caption": "800 visits per patch of sky.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Over ten years. The same ground, filmed again and again.",
+     "stat": [
+      "800",
+      "visits"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/dome_night.jpg",
+     "caption": "10 years.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "One decade, then the survey ends and the archive stays.",
+     "stat": [
+      "10",
+      "years"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/virgo.jpg",
+     "caption": "20 billion galaxies.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "The largest map of the sky ever attempted.",
+     "stat": [
+      "20 bn",
+      "galaxies"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep89/audio/S09.mp3",
+   "title": "A Movie, Not a Photo",
+   "sub": "What a decade buys",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_milkyway.jpg",
+     "caption": "SO IT IS NOT TAKING PHOTOS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "It is filming.",
+     "stat": [
+      "filming",
+      "the sky"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/asteroid_globe.jpg",
+     "caption": "WHAT IT FOUND IS THE FIRST SIX MONTHS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "50,000 asteroids, and one possible dwarf planet.",
+     "stat": [
+      "6",
+      "months"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/trifid.jpg",
+     "caption": "WHAT IT WILL FIND IS THE NEXT TEN YEARS.",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Anything that moves, brightens, or fades — twice a week.",
+     "stat": [
+      "10",
+      "years"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep89/plate/rubin_twilight.jpg",
+     "caption": "WHAT WOULD YOU POINT IT AT?",
+     "credit": "RubinObs/NOIRLab/SLAC/AURA",
+     "note": "Tell us below — and we will look at the answers.",
+     "stat": [
+      "your",
+      "turn"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,736 @@
+{
+ "ep": 85,
+ "title": "Bennu: Zindagi Ka Kaccha Maal",
+ "tagline": "Ek asteroid ka 121 gram malba, aur zindagi ki chemistry",
+ "cta": "Bennu ka khatra, ya uske andar ki chemistry — aap kya jaanna chahenge?",
+ "outro_sub": "Sources, image credits aur music attribution description mein.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep85",
+ "music": "/home/user/.cache/ep83/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.0,
+ "out": "/home/user/ep85_bennu_zindagi_ka_kaccha_maal.mp4",
+ "short_prefix": "/home/user/ep85_short",
+ "short_chapters": [
+  "S02",
+  "S05",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep85/audio/S00.mp3",
+   "title": "Ek Capsule, Utah Ke Registan Mein",
+   "sub": "24 September 2023",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/capsule1.jpg",
+     "caption": "Utah: capsule cleanroom mein.",
+     "credit": "NASA/Keegan Barber",
+     "note": "Curation team, 24 Sept 2023 — capsule abhi garam tha.",
+     "stat": [
+      "24 Sep 2023",
+      "UTTR"
+     ],
+     "dim": null,
+     "kicker": "01 · WAPSI"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "Andar se aaya maal: patthar aur dhool.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "Bennu ki satah, MapCam se — 500 m ka asteroid.",
+     "stat": [
+      "500 m",
+      "Bennu"
+     ],
+     "dim": null,
+     "kicker": "01 · WAPSI"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/canister.jpg",
+     "caption": "Aur canister khola — to andar yeh tha.",
+     "credit": "NASA/JSC · Blumenfeld & Aebersold",
+     "note": "TAGSAM head, canister ke andar; upar fine dust ki coating.",
+     "stat": [
+      "121.6 g",
+      "sample"
+     ],
+     "dim": null,
+     "kicker": "01 · WAPSI"
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep85/audio/S01.mp3",
+   "title": "Bennu Kya Hai",
+   "sub": "500 m, 4.5 arab saal purana",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "Bennu: thos pathar nahi, malbe ka dher.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "Rubble pile — ek bade asteroid ke tootne ke baad juda.",
+     "stat": [
+      "rubble pile",
+      "C-type"
+     ],
+     "dim": null,
+     "kicker": "02 · ASTEROID"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/gravel.jpg",
+     "caption": "Har daana 4.5 arab saal purana.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Sample slide par — suraj ke banne ke waqt ka material.",
+     "stat": [
+      "4.5 Gyr",
+      "pristine"
+     ],
+     "dim": null,
+     "kicker": "02 · ASTEROID"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/vial.jpg",
+     "caption": "Yeh maal dharti ke liye khatra bhi hai.",
+     "credit": "NASA/Goddard",
+     "note": "Sabse zyada risk wala known asteroid (Palermo −1.4).",
+     "stat": [
+      "1 in 2,700",
+      "24 Sep 2182"
+     ],
+     "dim": null,
+     "kicker": "02 · ASTEROID"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/capsule2.jpg",
+     "caption": "Isliye ise itni mehnat se laaya gaya.",
+     "credit": "NASA/Keegan Barber",
+     "note": "Science canister recovery team ko saunpa ja raha hai.",
+     "stat": [
+      "OSIRIS-REx",
+      "NASA"
+     ],
+     "dim": null,
+     "kicker": "02 · ASTEROID"
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 3,
+   "audio": "/home/user/.cache/ep85/audio/X1.mp3",
+   "title": "Malba, Patthar, Dhool",
+   "sub": "Carbonaceous rubble pile",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "Satah par: boulders, craters, aur dhool.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "MapCam wide view + close-ups, northern hemisphere.",
+     "stat": [
+      "MapCam",
+      "2019"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/canister.jpg",
+     "caption": "Sample ke saath canister ka dhakkan.",
+     "credit": "NASA/JSC · Blumenfeld & Aebersold",
+     "note": "Fine dust ne poore andar ko dhak diya tha.",
+     "stat": [
+      "dust",
+      "TAGSAM"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/team.jpg",
+     "caption": "Goddard: analysis team.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Sample 40 se zyada labs mein baanta gaya.",
+     "stat": [
+      "40+",
+      "labs"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 4,
+   "audio": "/home/user/.cache/ep85/audio/S02.mp3",
+   "title": "2016 Se 2018: Safar",
+   "sub": "Atlas V se Bennu tak",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/liftoff.jpg",
+     "caption": "8 September 2016: Atlas V, Cape Canaveral.",
+     "credit": "NASA/Sandy Joseph & Tim Terry",
+     "note": "Atlas V 411, SLC-41 se OSIRIS-REx rukha.",
+     "stat": [
+      "2016",
+      "Atlas V 411"
+     ],
+     "dim": null,
+     "kicker": "03 · SAFAR"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/tvac.jpg",
+     "caption": "Lockheed Martin: thermal vacuum test.",
+     "credit": "NASA/Marina Behabetz",
+     "note": "Launch se pehle spacecraft ko space jaisa thanda-garam kiya gaya.",
+     "stat": [
+      "TVAC",
+      "testing"
+     ],
+     "dim": null,
+     "kicker": "03 · SAFAR"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "December 2018: Bennu ke paas pahunch.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "Do jhatke: bade patthar, aur asteroid se nikalta malba.",
+     "stat": [
+      "2018",
+      "arrival"
+     ],
+     "dim": null,
+     "kicker": "03 · SAFAR"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 5,
+   "audio": "/home/user/.cache/ep85/audio/S03.mp3",
+   "title": "20 October 2020: Sirf Chhoona",
+   "sub": "TAGSAM ka 5-second touch",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/tagflip.jpg",
+     "caption": "20 October 2020: sirf paanch second.",
+     "credit": "NASA/Johnson Space Center",
+     "note": "TAGSAM head flip — andar kaala, bhurbhura malba.",
+     "stat": [
+      "5 s",
+      "touch"
+     ],
+     "dim": null,
+     "kicker": "04 · TAG"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/canister.jpg",
+     "caption": "Nitrogen ka jhatka, aur malba andar.",
+     "credit": "NASA/JSC · Blumenfeld & Aebersold",
+     "note": "Gas ne dhool ko utha kar chamber mein bhar diya.",
+     "stat": [
+      "N2 burst",
+      "TAGSAM"
+     ],
+     "dim": null,
+     "kicker": "04 · TAG"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/gravel.jpg",
+     "caption": "Phir flap atka — sample leak hone laga.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Ek patthar ne flap khula rakha; aath din baad seal hua.",
+     "stat": [
+      "8 days",
+      "stow"
+     ],
+     "dim": null,
+     "kicker": "04 · TAG"
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 6,
+   "audio": "/home/user/.cache/ep85/audio/X2.mp3",
+   "title": "Sample Ka Safar Lab Tak",
+   "sub": "Utah se Houston se Goddard",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/vial.jpg",
+     "caption": "Utah se Houston, phir Goddard.",
+     "credit": "NASA/Goddard",
+     "note": "Sample ke tukde duniya ke labs mein baante gaye.",
+     "stat": [
+      "JSC",
+      "GSFC"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/arrives.jpg",
+     "caption": "Nitrogen cabinet mein, hamesha.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Sample hawa aur paani se bachakar rakha jaata hai.",
+     "stat": [
+      "N2 cabinet",
+      "curation"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/gravel.jpg",
+     "caption": "Microscope slide par ek daana.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Itna chhota, itna purana.",
+     "stat": [
+      "slide",
+      "grain"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 7,
+   "audio": "/home/user/.cache/ep85/audio/S04.mp3",
+   "title": "121.6 Gram",
+   "sub": "Requirement se do guna",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/capsule2.jpg",
+     "caption": "24 September 2023: capsule wapas.",
+     "credit": "NASA/Keegan Barber",
+     "note": "Chaar ghante mein atmosphere, parachute, Utah ka registan.",
+     "stat": [
+      "2023",
+      "re-entry"
+     ],
+     "dim": null,
+     "kicker": "05 · 121.6 g"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/capsule1.jpg",
+     "caption": "Do din baad: capsule khula.",
+     "credit": "NASA/Keegan Barber",
+     "note": "Andar se zyada nikal aaya — 121.6 gram.",
+     "stat": [
+      "121.6 g",
+      "2x target"
+     ],
+     "dim": null,
+     "kicker": "05 · 121.6 g"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/arrives.jpg",
+     "caption": "Saat saal, chaar arab kilometer.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Mission chhoti thi, safar bada.",
+     "stat": [
+      "4 bn km",
+      "7 yr"
+     ],
+     "dim": null,
+     "kicker": "05 · 121.6 g"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 8,
+   "audio": "/home/user/.cache/ep85/audio/S05.mp3",
+   "title": "Sample Mein Kya Hai",
+   "sub": "Amino acids, nucleobases, sugar",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/gravel.jpg",
+     "caption": "Carbon: paanch percent ke aas-paas.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Organic-rich — carbonaceous asteroid ka pehchaan.",
+     "stat": [
+      "~5%",
+      "carbon"
+     ],
+     "dim": null,
+     "kicker": "06 · SAMPLE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/vial.jpg",
+     "caption": "Clay minerals: matlab wahan paani tha.",
+     "credit": "NASA/Goddard",
+     "note": "Parent body mein liquid paani, phir sookh gaya.",
+     "stat": [
+      "clays",
+      "water"
+     ],
+     "dim": null,
+     "kicker": "06 · SAMPLE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/lab2025.jpg",
+     "caption": "Bees mein se chaudah amino acids.",
+     "credit": "NASA/JSC · James Blair",
+     "note": "Aur DNA-RNA ke paanchon nucleobases.",
+     "stat": [
+      "14/20",
+      "5/5"
+     ],
+     "dim": null,
+     "kicker": "06 · SAMPLE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/team.jpg",
+     "caption": "Ribose, glucose, ammonia, urea.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Zindagi ke building blocks, magar zindagi nahi.",
+     "stat": [
+      "sugars",
+      "urea"
+     ],
+     "dim": null,
+     "kicker": "06 · SAMPLE"
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 9,
+   "audio": "/home/user/.cache/ep85/audio/X3.mp3",
+   "title": "Microscope Ke Neeche",
+   "sub": "NanoSIMS aur ion microprobe",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/canister.jpg",
+     "caption": "Sample ke andar ka namak.",
+     "credit": "NASA/JSC · Blumenfeld & Aebersold",
+     "note": "Sodium-magnesium phosphate crust — sookhe paani ka nishan.",
+     "stat": [
+      "evaporite",
+      "salts"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/tagflip.jpg",
+     "caption": "Malba jo ab lab mein hai.",
+     "credit": "NASA/Johnson Space Center",
+     "note": "Har daana alag kahani; mottled grains sabse ameer.",
+     "stat": [
+      "mottled",
+      "grains"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "Aur jahan se yeh aaya.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "Wahi satah, 320 million km door.",
+     "stat": [
+      "320 M km",
+      "Bennu"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 10,
+   "audio": "/home/user/.cache/ep85/audio/S06.mp3",
+   "title": "Phosphorus: ATP Ka Dil",
+   "sub": "Nature, 2 December 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/lab2025.jpg",
+     "caption": "December 2026: do papers.",
+     "credit": "NASA/JSC · James Blair",
+     "note": "Nature (2 Dec) aur Nature Astronomy (11 Dec 2026).",
+     "stat": [
+      "Nature",
+      "2026"
+     ],
+     "dim": null,
+     "kicker": "07 · PHOSPHORUS"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/gravel.jpg",
+     "caption": "Diphosphate, triphosphate, saat tak.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Phosphate chains — ATP ka dil triphosphate hai.",
+     "stat": [
+      "triphosphate",
+      "7 links"
+     ],
+     "dim": null,
+     "kicker": "07 · PHOSPHORUS"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/vial.jpg",
+     "caption": "Pehli baar: phosphoester bonds.",
+     "credit": "NASA/Goddard",
+     "note": "C-O-P bond — DNA aur RNA ki reedh.",
+     "stat": [
+      "C-O-P",
+      "first"
+     ],
+     "dim": null,
+     "kicker": "07 · PHOSPHORUS"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/arrives.jpg",
+     "caption": "Sabut: namkeen paani sookh gaya.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Carbonate 20-40 °C, chains 100 °C se neeche.",
+     "stat": [
+      "<100 °C",
+      "brine"
+     ],
+     "dim": null,
+     "kicker": "07 · PHOSPHORUS"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 11,
+   "audio": "/home/user/.cache/ep85/audio/S07.mp3",
+   "title": "Zindagi Nahi — Uska Kaccha Maal",
+   "sub": "Prebiotic chemistry",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/tagflip.jpg",
+     "caption": "ATP ke teen tukde ab poore.",
+     "credit": "NASA/Johnson Space Center",
+     "note": "Adenine, ribose, triphosphate — teeno sample mein.",
+     "stat": [
+      "A + R + P3",
+      "ATP parts"
+     ],
+     "dim": null,
+     "kicker": "08 · MATLAB"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/canister.jpg",
+     "caption": "Lekin ATP khud nahi mila.",
+     "credit": "NASA/JSC · Blumenfeld & Aebersold",
+     "note": "Aur zindagi ka koi nishan nahi.",
+     "stat": [
+      "no ATP",
+      "no life"
+     ],
+     "dim": null,
+     "kicker": "08 · MATLAB"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/gravel.jpg",
+     "caption": "Sirf itna: chemistry bina zindagi bhi chalti hai.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Prebiotic chemistry — zindagi se pehle ka rasayan.",
+     "stat": [
+      "prebiotic",
+      "chemistry"
+     ],
+     "dim": null,
+     "kicker": "08 · MATLAB"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep85/audio/S08.mp3",
+   "title": "Khatra Aur Agla Mission",
+   "sub": "2182 aur Apophis 2029",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "Wohi asteroid, ek khatra bhi.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "Bennu: sabse zyada risk wala known asteroid.",
+     "stat": [
+      "Palermo −1.4",
+      "risk"
+     ],
+     "dim": null,
+     "kicker": "09 · AAGE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/capsule2.jpg",
+     "caption": "24 September 2182.",
+     "credit": "NASA/Keegan Barber",
+     "note": "Takkar ki sambhavna: ek in do hazaar saat sau.",
+     "stat": [
+      "1 in 2,700",
+      "2182"
+     ],
+     "dim": null,
+     "kicker": "09 · AAGE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/tvac.jpg",
+     "caption": "Spacecraft khaali nahi baitha.",
+     "credit": "NASA/Marina Behabetz",
+     "note": "Ab OSIRIS-APEX: 2029 mein Apophis ke paas.",
+     "stat": [
+      "OSIRIS-APEX",
+      "Apophis 2029"
+     ],
+     "dim": null,
+     "kicker": "09 · AAGE"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 13,
+   "audio": "/home/user/.cache/ep85/audio/S09.mp3",
+   "title": "Abhi Khola Nahi Gaya",
+   "sub": "Sample JSC mein surakshit",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/vial.jpg",
+     "caption": "121.6 gram — bada hissa abhi band.",
+     "credit": "NASA/Goddard",
+     "note": "Future instruments ke liye surakshit, JSC mein.",
+     "stat": [
+      "121.6 g",
+      "archive"
+     ],
+     "dim": null,
+     "kicker": "10 · OUTRO"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/team.jpg",
+     "caption": "Yeh sample abhi shuruat hai.",
+     "credit": "NASA/Goddard · Molly Wasser",
+     "note": "Nayi generation ke scientists isi par kaam karenge.",
+     "stat": [
+      "next gen",
+      "science"
+     ],
+     "dim": null,
+     "kicker": "10 · OUTRO"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/liftoff.jpg",
+     "caption": "Ek rocket, aur ek sawaal.",
+     "credit": "NASA/Sandy Joseph & Tim Terry",
+     "note": "Zindagi ki chemistry kahaan se aayi?",
+     "stat": [
+      "2016",
+      "OSIRIS-REx"
+     ],
+     "dim": null,
+     "kicker": "10 · OUTRO"
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 14,
+   "audio": "/home/user/.cache/ep85/audio/X4.mp3",
+   "title": "Aage Kya",
+   "sub": "Sources description mein",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/bennusurf.jpg",
+     "caption": "Bennu: 500 meter, 4.5 arab saal.",
+     "credit": "NASA/Goddard/Univ. of Arizona",
+     "note": "Ek chhota asteroid, ek badi kahani.",
+     "stat": [
+      "Bennu",
+      "101955"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/capsule1.jpg",
+     "caption": "Utah, 2023.",
+     "credit": "NASA/Keegan Barber",
+     "note": "Capsule ne sample dharti par utara.",
+     "stat": [
+      "2023",
+      "Utah"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep85/plate/canister.jpg",
+     "caption": "Aur ab woh lab mein hai.",
+     "credit": "NASA/JSC · Blumenfeld & Aebersold",
+     "note": "Sources aur credits description mein.",
+     "stat": [
+      "121.6 g",
+      "JSC"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4"
+    }
+   ]
+  }
+ ]
+}

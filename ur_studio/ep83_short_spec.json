@@ -1,0 +1,151 @@
+{
+ "ep": 83,
+ "title": "Psyche: Ek Grah Ka Dil",
+ "tagline": "Ek pathar, 1852 se, jo shayad kisi duniya ka core hai",
+ "cta": "Agar woh sach mein core hai \u2014 aap kya jaanna chahenge? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep83",
+ "music": "/home/user/.cache/ep83/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/tmp/ep83_short_master.mp4",
+ "short_prefix": "/home/user/ep83_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep83/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Das hazaar quadrillion: ek thought experiment.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2017",
+      "estimate"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/grns.jpg",
+     "caption": "Sirf tees se saath percent metal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30-60%",
+      "by volume"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/ceres.jpg",
+     "caption": "Itna metal aaya to keemat zero.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "supply",
+      "price"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep83/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thruster.jpg",
+     "caption": "Chaar Hall thrusters, ek samay ek.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "SPT-140",
+      "Hall effect"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/launch.jpg",
+     "caption": "Terah October, do hazaar teis.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 Oct 2023",
+      "Falcon Heavy"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thrusters2.jpg",
+     "caption": "Do sau pachaas millinewton.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "250 mN",
+      "\u2248 1 AA battery"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep83/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/meteorite.jpg",
+     "caption": "Asteroid pehli baar: paanch sau pixel.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2029",
+      "first image"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/grns.jpg",
+     "caption": "Chhabbis mahine, paanch orbits.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Aug 2029",
+      "Nov 2031"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep83/plate/thruster.jpg",
+     "caption": "July ke aakhir: capture.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jul 2029",
+      "arrival"
+     ],
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

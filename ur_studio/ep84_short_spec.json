@@ -1,0 +1,736 @@
+{
+ "ep": 84,
+ "title": "Titan Par Helicopter",
+ "tagline": "Saturn ke chaand par methane ki barish, aur ek drone jo udega",
+ "cta": "Dragonfly ke baare mein aap kya jaanna chahenge? Comments mein likhiye.",
+ "outro_sub": "Sources, image credits aur music attribution description mein.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep84",
+ "music": "/home/user/.cache/ep83/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.0,
+ "out": "/home/user/ep84_titan_par_helicopter.mp4",
+ "short_prefix": "/home/user/ep84_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep84/audio/S00.mp3",
+   "title": "Ek Chaand, Methane Ki Barish",
+   "sub": "Saturn ka sabse bada chaand",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/lakes.jpg",
+     "caption": "Yahan jheelein methane se bhari hain.",
+     "credit": "NASA/JPL-Caltech/USGS",
+     "note": "Cassini radar: north polar lakes. Kaala = liquid, bhoora = barf.",
+     "stat": [
+      "methane",
+      "ethane"
+     ],
+     "dim": null,
+     "kicker": "01 · TITAN"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titanmosaic.jpg",
+     "caption": "Titan: dhundh ke neeche ki zameen.",
+     "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+     "note": "Cassini ka 938 nm infrared mosaic — Titan ki satah, dhundh ke paar.",
+     "stat": [
+      "938 nm",
+      "surface mosaic"
+     ],
+     "dim": null,
+     "kicker": "01 · TITAN"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/gsfc.jpg",
+     "caption": "Aur ab wahan ek drone jaa raha hai.",
+     "credit": "NASA/GSFC · Mike Guinto",
+     "note": "DRAMS mass spectrometer, Goddard, 20 Oct 2026 — yahan sirf hardware.",
+     "stat": [
+      "Dragonfly",
+      "2028"
+     ],
+     "dim": 0.72,
+     "kicker": "01 · TITAN"
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep84/audio/S01.mp3",
+   "title": "Titan Kya Hai",
+   "sub": "Nitrogen, methane, barf",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mosaic2005.jpg",
+     "caption": "Titan: Saturn ka sabse bada chaand.",
+     "credit": "NASA/JPL/Space Science Institute",
+     "note": "Cassini mosaic, Feb 2005 — Mercury se bada, phir bhi dhundh mein chhupa.",
+     "stat": [
+      "5,150 km",
+      "diameter"
+     ],
+     "dim": null,
+     "kicker": "02 · DUNIYA"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titannorth.jpg",
+     "caption": "Uttar mein jheelein aur samundar.",
+     "credit": "NASA/JPL-Caltech/ASI/USGS",
+     "note": "Cassini colorized radar mosaic — liquid methane-ethane.",
+     "stat": [
+      "north pole",
+      "seas"
+     ],
+     "dim": null,
+     "kicker": "02 · DUNIYA"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mountains.jpg",
+     "caption": "Pahaad barf ke, ret ke teele organic ke.",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "note": "Cassini radar mosaic: Xanadu ke kinare parallel pahaad.",
+     "stat": [
+      "radar",
+      "Xanadu"
+     ],
+     "dim": null,
+     "kicker": "02 · DUNIYA"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/huygensmap.jpg",
+     "caption": "Nadiyon jaise nishan — barf par.",
+     "credit": "ESA/NASA/JPL/University of Arizona",
+     "note": "Huygens, 14 Jan 2005: 10 km unchai se liya gaya nazara.",
+     "stat": [
+      "10 km",
+      "2005"
+     ],
+     "dim": null,
+     "kicker": "02 · DUNIYA"
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 3,
+   "audio": "/home/user/.cache/ep84/audio/X1.mp3",
+   "title": "Titan Ki Zameen",
+   "sub": "Cassini ke radar se bani tasveerein",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/geolmap.jpg",
+     "caption": "Titan ka pehla poora geological naksha.",
+     "credit": "NASA/JPL-Caltech/ASU",
+     "note": "Cassini radar + infrared data se bana global geologic map.",
+     "stat": [
+      "Mollweide",
+      "map"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mountains.jpg",
+     "caption": "Har rang ek alag tarah ki satah.",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "note": "Radar pahaadon ko ujagar karta hai, chahe dhundh ho.",
+     "stat": [
+      "SAR",
+      "terrain"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/lakes.jpg",
+     "caption": "Aur jahan methane bahta hai.",
+     "credit": "NASA/JPL-Caltech/USGS",
+     "note": "Ontario Lacus jaise chhote lake bhi radar se dikhte hain.",
+     "stat": [
+      "lakes",
+      "radar"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 4,
+   "audio": "/home/user/.cache/ep84/audio/S02.mp3",
+   "title": "Gaadi Kyun Nahi, Helicopter Kyun",
+   "sub": "Ghani hawa, kam gravity",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titannorth.jpg",
+     "caption": "Itni badi zameen — ek jagah se nahi dikhti.",
+     "credit": "NASA/JPL-Caltech/ASI/USGS",
+     "note": "Cassini radar mosaic: Titan ke uttar ke jheel aur samundar.",
+     "stat": [
+      "20-30",
+      "sites"
+     ],
+     "dim": null,
+     "kicker": "03 · KYUN"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/tap.jpg",
+     "caption": "Hawa ghani hai — rotor ko pakad milti hai.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "Dragonfly structure suspended tap test, 12 May 2026.",
+     "stat": [
+      "4x",
+      "air density"
+     ],
+     "dim": null,
+     "kicker": "03 · KYUN"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/navcam.jpg",
+     "caption": "Gravity saatva hissa — udna sasta hai.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "NavCam installation — landing ke waqt zameen dekhega.",
+     "stat": [
+      "~40x",
+      "less hover power"
+     ],
+     "dim": 0.72,
+     "kicker": "03 · KYUN"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 5,
+   "audio": "/home/user/.cache/ep84/audio/S03.mp3",
+   "title": "Huygens: Pehla Mehmaan",
+   "sub": "14 January 2005",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/huygensmap.jpg",
+     "caption": "14 January 2005: pehli landing.",
+     "credit": "ESA/NASA/JPL/University of Arizona",
+     "note": "ESA ka Huygens probe — outer solar system ki pehli soft landing.",
+     "stat": [
+      "2h 27m",
+      "descent"
+     ],
+     "dim": null,
+     "kicker": "04 · HUYGENS"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mosaic2005.jpg",
+     "caption": "Do ghante sattais minute, parachute par.",
+     "credit": "NASA/JPL/Space Science Institute",
+     "note": "Huygens ka data Cassini ke through dharti tak pahuncha.",
+     "stat": [
+      "2005",
+      "Titan"
+     ],
+     "dim": null,
+     "kicker": "04 · HUYGENS"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titannorth.jpg",
+     "caption": "Barf ke gol pathar, aur orange dhundh.",
+     "credit": "NASA/JPL-Caltech/ASI/USGS",
+     "note": "Probe ne 72 minute tak kaam kiya, phir battery thandi ho gayi.",
+     "stat": [
+      "72 min",
+      "surface ops"
+     ],
+     "dim": null,
+     "kicker": "04 · HUYGENS"
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 6,
+   "audio": "/home/user/.cache/ep84/audio/X2.mp3",
+   "title": "Neeli Jheelein, Barfeele Pathar",
+   "sub": "North pole ka ilaka",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/lakes.jpg",
+     "caption": "Methane ki jheel — Ontario Lacus.",
+     "credit": "NASA/JPL-Caltech/USGS",
+     "note": "Dakshin Titan mein ek chhoti jheel, radar se napi gayi.",
+     "stat": [
+      "Ontario Lacus",
+      "~235 km"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titannorth.jpg",
+     "caption": "Aur uttar mein bade samundar.",
+     "credit": "NASA/JPL-Caltech/ASI/USGS",
+     "note": "Kraken aur Ligeia Mare — dharti ke Great Lakes se bade.",
+     "stat": [
+      "Kraken",
+      "Ligeia"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/huygensmap.jpg",
+     "caption": "Barf, paani nahi.",
+     "credit": "ESA/NASA/JPL/University of Arizona",
+     "note": "Titan par paani itna thanda hai ki woh pathar jaisa barf hai.",
+     "stat": [
+      "-179 °C",
+      "water ice"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 7,
+   "audio": "/home/user/.cache/ep84/audio/S04.mp3",
+   "title": "Machine: Dragonfly",
+   "sub": "8 rotors, 875 kg",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/gsfc.jpg",
+     "caption": "Aath rotors, chaar coaxial jode.",
+     "credit": "NASA/GSFC · Mike Guinto",
+     "note": "DRAMS mass spectrometer, Goddard, 20 Oct 2026 — yahan sirf hardware.",
+     "stat": [
+      "8",
+      "rotors"
+     ],
+     "dim": 0.72,
+     "kicker": "05 · MACHINE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/tap.jpg",
+     "caption": "Har rotor 1.35 meter ka.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "Coaxial jode mein do rotor ulte ghoomte hain — torque balance.",
+     "stat": [
+      "1.35 m",
+      "per rotor"
+     ],
+     "dim": null,
+     "kicker": "05 · MACHINE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/hga.jpg",
+     "caption": "Wazan: takreeban 875 kilo.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "High-gain antenna chamber test — dharti se baat karne ke liye.",
+     "stat": [
+      "875 kg",
+      "3.85 m"
+     ],
+     "dim": null,
+     "kicker": "05 · MACHINE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/navcam.jpg",
+     "caption": "Upar: 4 km. Speed: 10 m/s.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "Ek flight: ~30 minute, ~8 km. Phir zameen par utar kar sample.",
+     "stat": [
+      "10 m/s",
+      "4 km"
+     ],
+     "dim": 0.72,
+     "kicker": "05 · MACHINE"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 8,
+   "audio": "/home/user/.cache/ep84/audio/S05.mp3",
+   "title": "Bijli: Plutonium Ki Garmi",
+   "sub": "MMRTG: ~70 watt Titan par",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/gsfc.jpg",
+     "caption": "Bijli kahaan se? Dhoop bahut kam hai.",
+     "credit": "NASA/GSFC · Mike Guinto",
+     "note": "DRAMS mass spectrometer, Goddard, 20 Oct 2026 — yahan sirf hardware.",
+     "stat": [
+      "~1%",
+      "sunlight"
+     ],
+     "dim": 0.72,
+     "kicker": "06 · POWER"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/hga.jpg",
+     "caption": "MMRTG: plutonium-238 ka decay.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "110 watt launch par, ~70 watt Titan par; ~2,000 watt garmi bhi.",
+     "stat": [
+      "110 W",
+      "70 W"
+     ],
+     "dim": null,
+     "kicker": "06 · POWER"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/tap.jpg",
+     "caption": "Aur woh garmi electronics ko zinda rakhti hai.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "Battery ~134-147 Ah — har flight ke beech charge hoti hai.",
+     "stat": [
+      "134 Ah",
+      "Li-ion"
+     ],
+     "dim": null,
+     "kicker": "06 · POWER"
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 9,
+   "audio": "/home/user/.cache/ep84/audio/X3.mp3",
+   "title": "Hardware, Haath Mein",
+   "sub": "Goddard, Johns Hopkins APL",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/gsfc.jpg",
+     "caption": "Goddard: spectrometer ka transducer.",
+     "credit": "NASA/GSFC · Mike Guinto",
+     "note": "DRAMS mass spectrometer, Goddard, 20 Oct 2026 — yahan sirf hardware.",
+     "stat": [
+      "DRAMS",
+      "GSFC"
+     ],
+     "dim": 0.72,
+     "kicker": "DATA · 3"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/tap.jpg",
+     "caption": "APL: structure ka tap test.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "Launch ki thartharahat jhelne ke liye suspended test.",
+     "stat": [
+      "structure",
+      "2026"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/hga.jpg",
+     "caption": "Antenna chamber test.",
+     "credit": "NASA/Johns Hopkins APL",
+     "note": "X-band radio, Deep Space Network se seedha link.",
+     "stat": [
+      "X-band",
+      "DSN"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 10,
+   "audio": "/home/user/.cache/ep84/audio/S06.mp3",
+   "title": "2028 Se 2034 Tak Ka Safar",
+   "sub": "Falcon Heavy, Earth flyby",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/fheavy.jpg",
+     "caption": "Launch: 5-25 July 2028, Falcon Heavy.",
+     "credit": "NASA/Aubrey Gemignani",
+     "note": "Yeh tasveer Falcon Heavy ki hai (Psyche, 2023) — Dragonfly usi rocket se jayega.",
+     "stat": [
+      "July 2028",
+      "LC-39A"
+     ],
+     "dim": null,
+     "kicker": "07 · SAFAR"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mosaic2005.jpg",
+     "caption": "Raaste mein Earth ka gravity assist.",
+     "credit": "NASA/JPL/Space Science Institute",
+     "note": "Dharti ke paas se guzar kar speed lena — ~6.5 saal ka cruise.",
+     "stat": [
+      "6.5 yr",
+      "cruise"
+     ],
+     "dim": null,
+     "kicker": "07 · SAFAR"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titanmosaic.jpg",
+     "caption": "December 2034: Titan ka atmosphere.",
+     "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+     "note": "Direct entry — koi orbit nahi. Aeroshell, drogue, main parachute.",
+     "stat": [
+      "2034",
+      "EDL"
+     ],
+     "dim": null,
+     "kicker": "07 · SAFAR"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/huygensmap.jpg",
+     "caption": "900 meter par lander alag, phir rotors.",
+     "credit": "ESA/NASA/JPL/University of Arizona",
+     "note": "Autonomous landing: NavCam dekhega, computer khud site chunega.",
+     "stat": [
+      "~900 m",
+      "sep"
+     ],
+     "dim": null,
+     "kicker": "07 · SAFAR"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 11,
+   "audio": "/home/user/.cache/ep84/audio/S07.mp3",
+   "title": "Teen Saal Titan Par",
+   "sub": "20-30 sites, 115 km",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titannorth.jpg",
+     "caption": "Teen point teen saal surface par.",
+     "credit": "NASA/JPL-Caltech/ASI/USGS",
+     "note": "Ek Tsol = 16 Earth din. Ek flight har 1-2 Tsol.",
+     "stat": [
+      "3.3 yr",
+      "16-day Tsol"
+     ],
+     "dim": null,
+     "kicker": "08 · MISSION"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/lakes.jpg",
+     "caption": "20-30 sites, takreeban 115 km.",
+     "credit": "NASA/JPL-Caltech/USGS",
+     "note": "Har landing ke baad sample, tasveer, aur agla raasta.",
+     "stat": [
+      "115 km",
+      "total"
+     ],
+     "dim": null,
+     "kicker": "08 · MISSION"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/geolmap.jpg",
+     "caption": "Aur beech mein: charge, data, plan.",
+     "credit": "NASA/JPL-Caltech/ASU",
+     "note": "DSN ke through X-band data — Titan se dharti tak ~1.5 ghanta.",
+     "stat": [
+      "DSN",
+      "X-band"
+     ],
+     "dim": null,
+     "kicker": "08 · MISSION"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep84/audio/S08.mp3",
+   "title": "Kahan Utregi",
+   "sub": "Ahmakiq Undae se Selk",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titanmosaic.jpg",
+     "caption": "Pehli landing: Ahmakiq Undae.",
+     "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+     "note": "Shangri-La ke dunes — organic dhool, hawa se jami.",
+     "stat": [
+      "Ahmakiq Undae",
+      "dunes"
+     ],
+     "dim": null,
+     "kicker": "09 · SITE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mountains.jpg",
+     "caption": "Phir Selk crater ki taraf.",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "note": "Selk: impact crater, jahan paani aur organic mile honge.",
+     "stat": [
+      "Selk",
+      "crater"
+     ],
+     "dim": null,
+     "kicker": "09 · SITE"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/lakes.jpg",
+     "caption": "Yeh raasta gaadi se nahi ho paata.",
+     "credit": "NASA/JPL-Caltech/USGS",
+     "note": "Isliye helicopter: ud kar naya sample, wapas ud kar agla.",
+     "stat": [
+      "rotorcraft",
+      "mobility"
+     ],
+     "dim": null,
+     "kicker": "09 · SITE"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 13,
+   "audio": "/home/user/.cache/ep84/audio/S09.mp3",
+   "title": "Zindagi Nahi, Uska Rasayan",
+   "sub": "Prebiotic chemistry",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/gsfc.jpg",
+     "caption": "Zindagi nahi — zindagi ka kaccha maal.",
+     "credit": "NASA/GSFC · Mike Guinto",
+     "note": "DRAMS mass spectrometer, Goddard, 20 Oct 2026 — yahan sirf hardware.",
+     "stat": [
+      "prebiotic",
+      "chemistry"
+     ],
+     "dim": 0.72,
+     "kicker": "10 · MATLAB"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titanmosaic.jpg",
+     "caption": "Titan: dharti ka purana, thanda version.",
+     "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+     "note": "Same tarah ke organic molecules, magar -179 °C par.",
+     "stat": [
+      "-179 °C",
+      "organics"
+     ],
+     "dim": null,
+     "kicker": "10 · MATLAB"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/mosaic2005.jpg",
+     "caption": "2034 mein wahan pehla helicopter udega.",
+     "credit": "NASA/JPL/Space Science Institute",
+     "note": "Sources aur image credits description mein.",
+     "stat": [
+      "Dragonfly",
+      "2034"
+     ],
+     "dim": null,
+     "kicker": "10 · MATLAB"
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 14,
+   "audio": "/home/user/.cache/ep84/audio/X4.mp3",
+   "title": "Aage Kya",
+   "sub": "Sources description mein",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/titanmosaic.jpg",
+     "caption": "Dhundh ke neeche kya hai?",
+     "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+     "note": "Cassini ne 13 saal mein Titan ka naksha banaya.",
+     "stat": [
+      "Cassini",
+      "2004-2017"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/lakes.jpg",
+     "caption": "Methane ki jheelon ka chakkar.",
+     "credit": "NASA/JPL-Caltech/USGS",
+     "note": "Barish, nadi, jheel, wapas barish — Titan ka jal chakra.",
+     "stat": [
+      "methane",
+      "cycle"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4"
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep84/plate/fheavy.jpg",
+     "caption": "Aur ab agla kadam.",
+     "credit": "NASA/Aubrey Gemignani",
+     "note": "Falcon Heavy (Psyche launch, 2023) — 2028 mein Dragonfly.",
+     "stat": [
+      "2028",
+      "launch"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4"
+    }
+   ]
+  }
+ ]
+}

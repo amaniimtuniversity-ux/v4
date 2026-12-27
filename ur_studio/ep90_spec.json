@@ -1,0 +1,823 @@
+{
+ "ep": 90,
+ "title": "Voyager 1: One Light-Day",
+ "tagline": "The first machine to be 24 hours of light away from home",
+ "cta": "How long would you keep listening? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep90",
+ "music": "/home/user/.cache/ep90/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep90_voyager_one_light_day.mp4",
+ "short_prefix": "/home/user/ep90_short",
+ "short_chapters": [
+  "S00",
+  "S06",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/.cache/ep90/audio/S00.mp3",
+   "title": "One Light-Day",
+   "sub": "16.1 billion km from home",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_dot_zoom.jpg",
+     "caption": "ONE SIGNAL TAKES 24 HOURS.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "And the reply takes another 24 hours to come back.",
+     "stat": [
+      "24 h",
+      "each way"
+     ],
+     "dim": null,
+     "kicker": "VOYAGER 1 · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_goldstone.jpg",
+     "caption": "THIS IS THE FURTHEST ANYTHING HUMAN HAS GONE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "16.1 billion km. One light-day. First reached 18 November 2026.",
+     "stat": [
+      "16.1 bn km",
+      "from Earth"
+     ],
+     "dim": null,
+     "kicker": "VOYAGER 1 · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/vibration.jpg",
+     "caption": "IT LEFT IN 1977.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Voyager 1 launched 5 September 1977. Voyager 2 went first.",
+     "stat": [
+      "1977",
+      "launched"
+     ],
+     "dim": null,
+     "kicker": "VOYAGER 1 · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_blue_dot.jpg",
+     "caption": "AND IT IS STILL TALKING.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Two science instruments, one radio carrier, one receiver on Earth.",
+     "stat": [
+      "still",
+      "talking"
+     ],
+     "dim": null,
+     "kicker": "VOYAGER 1 · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/.cache/ep90/audio/S01.mp3",
+   "title": "How Far",
+   "sub": "173 AU, and still moving",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_34m.jpg",
+     "caption": "ONE LIGHT-DAY: 25.9 BILLION KM.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The distance light travels in 24 hours. Voyager 1 crossed it on 18 November 2026, at 10:16 UTC.",
+     "stat": [
+      "25.9 bn km",
+      "one light-day"
+     ],
+     "dim": null,
+     "kicker": "01 · HOW FAR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/launch.jpg",
+     "caption": "IT TOOK 49 YEARS TO GET THERE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Launched September 1977, one light-day in November 2026.",
+     "stat": [
+      "49",
+      "years"
+     ],
+     "dim": null,
+     "kicker": "01 · HOW FAR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/rtg.jpg",
+     "caption": "RIGHT NOW: 173 AU FROM THE SUN.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Coasting outward at about 61,000 km/h. The Sun's gravity still pulls, just barely.",
+     "stat": [
+      "173 AU",
+      "from the Sun"
+     ],
+     "dim": null,
+     "kicker": "01 · HOW FAR",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/.cache/ep90/audio/S02.mp3",
+   "title": "The Grand Tour",
+   "sub": "Jupiter, Saturn, Uranus, Neptune",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/jupiter_grs.jpg",
+     "caption": "JUPITER, 1979.",
+     "credit": "NASA/JPL",
+     "note": "The Great Red Spot, and storms that had never been seen close up.",
+     "stat": [
+      "1979",
+      "Jupiter"
+     ],
+     "dim": null,
+     "kicker": "02 · GRAND TOUR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/io_pele.jpg",
+     "caption": "IO HAD VOLCANOES.",
+     "credit": "NASA/JPL/USGS",
+     "note": "The first active volcanism found anywhere except Earth. Voyager 1, March 1979.",
+     "stat": [
+      "first",
+      "volcanoes"
+     ],
+     "dim": null,
+     "kicker": "02 · GRAND TOUR",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/uranus.jpg",
+     "caption": "URANUS, 1986.",
+     "credit": "NASA/JPL",
+     "note": "Voyager 2 found new moons and two more rings.",
+     "stat": [
+      "1986",
+      "Uranus"
+     ],
+     "dim": null,
+     "kicker": "02 · GRAND TOUR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/triton.jpg",
+     "caption": "TRITON, 1989.",
+     "credit": "NASA/JPL/USGS",
+     "note": "A frozen world at the edge, with a surface younger than its craters.",
+     "stat": [
+      "1989",
+      "Triton"
+     ],
+     "dim": null,
+     "kicker": "02 · GRAND TOUR",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/.cache/ep90/audio/S03.mp3",
+   "title": "What It Found",
+   "sub": "Volcanoes, geysers, rings",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/triton_geyser.jpg",
+     "caption": "TRITON HAS GEYSERS.",
+     "credit": "NASA/JPL/USGS",
+     "note": "Dark plumes rising kilometres above a surface at -235 C.",
+     "stat": [
+      "geysers",
+      "at -235 C"
+     ],
+     "dim": null,
+     "kicker": "03 · WHAT IT FOUND",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/neptune.jpg",
+     "caption": "NEPTUNE HAS THE FASTEST WINDS MEASURED.",
+     "credit": "NASA/JPL",
+     "note": "Up to about 2,000 km per hour, seen by Voyager 2 in 1989.",
+     "stat": [
+      "2,000",
+      "km/h"
+     ],
+     "dim": null,
+     "kicker": "03 · WHAT IT FOUND",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/encapsulation.jpg",
+     "caption": "FOUR PLANETS, ONE SPACECRAFT.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The only mission to visit all four giant planets. It has not been repeated.",
+     "stat": [
+      "4",
+      "giant planets"
+     ],
+     "dim": null,
+     "kicker": "03 · WHAT IT FOUND",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/.cache/ep90/audio/X1.mp3",
+   "title": "The Numbers",
+   "sub": "1977 to 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_dot_zoom.jpg",
+     "caption": "16.1 billion km.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "One light-day from Earth, reached 18 November 2026.",
+     "stat": [
+      "16.1 bn",
+      "km"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/launch.jpg",
+     "caption": "49 years, 2 months, 11 days.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The time between launch and one light-day.",
+     "stat": [
+      "49",
+      "years"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_34m.jpg",
+     "caption": "173 AU from the Sun.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Roughly four times Neptune's distance, and still climbing.",
+     "stat": [
+      "173",
+      "AU"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/.cache/ep90/audio/S04.mp3",
+   "title": "Interstellar Space",
+   "sub": "Across the heliopause",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_goldstone.jpg",
+     "caption": "AUGUST 2012: OUT OF THE HELIOSPHERE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Voyager 1 crossed the heliopause at about 122 AU. No solar wind beyond.",
+     "stat": [
+      "2012",
+      "heliopause"
+     ],
+     "dim": null,
+     "kicker": "04 · INTERSTELLAR",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/triton.jpg",
+     "caption": "NOVEMBER 2018: VOYAGER 2 FOLLOWED.",
+     "credit": "NASA/JPL/USGS",
+     "note": "Both probes are now in interstellar space, on different paths.",
+     "stat": [
+      "2018",
+      "Voyager 2"
+     ],
+     "dim": null,
+     "kicker": "04 · INTERSTELLAR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/neptune.jpg",
+     "caption": "ONLY TWO INSTRUMENTS ARE LEFT ON.",
+     "credit": "NASA/JPL",
+     "note": "The magnetometer and the plasma wave subsystem, on Voyager 1.",
+     "stat": [
+      "2",
+      "instruments"
+     ],
+     "dim": null,
+     "kicker": "04 · INTERSTELLAR",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/.cache/ep90/audio/S05.mp3",
+   "title": "Running Out of Power",
+   "sub": "210 watts and falling",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/rtg.jpg",
+     "caption": "POWER FALLS BY 4 WATTS A YEAR.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Three radioisotope generators: 470 watts at launch, about 210 now.",
+     "stat": [
+      "470 W",
+      "to 210 W"
+     ],
+     "dim": null,
+     "kicker": "05 · POWER",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/vibration.jpg",
+     "caption": "EVERY WATT IS BUDGETED.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Heaters and instruments are switched off in a careful order.",
+     "stat": [
+      "watts",
+      "budgeted"
+     ],
+     "dim": null,
+     "kicker": "05 · POWER",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/encapsulation.jpg",
+     "caption": "SEPTEMBER 2026: THE \"BIG BANG\" SWAP.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Three devices off, three weaker ones on — 10 watts saved, about two and a half years bought.",
+     "stat": [
+      "10 W",
+      "saved"
+     ],
+     "dim": null,
+     "kicker": "05 · POWER",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/golden_record.jpg",
+     "caption": "NOTHING ON BOARD LANDS OR DOCK OR RETURNS.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "It just keeps going, and keeps being pointed at Earth.",
+     "stat": [
+      "one way",
+      "only"
+     ],
+     "dim": null,
+     "kicker": "05 · POWER",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/.cache/ep90/audio/X2.mp3",
+   "title": "Every Watt",
+   "sub": "Four watts a year",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/rtg.jpg",
+     "caption": "210 watts.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "About two light bulbs, fifty years from home.",
+     "stat": [
+      "210 W",
+      "today"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_34m.jpg",
+     "caption": "4 watts a year.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The plutonium is decaying. Nothing can stop it.",
+     "stat": [
+      "-4 W",
+      "per year"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_blue_dot.jpg",
+     "caption": "Two instruments left.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Magnetometer: on. Plasma wave: on. The rest: off.",
+     "stat": [
+      "2",
+      "of 10"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/.cache/ep90/audio/S06.mp3",
+   "title": "The Silence",
+   "sub": "November to December 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_goldstone.jpg",
+     "caption": "14 NOVEMBER 2026: THE DATA STOPPED.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Not the signal. Just the data inside it.",
+     "stat": [
+      "14 Nov",
+      "silence"
+     ],
+     "dim": null,
+     "kicker": "06 · THE FIX",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_34m.jpg",
+     "caption": "THE CARRIER KEPT ARRIVING.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A carrier with nothing on it. The team knew it was alive, not what it was doing.",
+     "stat": [
+      "carrier",
+      "only"
+     ],
+     "dim": null,
+     "kicker": "06 · THE FIX",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/encapsulation.jpg",
+     "caption": "THE FIX CAME FROM 1981.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Documentation from a similar failure 45 years earlier.",
+     "stat": [
+      "1981",
+      "notes"
+     ],
+     "dim": null,
+     "kicker": "06 · THE FIX",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/launch.jpg",
+     "caption": "8 DECEMBER: TELEMETRY. 19 DECEMBER: SCIENCE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The flight data subsystem was reset, its state vectors corrected.",
+     "stat": [
+      "Dec 8",
+      "Dec 19"
+     ],
+     "dim": null,
+     "kicker": "06 · THE FIX",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/.cache/ep90/audio/S07.mp3",
+   "title": "The Link",
+   "sub": "Forty-eight hours round trip",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_34m.jpg",
+     "caption": "THE 70-METRE DISHES LISTEN.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "NASA's Deep Space Network: Goldstone, Madrid, Canberra.",
+     "stat": [
+      "70 m",
+      "antennas"
+     ],
+     "dim": null,
+     "kicker": "07 · THE LINK",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_goldstone.jpg",
+     "caption": "THE TRANSMITTER IS 23 WATTS.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A fridge light, aimed across a light-day.",
+     "stat": [
+      "23 W",
+      "transmitter"
+     ],
+     "dim": null,
+     "kicker": "07 · THE LINK",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/rtg.jpg",
+     "caption": "SO THERE IS NO REAL-TIME CONTROL.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Send Monday, hear Wednesday. Every command is checked twice.",
+     "stat": [
+      "no",
+      "real time"
+     ],
+     "dim": null,
+     "kicker": "07 · THE LINK",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/.cache/ep90/audio/X3.mp3",
+   "title": "Two Days",
+   "sub": "Send Monday, hear Wednesday",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/launch.jpg",
+     "caption": "One day out.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A command takes 24 hours to arrive.",
+     "stat": [
+      "24 h",
+      "out"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_dot_zoom.jpg",
+     "caption": "One day back.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The reply takes another 24 hours.",
+     "stat": [
+      "24 h",
+      "home"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/golden_record.jpg",
+     "caption": "A record, for whoever finds it.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The Golden Record: 55 languages, 90 minutes of music.",
+     "stat": [
+      "55",
+      "languages"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/.cache/ep90/audio/S08.mp3",
+   "title": "The Long Goodbye",
+   "sub": "Gliese 445, in 40,000 years",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/golden_record.jpg",
+     "caption": "COMMUNICATIONS UNTIL ABOUT THE EARLY 2030s.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "That is the team's own estimate, and it keeps being revised.",
+     "stat": [
+      "early",
+      "2030s"
+     ],
+     "dim": null,
+     "kicker": "08 · THE FUTURE",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/golden_etch.jpg",
+     "caption": "ENGINEERING DATA TO ABOUT 2036.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Then the transmitter can no longer reach us.",
+     "stat": [
+      "2036",
+      "maybe"
+     ],
+     "dim": null,
+     "kicker": "08 · THE FUTURE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_blue_dot.jpg",
+     "caption": "IN 40,000 YEARS: GLIESE 445.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Closest approach about 1.7 light-years. It will not arrive; it will pass.",
+     "stat": [
+      "40,000",
+      "years"
+     ],
+     "dim": null,
+     "kicker": "08 · THE FUTURE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_goldstone.jpg",
+     "caption": "AND IT HAS NO PROGRAMME TO RETURN.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "No camera, no way home, nobody inside.",
+     "stat": [
+      "no",
+      "return"
+     ],
+     "dim": null,
+     "kicker": "08 · THE FUTURE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/.cache/ep90/audio/X4.mp3",
+   "title": "What Is Left",
+   "sub": "Two instruments, one record",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/dsn_34m.jpg",
+     "caption": "Gliese 445.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "17 light-years away, and moving toward us.",
+     "stat": [
+      "17 ly",
+      "away"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/golden_etch.jpg",
+     "caption": "55 greetings.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "On a gold-plated copper disc, with a stylus.",
+     "stat": [
+      "55",
+      "greetings"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/neptune.jpg",
+     "caption": "One spacecraft.",
+     "credit": "NASA/JPL",
+     "note": "Four planets. Forty-nine years. One light-day.",
+     "stat": [
+      "1",
+      "light-day"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/.cache/ep90/audio/S09.mp3",
+   "title": "A Very Small Voice",
+   "sub": "23 watts across a light-day",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_dot_zoom.jpg",
+     "caption": "ONE SCIENTIST CALLED IT A NON-MILESTONE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Alan Cummings: no scientific first happened on 18 November.",
+     "stat": [
+      "not",
+      "science"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/triton_geyser.jpg",
+     "caption": "HE IS RIGHT. NOTHING CHANGED.",
+     "credit": "NASA/JPL/USGS",
+     "note": "The spacecraft did not know it had crossed a number we invented.",
+     "stat": [
+      "nothing",
+      "changed"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/golden_etch.jpg",
+     "caption": "WHAT CHANGED IS THE DISTANCE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A machine from 1977 is out there, still answering.",
+     "stat": [
+      "1977",
+      "still here"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep90/plate/pale_blue_dot.jpg",
+     "caption": "HOW LONG WOULD YOU KEEP LISTENING?",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Tell us below — and say which instrument you would keep on.",
+     "stat": [
+      "your",
+      "answer"
+     ],
+     "dim": null,
+     "kicker": "09 · THE POINT",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}
