@@ -1,0 +1,128 @@
+EP94 — FACT CHECK AND SOURCES
+"Europa Clipper Is Coming Back to Earth" · Unseen Reality · Episode 94
+Checked: 27 November 2026 (IST)
+
+=====================================================================
+1. THE FLYBY
+=====================================================================
+CLAIM  Closest approach 3 December 2026, 20:14 UTC (3:14 p.m. EST),
+       west of Africa, over the Atlantic.
+SOURCE NASA Science, "NASA's Europa Clipper Zooming by Earth on Way to
+       Jupiter's Icy Moon", 25 November 2026.
+STATUS Confirmed. NASA gives 3:14 p.m. EST; the episode uses UTC.
+
+CLAIM  Altitude between 3,140 and 3,450 km.
+SOURCE Same NASA release. "About 1,950 to 2,133 miles (3,140 to 3,450 km)".
+NOTE   The episode says "about 3,200 km" in narration and shows the full
+       3,140-3,450 km range on the data card. Both are NASA's own numbers.
+
+CLAIM  Eight to ten times higher than the ISS.
+SOURCE Same release ("nearly 10 times higher than the ISS"), ISS altitude
+       ~400 km.
+STATUS Used only as a comparison, not as a headline number.
+
+CLAIM  Earth's gravity bends the path by about 27 degrees.
+SOURCE JPL Horizons predicted trajectory for target -159, as worked out by
+       two independent outlets from JPL's published state vectors.
+NOTE   This is a calculation, not a NASA press figure. The episode shows it
+       on a data card without attributing it to NASA.
+
+CLAIM  Speed gained is about 3.5 km/s, measured in the Sun's frame.
+SOURCE Calculation from JPL Horizons state vectors (35.3-35.5 km/s before,
+       ~39.0 km/s after), published by two outlets on 26 Nov and 1 Dec.
+NOTE   NASA has published no speed figure. The card says "worked out from
+       JPL's trajectory", and the narration says only that the speed
+       increases. This is the honest version of a number everyone quotes.
+
+CLAIM  Measured from Earth the spacecraft leaves at about the same speed it
+       arrived, and is fastest at closest approach (~14.7 km/s).
+SOURCE Same trajectory calculation; NASA's own wording is that a gravity
+       assist "changes speed only from the Sun's point of view".
+
+CLAIM  All nine instruments are on during the flyby; the magnetometer gets
+       its only absolute post-launch calibration; E-THEMIS scans Earth
+       every eight hours.
+SOURCE NASA 25 Nov 2026 release, direct quotes from Robert Pappalardo and
+       Erin Leonard (JPL).
+
+CLAIM  The spacecraft is visible in large hobby telescopes from southern
+       Europe and Africa.
+SOURCE Same release.
+
+=====================================================================
+2. THE SPACECRAFT
+=====================================================================
+Launch       14 October 2024, 12:06 p.m. EDT, Falcon Heavy, LC-39A,
+             Kennedy Space Center. (NASA mission page.)
+Mass         About 6,000 kg at launch, 2,750 kg of it propellant.
+             (JPL mission notes: 3,241 kg dry + 2,750 kg propellant.)
+Span         More than 100 feet / about 30 m with arrays deployed — "about
+             the length of a basketball court". (NASA mission page.)
+Power        Solar arrays; no RTG. (NASA: "robotic solar-powered spacecraft".)
+Journey      1.8 billion miles / 2.9 billion km.
+Arrival      Jupiter orbit insertion April 2030; Ganymede flyby used to slow
+             the spacecraft so Jupiter can capture it.
+Flybys       49 close flybys of Europa planned.
+
+DERIVED NUMBER USED CAREFULLY: "nearly half of the launch mass is
+propellant" — 2,750 / 5,991 = 45.9%. Stated as "nearly half".
+
+=====================================================================
+3. THE MARS FLYBY
+=====================================================================
+CLAIM  1 March 2025, 884 km above Mars, and the flyby slowed the spacecraft.
+SOURCE NASA/JPL, "NASA's Europa Clipper Uses Mars to Go the Distance"
+       (2025); NASA 25 Nov 2026 release repeats the 550 miles / 884 km.
+       Speed change (about -1.6 km/s in the Sun's frame) is a calculation
+       from JPL Horizons, not a NASA figure.
+NOTE   The episode says the flyby "slowed it down" without quoting the
+       -1.6 km/s, because that figure is a calculation.
+
+=====================================================================
+4. EUROPA
+=====================================================================
+Diameter          3,100 km (1,940 miles), about 90% of the Moon.
+Brightness        Reflects 5.5 times more sunlight than the Moon.
+Ice shell         15 to 25 km (10 to 15 miles).
+Ocean depth       60 to 150 km (40 to 100 miles).
+Water             The ocean may contain twice as much water as all of
+                  Earth's oceans combined.
+Orbit             671,000 km from Jupiter, one orbit every 3.5 days,
+                  tidally locked.
+Resonance         Io : Europa : Ganymede = 4 : 2 : 1.
+Light time        Sunlight reaches Europa in about 45 minutes; sunlight is
+                  about 25 times fainter there than at Earth.
+Evidence          Galileo measured Jupiter's magnetic field being disturbed
+                  near Europa — the induced-field argument for a conductive
+                  (salty) ocean layer.
+SOURCE            NASA Science, "Europa: Facts" (all of the above).
+
+NO LIFE CLAIM. The episode says explicitly that nothing has been found
+there and that NASA is not claiming life. "Habitable conditions" is the
+mission's own phrase, quoted as such.
+
+=====================================================================
+5. CLAIMS DELIBERATELY NOT MADE
+=====================================================================
+- No Europa plume numbers (the plumes are still unconfirmed; only water
+  vapour at the surface has been directly detected, Keck, 2019).
+- No "Europa Clipper will find life" framing anywhere.
+- No radiation dose figure for Europa's surface — commonly quoted numbers
+  vary too much between sources to put on screen.
+- No claim that the flyby outcome is known. The episode describes a
+  planned event with NASA's published numbers.
+- No claim about what the flyby data will show.
+
+=====================================================================
+6. INDEX OF SOURCES
+=====================================================================
+1. NASA Science — "NASA's Europa Clipper Zooming by Earth on Way to
+   Jupiter's Icy Moon", 25 Nov 2026.
+2. NASA Science — Europa Clipper mission page (launch, mass, span, 49
+   flybys, arrival, solar power, nine instruments).
+3. NASA Science — "Europa: Facts" (diameter, ice shell, ocean, water,
+   orbit, resonance, light time, Galileo magnetic evidence).
+4. NASA/JPL — "NASA's Europa Clipper Uses Mars to Go the Distance", 2025
+   (1 March 2025, 884 km).
+5. JPL Horizons — Europa Clipper (target -159) predicted trajectory, used
+   only for the derived 27 deg and ~3.5 km/s figures.

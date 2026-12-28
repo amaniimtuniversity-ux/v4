@@ -1,0 +1,67 @@
+EP94 — SHORTS / REELS KIT
+Three vertical 1080x1920 cuts, published the same day as the master.
+
+Built from the clean 4K plates with portrait layouts (not cropped from the
+master), so no burned-in text is clipped. Hook text sits below y=1080 and
+above the bottom CTA, inside the feed safe area.
+
+=====================================================================
+SHORT 1 — "IT IS COMING BACK"
+DURATION: 28.94 s
+=====================================================================
+HOOK (first 2 s on screen):
+  IT IS COMING BACK.
+
+CAPTION / DESCRIPTION:
+A spacecraft launched in 2024 is on its way back to Earth. Nothing has gone
+wrong. On 3 December it passes about 3,200 km above us, and leaves faster
+than it arrived.
+#europaclipper #nasa #space #jupiter
+
+HASHTAGS: #europaclipper #nasa #space #astronomy #science #jupiter
+POST TIME: 7:30 p.m. IST
+PINNED COMMENT: The flyby is free speed. Earth pays for it, and never notices.
+
+=====================================================================
+SHORT 2 — "IT STEALS SPEED"
+DURATION: 30.82 s
+=====================================================================
+HOOK (first 2 s on screen):
+  IT STEALS SPEED.
+
+CAPTION / DESCRIPTION:
+Measured from Earth, the spacecraft leaves at the speed it arrived.
+Measured from the Sun, it gains about 3.5 km/s, because Earth's gravity
+bends its path into Earth's own motion. Not free energy — Earth loses
+exactly what the probe gains.
+#gravityassist #space #physics #nasa
+
+HASHTAGS: #gravityassist #space #physics #astronomy #nasa #science
+POST TIME: 8:30 p.m. IST
+PINNED COMMENT: Older sources quote 13,000 km/h. That is ~3.6 km/s, same thing.
+
+=====================================================================
+SHORT 3 — "AN OCEAN UNDER THE ICE"
+DURATION: 30.82 s
+=====================================================================
+HOOK (first 2 s on screen):
+  AN OCEAN UNDER THE ICE.
+
+CAPTION / DESCRIPTION:
+Europa: 15-25 km of ice over an ocean 60-150 km deep that may hold twice as
+much water as all of Earth's oceans. Galileo found the ocean without ever
+seeing it. Nothing has been found living there — Clipper is going to check
+the conditions.
+#europa #nasa #oceanworld #space
+
+HASHTAGS: #europa #nasa #space #astronomy #jupiter #oceanworld
+POST TIME: 9:30 p.m. IST
+PINNED COMMENT: "Habitable conditions" is not "life". That is the whole mission.
+
+=====================================================================
+FILE / SPECS
+=====================================================================
+1080x1920, 30 fps, H.264, AAC 48 kHz stereo.
+Files: ep94_short1.mp4, ep94_short2.mp4, ep94_short3.mp4
+Text overlays are burned in. First 2 seconds stay clean of anything that
+would be lost to the feed crop.

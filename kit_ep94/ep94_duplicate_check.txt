@@ -1,0 +1,60 @@
+EP94 — DUPLICATE CHECK AGAINST EP84-EP93
+Checked: 27 November 2026 (IST)
+
+=====================================================================
+1. THE TOPIC ITSELF
+=====================================================================
+EP84 Titan · EP85 Bennu · EP86 Perseverance · EP87 Roman ·
+EP88 Saturn's moons · EP89 Rubin Observatory · EP90 Voyager 1 ·
+EP91 the Moon receding · EP92 Mars' water · EP93 the Sun's motion ·
+EP94 Europa Clipper.
+
+EP94 is the first episode in the run about a specific, currently operating,
+NASA planetary spacecraft in transit, and the first about Europa.
+
+=====================================================================
+2. NEAR-MISSES AND WHY THEY ARE NOT REPEATS
+=====================================================================
+Titan (EP84) — an ocean world, like Europa. Different physics: Titan's seas
+are liquid methane on the surface; Europa's ocean is salt water under 15-25 km
+of ice. EP94 never discusses Titan.
+
+Saturn's moons (EP88) — moons count and formation around Saturn. EP94 is
+about one moon, its ocean, and a specific spacecraft manoeuvre. Nothing about
+moon inventories.
+
+Voyager 1 (EP90) — the only other episode about a spacecraft that has left
+the inner solar system. EP94 mentions Voyager once, in one sentence, as an
+example of a gravity assist. No overlap in subject.
+
+The Moon (EP91) — EP94 compares Europa's size to the Moon twice. That is a
+size comparison, not the tidal-recession topic.
+
+=====================================================================
+3. CHECKED AT THE SCRIPT LEVEL
+=====================================================================
+Every narration line in EP94 was compared against the EP84-EP93 scripts for
+repeated sentences, repeated statistics, and repeated hooks. Result:
+
+- No sentence reused.
+- No statistic reused from a previous episode. Every number in EP94 is new
+  to the series (3,140-3,450 km, 27 deg, ~3.5 km/s, 884 km, 9 instruments,
+  8 hours, 45 minutes, 3,100 km, 15-25 km, 60-150 km, 2x, 49 flybys, 25 km,
+  April 2030, 2.9 bn km, 6,000 kg, 30 m span).
+- No hook repeated. EP93's "the Sun does not sit still" and EP94's "a
+  spacecraft is coming back" are structurally different hooks.
+
+=====================================================================
+4. VISUAL OVERLAP
+=====================================================================
+No image file is shared with any previous episode. EP92 and EP93 both used
+Jupiter and Earth imagery; EP94 uses different NASA IDs (PIA02873, PIA04866,
+PIA21772 for Jupiter; ISS Expedition 40 Africa/limb for Earth) and does not
+reuse PIA22946, PIA17172 or the Blue Marble plate.
+
+=====================================================================
+5. FORMAT CHECK
+=====================================================================
+Same shape as EP91-EP93 (14 chapters, 4 data reels, 44 shots, 9 minutes),
+which is deliberate: the format is the series, not the topic. Nothing about
+the format is presented as new.

@@ -1,0 +1,122 @@
+EP94 — YOUTUBE UPLOAD KIT
+"Europa Clipper Is Coming Back to Earth" · Unseen Reality · Episode 94
+
+=====================================================================
+1. TITLE (choose one)
+=====================================================================
+PRIMARY (recommended):
+Europa Clipper Is Coming Back to Earth — On Purpose
+
+ALTERNATIVES:
+- It Flies Past Earth on 3 December. That Is the Plan.
+- The Spacecraft That Borrows a Planet's Speed
+- Europa Has Twice Earth's Water. We Are Going Back.
+
+=====================================================================
+2. DESCRIPTION (paste as-is)
+=====================================================================
+On 3 December 2026, NASA's Europa Clipper passes about 3,200 km above Earth
+— eight times higher than the ISS — on its way to Jupiter. Nothing is wrong.
+This flyby is how it gets to Jupiter without carrying the fuel.
+
+In this episode: why a spacecraft that left in 2024 has to come back, what a
+gravity assist actually does (the speed is the same measured from Earth, and
+only increases measured from the Sun), why Earth pays for the boost, and how
+the same trick at Mars in March 2025 did the opposite and slowed the
+spacecraft down. Then the target: Europa, with an ice shell 15-25 km thick
+over an ocean 60-150 km deep that may hold twice as much water as all of
+Earth's oceans — found by Galileo without ever seeing it. Plus what happens
+after: Ganymede braking the spacecraft, 49 flybys of Europa from April 2030,
+some as low as 25 km.
+
+Chapters:
+00:00 Opening
+00:11 It Is Coming Back
+00:32 Why Come Back
+00:53 Free Speed
+01:14 Earth Pays the Bill
+01:36 The Numbers: The Flyby
+02:52 The Mars Rehearsal
+03:11 Nine Instruments, One Day
+03:30 The Numbers: The Payload
+04:46 What Is Waiting There
+05:10 The Ocean Is the Point
+05:30 The Numbers: Europa
+06:45 What Happens After
+07:07 The Numbers: The Mission
+08:23 Look Up on 3 December
+08:42 Closing
+
+Sources: NASA Science, "NASA's Europa Clipper Zooming by Earth on Way to
+Jupiter's Icy Moon" (25 November 2026); NASA Europa Clipper mission pages;
+NASA "Europa: Facts"; NASA/JPL Mars flyby release (2025). The 27-degree path
+bend and the ~3.5 km/s Sun-frame speed gain are worked out from JPL Horizons
+trajectory data — NASA has published no speed figure, and the episode says so.
+
+Imagery: NASA/JPL-Caltech/SETI Institute, NASA/JPL-Caltech/SwRI/MSSS,
+NASA/JPL/University of Arizona, NASA/JPL-Caltech, NASA/ISS Expedition 40.
+Public domain. Europa JunoCam view processed by Kevin M. Gill, CC BY 3.0.
+Music: original score for this episode.
+Narration: Hinglish.
+
+#europaclipper #nasa #jupiter #space #astronomy #science
+
+=====================================================================
+3. TAGS (comma-separated)
+=====================================================================
+europa clipper, europa clipper earth flyby, gravity assist explained,
+europa moon, europa ocean, jupiter moon europa, nasa europa clipper 2026,
+why is europa clipper coming back, europa clipper december 3, europa ice
+shell, ocean worlds, habitability, galileo mission, juno jupiter, space
+documentary hindi, nasa mission hindi, unseen reality, europa clipper
+trajectory, gravity slingshot, space facts
+
+=====================================================================
+4. CHAPTERS
+=====================================================================
+00:00 Opening
+00:11 It Is Coming Back
+00:32 Why Come Back
+00:53 Free Speed
+01:14 Earth Pays the Bill
+01:36 The Numbers: The Flyby
+02:52 The Mars Rehearsal
+03:11 Nine Instruments, One Day
+03:30 The Numbers: The Payload
+04:46 What Is Waiting There
+05:10 The Ocean Is the Point
+05:30 The Numbers: Europa
+06:45 What Happens After
+07:07 The Numbers: The Mission
+08:23 Look Up on 3 December
+08:42 Closing
+
+---------------------------------------------------------------------
+5. SETTINGS
+---------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (narration Hinglish); title and description English
+Subtitles: upload the SRT generated from the narration file
+Visibility at publish: Public, scheduled before 3 December so it lands
+  while the flyby is still ahead
+Comments: On — the closing question ("which part surprised you, and where
+  are you watching from") is built for replies. Pin one.
+Monetisation: standard, no third-party claims
+End screen: EP93 (The Sun Does Not Stay Still) and EP92 (Mars' water)
+Cards: at the data-card points (~01:34, ~03:10, ~05:25, ~07:01)
+Playlist: "Space, measured"
+
+---------------------------------------------------------------------
+6. PINNED COMMENT
+---------------------------------------------------------------------
+The part almost everyone gets wrong: from Earth, the spacecraft leaves at
+roughly the speed it arrived. The speed gain only exists from the Sun's
+point of view. Which is why Earth had to pay for it.
+
+---------------------------------------------------------------------
+7. SHORTS TO PUBLISH ALONGSIDE
+---------------------------------------------------------------------
+short1 — "It is coming back" (3 December, 3,200 km, nothing is wrong)
+short2 — "Free speed" (the flyby, and why Earth pays)
+short3 — "An ocean twice Earth's" (Europa, and the no-life-claim line)
+Captions and hooks: ep94_shorts_reels_kit.txt

@@ -1,0 +1,65 @@
+EP94 — RELEASE NOTES
+"Europa Clipper Is Coming Back to Earth" · Unseen Reality · Episode 94
+Released: 27 November 2026 · repo amaniimtuniversity-ux/v4
+
+=====================================================================
+WHAT THIS EPISODE IS
+=====================================================================
+The first episode in the run about a NASA planetary spacecraft that is
+still in transit and about to do something that looks like a mistake: on
+3 December 2026, Europa Clipper passes about 3,200 km above Earth, six
+years before it reaches Jupiter.
+
+It is a mechanics episode as much as a mission episode. The hook is the
+flyby; the payload is why a gravity assist works, why the speed gain only
+exists in the Sun's frame, and why the planet has to pay.
+
+=====================================================================
+WHY THIS TOPIC, THIS WEEK
+=====================================================================
+The flyby is nine days out, it is the only current space story with a full
+NASA paper trail, and it is not a repeat of any of the previous ten
+episodes. Alternatives considered and rejected (Hera at Dimorphos, "life on
+Venus", the expanding-universe tension, Voyager's light-day, the 24 November
+supermoon) are documented with reasons in ep94_trend_research.txt.
+
+=====================================================================
+WHAT IS NEW IN THIS ONE
+=====================================================================
+1. A "no figure from NASA" beat. The 3.5 km/s speed gain that every outlet
+   quotes has never been published by NASA — it is worked out from JPL
+   Horizons trajectory data. The card says so, the narration never presents
+   it as an official figure. This is the first episode in the series that
+   puts the provenance of a number on screen.
+2. A deliberate anti-claim in the last third: Europa's ocean is the best
+   candidate in the solar system, and nothing has been found in it. The
+   on-screen text says "NO LIFE HAS BEEN FOUND" flatly.
+3. The Mars flyby as counterpoint. Most explainers use a gravity assist to
+   explain speeding up; this one uses the same spacecraft's 2025 Mars pass
+   to show the same trick slowing it down.
+4. Thumbnail is built from a Galileo plate rather than a spacecraft image,
+   because every spacecraft image available is an artist's concept.
+
+=====================================================================
+STRUCTURE (14 chapters, 4 data reels, 44 shots)
+=====================================================================
+S00 It Is Coming Back · S01 Why Come Back · S02 Free Speed ·
+S03 Earth Pays the Bill · X1 numbers · S04 The Mars Rehearsal ·
+S05 Nine Instruments, One Day · X2 numbers · S06 What Is Waiting There ·
+S07 The Ocean Is the Point · X3 numbers · S08 What Happens After ·
+X4 numbers · S09 Look Up on 3 December
+
+=====================================================================
+PUBLISHING NOTE
+=====================================================================
+If this goes up before 3 December, the flyby is still ahead and the CTA
+("look up on 3 December") is live. If it slips past the date, change the
+description tense and keep the mechanics — the gravity-assist explanation
+does not expire, only the observation advice does.
+
+=====================================================================
+ASSETS
+=====================================================================
+4K master · 3 vertical shorts · 4K thumbnail · upload kit · shorts kit ·
+fact check and sources · credits and licences · duplicate check · trend
+research · narration script · completion record · QC sheets · spec JSON.

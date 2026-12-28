@@ -1,0 +1,68 @@
+EP94 — CREDITS AND LICENSES
+"Europa Clipper Is Coming Back to Earth" · Unseen Reality · Episode 94
+
+=====================================================================
+1. POLICY
+=====================================================================
+Every visual in this episode is real NASA data or real NASA hardware
+photography. No artist's concepts, no CGI, no stock footage, no AI-generated
+imagery. All items are NASA-produced or NASA-commissioned and are in the
+public domain (NASA media usage guidelines), with one exception noted below.
+
+=====================================================================
+2. IMAGE INVENTORY (14 plates, 44 shots)
+=====================================================================
+PLATE            NASA ID     SUBJECT                          CREDIT AS BURNED IN
+---------------- ----------- -------------------------------- -----------------------------
+europa_galileo   PIA19048    Europa, Galileo colour view       NASA/JPL-Caltech/SETI Institute
+europa_juno      PIA25695    Europa, JunoCam, 29 Sep 2022      NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill
+europa_chaos     PIA23871    Europa chaos terrain, Galileo     NASA/JPL-Caltech/SETI Institute
+europa_bands     PIA23872    Europa crisscrossing bands        NASA/JPL-Caltech/SETI Institute
+jupiter_grs      PIA21772    Great Red Spot close-up, Juno     NASA/JPL-Caltech/SwRI/MSSS
+jupiter_far      PIA02873    Jupiter full disc, Cassini       NASA/JPL/University of Arizona
+jupiter_limb     PIA04866    Jupiter limb/crescent, Cassini   NASA/JPL/University of Arizona
+io               PIA02308    Io, Galileo mosaic                NASA/JPL/University of Arizona
+ganymede         PIA00706    Ganymede global view              NASA/JPL
+mars             PIA00407    Mars global colour views          NASA/JPL
+clipper_room     PIA25958    Europa Clipper high-gain antenna  NASA/JPL-Caltech
+                             in the JPL clean room, Aug 2023
+clipper_arrays   PIA26066    Europa Clipper solar array test   NASA/JPL-Caltech
+earth_africa     iss040e105871  Earth (Namibia/Africa), ISS    NASA/ISS Expedition 40
+earth_limb       iss040e089410  Earth limb and horizon, ISS    NASA/ISS Expedition 40
+
+=====================================================================
+3. THE ONE EXCEPTION
+=====================================================================
+europa_juno (PIA25695) is JunoCam image data processed by Kevin M. Gill,
+released under CC BY 3.0. Attribution is burned onto the card and repeated
+here, which satisfies the licence. This is the same exception class that
+was accepted for the Rubin Observatory imagery in EP89.
+
+Nothing else in the episode requires attribution beyond the credit line.
+
+=====================================================================
+4. SPACECRAFT IMAGERY
+=====================================================================
+Both spacecraft visuals are real photographs of the actual flight hardware
+(PIA25958, PIA26066), not renders. The widely circulated "Europa Clipper
+over Earth" and "Clipper at Europa" images are NASA artist's concepts and
+were deliberately excluded, even though they are the most attractive option
+for the flyby segment.
+
+=====================================================================
+5. TEXT, MUSIC, NARRATION
+=====================================================================
+On-screen text, titles, captions, data cards: original, English, written for
+this episode.
+Music: original score generated for this episode (layered sine drones in A,
+tremolo, echo, compression). No library track, no third-party claim.
+Narration: Hinglish, written for this episode.
+Charts/diagrams: none used.
+
+=====================================================================
+6. FACTUAL FRAMING OF IMAGERY
+=====================================================================
+Every plate shows the object it claims to show. No image is used as a
+generic stand-in for "space", and no image is captioned as something it is
+not. Io is used only for tidal-heating context and is credited as Io;
+Ganymede appears only in the gravity-assist-brake beat.

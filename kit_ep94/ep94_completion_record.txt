@@ -1,0 +1,118 @@
+EP94 — COMPLETION RECORD
+"Europa Clipper Is Coming Back to Earth" · Unseen Reality · Episode 94
+Recorded: 28 November 2026 (IST)
+
+=====================================================================
+1. MASTER
+=====================================================================
+File:        ep94_europa_clipper_earth.mp4
+Size:        847,105,046 bytes (847 MB)
+Duration:    551.58 s (9:11.6)   [target 551.58 s — zero drift]
+Video:       H.264 High, 3840x2160, 30 fps, yuv420p, 12,168 kb/s
+Audio:       AAC-LC 48 kHz stereo, 112 kb/s
+Container:   MP4 (isom), overall 12,286 kb/s
+Loudness:    -16.0 LUFS integrated, LRA 2.7 LU, true peak within target
+Render:      14 chapters + intro + outro + 4 data reels, REUSE_SEGMENTS=1
+QC sheet:    qc94_master.jpg (16 frames), qc94_plates.jpg (14 plates)
+
+Structure: 14 chapters / 44 shots / 16 chapter markers
+  S00 It Is Coming Back · S01 Why Come Back · S02 Free Speed ·
+  S03 Earth Pays the Bill · X1 · S04 The Mars Rehearsal ·
+  S05 Nine Instruments, One Day · X2 · S06 What Is Waiting There ·
+  S07 The Ocean Is the Point · X3 · S08 What Happens After ·
+  X4 · S09 Look Up on 3 December
+
+All on-screen text is English. Narration is Hinglish (10 clips,
+147.1 s of speech).
+
+=====================================================================
+2. CHAPTER TIMES (from the built master)
+=====================================================================
+00:00 Opening
+00:11 It Is Coming Back
+00:32 Why Come Back
+00:53 Free Speed
+01:14 Earth Pays the Bill
+01:36 The Numbers: The Flyby
+02:52 The Mars Rehearsal
+03:11 Nine Instruments, One Day
+03:30 The Numbers: The Payload
+04:46 What Is Waiting There
+05:10 The Ocean Is the Point
+05:30 The Numbers: Europa
+06:45 What Happens After
+07:07 The Numbers: The Mission
+08:23 Look Up on 3 December
+08:42 Closing
+
+=====================================================================
+3. SHORTS (vertical 1080x1920, 30 fps, H.264 + AAC 48k)
+=====================================================================
+ep94_short1.mp4  28.94 s   8.6 MB   "It is coming back" (3 Dec, ~3,200 km)
+ep94_short2.mp4  30.82 s   6.5 MB   "It steals speed" (gravity assist, Earth pays)
+ep94_short3.mp4  30.82 s   8.1 MB   "An ocean under the ice" (Europa, no life claim)
+
+Built from the clean 4K plates with portrait layouts, not cropped from the
+master. Two scenes per short, 0.5 s crossfade, narration clip per scene,
+bed at 0.30 with a 1.2 s fade, alimiter 0.95. Hook auto-fits 900 px.
+
+TWO RENDER PASSES ON THE SHORTS. First pass had the bottom scrim starting
+at y=820, which left the small yellow kicker unreadable over bright plates
+(EG Europa, Io). Gradient moved to start at y=700, end 1460, alpha 246, and
+all three were re-rendered. Verified frame-by-frame afterwards.
+
+=====================================================================
+4. THUMBNAIL
+=====================================================================
+ep94_thumbnail.jpg — 3840x2160. Galileo Europa half-globe with a darkened
+left panel: "AN OCEAN UNDER THE ICE." / "2x ALL OF EARTH'S WATER" /
+"3 DEC 2026 · 3,200 KM UP". Deliberately not a spacecraft image, because
+every available spacecraft visual is an artist's concept.
+
+=====================================================================
+5. IMAGERY AUDIT
+=====================================================================
+14 plates, all real NASA data or real NASA hardware photography, zero
+artist's concepts:
+  Europa: PIA19048, PIA25695, PIA23871, PIA23872
+  Jupiter: PIA21772, PIA02873, PIA04866
+  Io PIA02308 · Ganymede PIA00706 · Mars PIA00407
+  Hardware: PIA25958 (high-gain antenna install), PIA26066 (solar array test)
+  Earth: iss040e105871 (Namibia), iss040e089410 (limb)
+PIA25695 is JunoCam data processed by Kevin M. Gill under CC BY 3.0 —
+credited on the card. Everything else is public domain.
+
+ONE PLATE WAS RE-GRADED. jupiter_far's caption crossed the bright globe in
+S02 and washed out, so a darkened variant (jupiter_far_scrim) was made and
+S02 was re-rendered alone; the rest of the master was reused from cache.
+
+=====================================================================
+6. KITS DELIVERED (English, except the narration file)
+=====================================================================
+ep94_youtube_upload_kit.txt       title, description, tags, 16 chapters, settings
+ep94_shorts_reels_kit.txt         three shorts, hooks, captions, post times
+ep94_fact_check_and_sources.txt   every number and its source, incl. provenance
+ep94_CREDITS_AND_LICENSES.txt     per-image credit and licence status
+ep94_duplicate_check.txt          overlap check vs EP84-EP93
+ep94_trend_research.txt           what was trending, which pattern was copied
+ep94_release_notes.txt            what is new in this episode
+ep94_narration_hinglish.txt       narration script as recorded
+ur_studio/ep94_spec.json          the build spec (14 chapters / 44 shots)
+qc94_master.jpg, qc94_plates.jpg  QC sheets
+
+=====================================================================
+7. CHECKLIST
+=====================================================================
+[x] 4K master inside the 8:45-10:30 window (9:11.6)
+[x] 3 vertical shorts, distinct hooks, legible in the feed crop
+[x] 4K thumbnail
+[x] upload kit with chapters generated from the finished file
+[x] shorts kit with real durations filled in
+[x] fact-check + sources
+[x] credits + licences
+[x] duplicate check against the previous ten episodes
+[x] release notes
+[x] completion record
+[x] narration file
+[x] spec JSON
+[x] published to amaniimtuniversity-ux/v4 with tag and release

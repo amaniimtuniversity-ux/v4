@@ -1,0 +1,767 @@
+{
+ "ep": 94,
+ "title": "Europa Clipper Is Coming Back to Earth",
+ "tagline": "A flyby that steals speed from a planet, and an ocean nobody has seen",
+ "cta": "Which part surprised you? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/ep94_assets",
+ "music": "/home/user/ep94_assets/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep94_europa_clipper_earth.mp4",
+ "short_prefix": "/home/user/ep94_short",
+ "short_chapters": [
+  "S00",
+  "S02",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/ep94_assets/audio/S00.mp3",
+   "title": "It Is Coming Back",
+   "sub": "And nothing is wrong",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_africa.jpg",
+     "caption": "A SPACECRAFT IS ON ITS WAY BACK TO EARTH.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "Launched in 2024. It never stopped going away. Now it returns.",
+     "stat": [
+      "coming",
+      "back"
+     ],
+     "dim": null,
+     "kicker": "EUROPA CLIPPER · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_room.jpg",
+     "caption": "NOTHING HAS GONE WRONG.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The spacecraft is healthy. This is the plan, written years ago.",
+     "stat": [
+      "on",
+      "schedule"
+     ],
+     "dim": null,
+     "kicker": "EUROPA CLIPPER · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_limb.jpg",
+     "caption": "3 DECEMBER. ABOUT 3,200 KILOMETRES UP.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "Closest over the Atlantic, west of Africa, at 20:14 UTC.",
+     "stat": [
+      "3 Dec",
+      "20:14 UTC"
+     ],
+     "dim": null,
+     "kicker": "EUROPA CLIPPER · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_limb.jpg",
+     "caption": "AND IT WILL LEAVE FASTER THAN IT ARRIVED.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "Not from its own engine. From Earth's gravity.",
+     "stat": [
+      "faster",
+      "for free"
+     ],
+     "dim": null,
+     "kicker": "EUROPA CLIPPER · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/ep94_assets/audio/S01.mp3",
+   "title": "Why Come Back",
+   "sub": "Fuel is the problem",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_arrays.jpg",
+     "caption": "THE PROBLEM IS FUEL, NOT DISTANCE.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Two point nine billion kilometres to Jupiter, and every kilo matters.",
+     "stat": [
+      "2.9 bn km",
+      "to Jupiter"
+     ],
+     "dim": null,
+     "kicker": "01 · THE PROBLEM",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_room.jpg",
+     "caption": "THE SPACECRAFT WEIGHS ABOUT 6,000 KG.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Nearly half of that is propellant, and most of it is saved for Jupiter orbit.",
+     "stat": [
+      "6,000 kg",
+      "at launch"
+     ],
+     "dim": null,
+     "kicker": "01 · THE PROBLEM",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/mars.jpg",
+     "caption": "SO NASA DOES NOT BUY ALL THE SPEED FROM A ROCKET.",
+     "credit": "NASA/JPL",
+     "note": "It borrows momentum from planets on the way.",
+     "stat": [
+      "borrowed",
+      "momentum"
+     ],
+     "dim": null,
+     "kicker": "01 · THE PROBLEM",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/ep94_assets/audio/S02.mp3",
+   "title": "Free Speed",
+   "sub": "Borrowed from a planet",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_africa.jpg",
+     "caption": "A GRAVITY ASSIST IS A FALL THAT MISSES.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "Fall toward Earth, follow the curve, and leave on a new heading.",
+     "stat": [
+      "fall",
+      "and bend"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MECHANICS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_far_scrim.jpg",
+     "caption": "MEASURED FROM EARTH, ITS SPEED BARELY CHANGES.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "It comes in at one speed and leaves at almost the same one.",
+     "stat": [
+      "same",
+      "speed"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MECHANICS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_arrays.jpg",
+     "caption": "MEASURED FROM THE SUN, IT GAINS REAL SPEED.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The bent path lines up with Earth's own 30 km/s around the Sun.",
+     "stat": [
+      "+3.5 km/s",
+      "frame of the Sun"
+     ],
+     "dim": null,
+     "kicker": "02 · THE MECHANICS",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/ep94_assets/audio/S03.mp3",
+   "title": "Earth Pays the Bill",
+   "sub": "Nothing is free",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/io.jpg",
+     "caption": "THIS IS NOT FREE ENERGY.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "The spacecraft gains exactly what the planet loses.",
+     "stat": [
+      "no",
+      "free lunch"
+     ],
+     "dim": null,
+     "kicker": "03 · THE BILL",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_galileo.jpg",
+     "caption": "EARTH LOSES SO LITTLE THAT IT CANNOT BE MEASURED.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "The planet is 10^24 kg. The spacecraft is 6,000 kg.",
+     "stat": [
+      "unmeasurably",
+      "small"
+     ],
+     "dim": null,
+     "kicker": "03 · THE BILL",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_limb.jpg",
+     "caption": "BUT THE TRICK IS REAL, AND IT IS HOW WE TRAVEL.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "Voyager used it. Every outer-planet mission since has leaned on it.",
+     "stat": [
+      "standard",
+      "practice"
+     ],
+     "dim": null,
+     "kicker": "03 · THE BILL",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/ep94_assets/audio/X1.mp3",
+   "title": "The Numbers: The Flyby",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_africa.jpg",
+     "caption": "3,140 km.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "Altitude above Earth at closest approach on 3 December.",
+     "stat": [
+      "3,140 km",
+      "altitude"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_arrays.jpg",
+     "caption": "27 degrees.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "How far Earth's gravity bends the spacecraft's path.",
+     "stat": [
+      "27",
+      "degrees"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_far.jpg",
+     "caption": "3.5 km/s.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "Speed gained in the Sun's frame, worked out from JPL's trajectory.",
+     "stat": [
+      "3.5 km/s",
+      "Sun frame"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/ep94_assets/audio/S04.mp3",
+   "title": "The Mars Rehearsal",
+   "sub": "A flyby that slowed it down",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/mars.jpg",
+     "caption": "IN MARCH 2025 IT DID THE SAME TRICK AT MARS.",
+     "credit": "NASA/JPL",
+     "note": "But that time NASA wanted the opposite result.",
+     "stat": [
+      "March",
+      "2025"
+     ],
+     "dim": null,
+     "kicker": "04 · THE REHEARSAL",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_room.jpg",
+     "caption": "IT PASSED 884 KILOMETRES ABOVE MARS.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Closer than the Earth pass will be.",
+     "stat": [
+      "884 km",
+      "above Mars"
+     ],
+     "dim": null,
+     "kicker": "04 · THE REHEARSAL",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_grs.jpg",
+     "caption": "AND THE FLYBY SLOWED IT DOWN.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "A flyby can steal speed too. It depends which side you pass.",
+     "stat": [
+      "slower",
+      "on purpose"
+     ],
+     "dim": null,
+     "kicker": "04 · THE REHEARSAL",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/ep94_assets/audio/S05.mp3",
+   "title": "Nine Instruments, One Day",
+   "sub": "Earth as a test range",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_room.jpg",
+     "caption": "ALL NINE INSTRUMENTS RUN DURING THE FLYBY.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "The only chance to test the whole payload against a planet we know.",
+     "stat": [
+      "9",
+      "instruments"
+     ],
+     "dim": null,
+     "kicker": "05 · THE TEST",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_chaos.jpg",
+     "caption": "THE MAGNETOMETER GETS ITS ONE TRUE CALIBRATION.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Earth gives an absolute reference; Europa will give questions.",
+     "stat": [
+      "absolute",
+      "calibration"
+     ],
+     "dim": null,
+     "kicker": "05 · THE TEST",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_africa.jpg",
+     "caption": "AND ONE INSTRUMENT SCANS EARTH EVERY 8 HOURS.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "A thermal camera practising on the only living planet we can check.",
+     "stat": [
+      "every",
+      "8 hours"
+     ],
+     "dim": null,
+     "kicker": "05 · THE TEST",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/ep94_assets/audio/X2.mp3",
+   "title": "The Numbers: The Payload",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_room.jpg",
+     "caption": "9 instruments.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Plus a gravity experiment using the radio.",
+     "stat": [
+      "9",
+      "instruments"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_limb.jpg",
+     "caption": "8 hours.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "How often E-THEMIS scans Earth on approach.",
+     "stat": [
+      "8",
+      "hours"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/io.jpg",
+     "caption": "45 minutes.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "How long sunlight takes to reach Europa.",
+     "stat": [
+      "45 min",
+      "light time"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/ep94_assets/audio/S06.mp3",
+   "title": "What Is Waiting There",
+   "sub": "An ocean under ice",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_juno.jpg",
+     "caption": "EUROPA IS ABOUT THE SIZE OF OUR MOON.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+     "note": "3,100 km across, and it reflects 5.5 times more light.",
+     "stat": [
+      "3,100 km",
+      "across"
+     ],
+     "dim": null,
+     "kicker": "06 · THE TARGET",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_galileo.jpg",
+     "caption": "THE ICE SHELL IS 15 TO 25 KILOMETRES THICK.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Below it, an ocean 60 to 150 kilometres deep.",
+     "stat": [
+      "15-25 km",
+      "of ice"
+     ],
+     "dim": null,
+     "kicker": "06 · THE TARGET",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_bands.jpg",
+     "caption": "AND THAT OCEAN MAY HOLD TWICE EARTH'S WATER.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "A moon a quarter of Earth's width, with more water than Earth.",
+     "stat": [
+      "2x",
+      "Earth's oceans"
+     ],
+     "dim": null,
+     "kicker": "06 · THE TARGET",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/ep94_assets/audio/S07.mp3",
+   "title": "The Ocean Is the Point",
+   "sub": "Not a claim of life",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_chaos.jpg",
+     "caption": "GALILEO FOUND THE OCEAN WITHOUT SEEING IT.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Jupiter's magnetic field bends around Europa. Something conducts inside.",
+     "stat": [
+      "induced",
+      "magnetic field"
+     ],
+     "dim": null,
+     "kicker": "07 · THE OCEAN",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/io.jpg",
+     "caption": "TIDES FROM JUPITER KEEP THE DEEP WARM.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "Every Ganymede orbit, Europa does two, and Io does four.",
+     "stat": [
+      "tidal",
+      "heating"
+     ],
+     "dim": null,
+     "kicker": "07 · THE OCEAN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_grs.jpg",
+     "caption": "BUT NOTHING HAS BEEN FOUND DOWN THERE.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+     "note": "No life claim. Europa Clipper is going to check the conditions.",
+     "stat": [
+      "no life",
+      "claim"
+     ],
+     "dim": null,
+     "kicker": "07 · THE OCEAN",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/ep94_assets/audio/X3.mp3",
+   "title": "The Numbers: Europa",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_galileo.jpg",
+     "caption": "15-25 km.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Estimated thickness of Europa's ice shell.",
+     "stat": [
+      "15-25 km",
+      "ice"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_chaos.jpg",
+     "caption": "60-150 km.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Estimated depth of the ocean below.",
+     "stat": [
+      "60-150 km",
+      "ocean"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_bands.jpg",
+     "caption": "2x.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Water compared with all of Earth's oceans.",
+     "stat": [
+      "2x",
+      "Earth water"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/ep94_assets/audio/S08.mp3",
+   "title": "What Happens After",
+   "sub": "Jupiter, April 2030",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_limb.jpg",
+     "caption": "IT ARRIVES AT JUPITER IN APRIL 2030.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "Four more years, then orbit insertion.",
+     "stat": [
+      "April",
+      "2030"
+     ],
+     "dim": null,
+     "kicker": "08 · THE PLAN",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/ganymede.jpg",
+     "caption": "GANYMEDE'S GRAVITY IS THE BRAKE.",
+     "credit": "NASA/JPL",
+     "note": "The same trick in reverse, near the end of the journey.",
+     "stat": [
+      "slow",
+      "down"
+     ],
+     "dim": null,
+     "kicker": "08 · THE PLAN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_juno.jpg",
+     "caption": "THEN 49 FLYBYS OF EUROPA.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+     "note": "Some as low as 25 km. Never orbiting the moon itself, because of radiation.",
+     "stat": [
+      "49",
+      "flybys"
+     ],
+     "dim": null,
+     "kicker": "08 · THE PLAN",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/ep94_assets/audio/X4.mp3",
+   "title": "The Numbers: The Mission",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/jupiter_limb.jpg",
+     "caption": "April 2030.",
+     "credit": "NASA/JPL/University of Arizona",
+     "note": "Jupiter orbit insertion.",
+     "stat": [
+      "2030",
+      "arrival"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_juno.jpg",
+     "caption": "49 flybys.",
+     "credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+     "note": "Planned close passes of Europa.",
+     "stat": [
+      "49",
+      "flybys"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_galileo.jpg",
+     "caption": "25 km.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Closest planned pass over the ice.",
+     "stat": [
+      "25 km",
+      "closest"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/ep94_assets/audio/S09.mp3",
+   "title": "Look Up on 3 December",
+   "sub": "Barely visible, briefly",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_africa.jpg",
+     "caption": "ON 3 DECEMBER, LOOK UP FROM AFRICA OR SOUTHERN EUROPE.",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "A large hobby telescope can catch it near closest approach.",
+     "stat": [
+      "3 Dec",
+      "look up"
+     ],
+     "dim": null,
+     "kicker": "09 · LOOK UP",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/clipper_arrays.jpg",
+     "caption": "IT WILL BE GONE IN MINUTES.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "A dot crossing the sky, heading for a moon with an ocean.",
+     "stat": [
+      "minutes",
+      "only"
+     ],
+     "dim": null,
+     "kicker": "09 · LOOK UP",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/europa_galileo.jpg",
+     "caption": "THE QUESTION IS STILL OPEN.",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "note": "Is Europa habitable? Nothing has answered that yet.",
+     "stat": [
+      "habitable",
+      "?"
+     ],
+     "dim": null,
+     "kicker": "09 · LOOK UP",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep94_assets/plate/earth_limb.jpg",
+     "caption": "WHICH PART SURPRISED YOU?",
+     "credit": "NASA/ISS Expedition 40",
+     "note": "Tell us below, and say where you are watching from.",
+     "stat": [
+      "your",
+      "answer"
+     ],
+     "dim": null,
+     "kicker": "09 · LOOK UP",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}
