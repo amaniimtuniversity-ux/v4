@@ -1,0 +1,64 @@
+EP94 — PUBLISH VERIFICATION
+"Europa Clipper Is Coming Back to Earth" · Unseen Reality · Episode 94
+Verified: 28 November 2026 (IST)
+
+=====================================================================
+REPOSITORY / RELEASE
+=====================================================================
+Repo:          amaniimtuniversity-ux/v4
+Commit:        ac7967e  "EP94: Europa Clipper Is Coming Back to Earth —
+               4K master, thumbnail, shorts, kits, spec"  (parent f7c4fc1)
+Branch:        main (pushed f7c4fc1..ac7967e)
+Tag:           ep94 -> ac7967e (on origin)
+Release id:    501134794
+Release URL:   https://github.com/amaniimtuniversity-ux/v4/releases/tag/ep94
+State:         published, not draft, not prerelease
+
+=====================================================================
+ASSETS — 17, ALL STATE "uploaded"
+=====================================================================
+ep94_europa_clipper_earth.mp4        847,105,046
+ep94_short1.mp4                        8,612,073
+ep94_short2.mp4                        6,544,660
+ep94_short3.mp4                        8,126,373
+ep94_thumbnail.jpg                     1,271,889
+ep94_qc_master.jpg                       413,954
+ep94_qc_plates.jpg                       339,540
+ep94_youtube_upload_kit.txt                5,315
+ep94_shorts_reels_kit.txt                  2,729
+ep94_fact_check_and_sources.txt            6,760
+ep94_CREDITS_AND_LICENSES.txt              4,119
+ep94_duplicate_check.txt                   3,005
+ep94_trend_research.txt                    4,030
+ep94_release_notes.txt                     3,660
+ep94_narration_hinglish.txt                3,288
+ep94_completion_record.txt                 5,589
+ep94_spec.json                            20,041
+                                 ---------------
+Total                                   872,472,071 bytes
+
+=====================================================================
+RANGE CHECK
+=====================================================================
+GET master, Range: bytes=0-1023
+  -> 206, 1,024 bytes, Content-Range bytes 0-1023/847105046,
+     "ftypisom" at offset 4 (valid MP4)
+GET ep94_short1.mp4, Range bytes=0-255   -> 206, 256 bytes
+GET ep94_thumbnail.jpg, Range bytes=0-255 -> 206, 256 bytes
+
+=====================================================================
+IN-REPO COPIES
+=====================================================================
+kit_ep94/  — 10 txt kits + shorts + thumbnail + 2 QC sheets + spec (25 MB)
+ur_studio/ — mkspec94.py, mkshort94.py, mkthumb94.py, oneplate94.py
+README.md  — episode table now lists EP94 above EP93
+
+=====================================================================
+NOTE ON THE BUILD
+=====================================================================
+The v4 workspace clone lost its .git directory between turns, so a fresh
+clone was made as /home/user/v4clone and the commit was pushed from there.
+Nothing was force-pushed except the ep94 tag, and the history matches
+origin (f7c4fc1 -> ac7967e).
+
+Status: COMPLETE.
