@@ -1,0 +1,58 @@
+EP95 — DUPLICATE CHECK AGAINST EP84-EP94
+Checked: 1 January 2027 (IST)
+
+=====================================================================
+1. TOPIC
+=====================================================================
+EP84 Titan · EP85 Bennu · EP86 Perseverance · EP87 Roman ·
+EP88 Saturn's moons · EP89 Rubin Observatory · EP90 Voyager 1 ·
+EP91 the Moon receding · EP92 Mars' water · EP93 the Sun's motion ·
+EP94 Europa Clipper · EP95 Venus.
+
+Venus has not appeared as a subject before. It has been used twice as a
+*different* planet in a comparison shot (EP93's three-speeds card, EP94's
+nothing here), never as a topic.
+
+=====================================================================
+2. NEAR-MISSES AND WHY THEY ARE NOT REPEATS
+=====================================================================
+EP92 Mars' water — the closest structural match. Both are "where did the
+water go" stories. EP95 does not retell Mars; it covers the opposite outcome
+at a planet that never kept its water, and the water question is one beat
+inside S08, not the spine of the episode. No Mars imagery is used.
+
+EP91 the Moon receding / EP93 the Sun's motion — both are motion episodes.
+EP95 is a state-of-a-planet episode with one rotation beat in S02.
+
+EP88 Saturn's moons, EP84 Titan — ocean worlds. EP95 has no ocean; it is the
+episode about the planet that lost one.
+
+The phosphine beat is structurally like EP94's "no life has been found" line,
+but EP94's was a single card. Here it is the whole last third, with the
+CoLD scale, because the claim is the reason the topic is trending.
+
+=====================================================================
+3. SCRIPT-LEVEL CHECK
+=====================================================================
+- No sentence reused from EP84-EP94.
+- No statistic reused. Every number in EP95 is new to the series: 12,104 km,
+  467 C, 93x / 930 m, 10 landers, 2 hours / 23 minutes, 243 days, 225 days,
+  117 days, 3 degrees, 150 Myr, 50 km, 30-70 C, 360 km/h, 20 ppb, <1 ppb,
+  584 days, 108 M km, 38 M km.
+- No hook reused. "Venus was never Earth's twin" corrects a phrase; EP94's
+  hook was a spacecraft coming back, EP93's was the Sun moving.
+
+=====================================================================
+4. VISUAL OVERLAP
+=====================================================================
+No image file is shared with any previous episode. EP92 and EP93 used
+different Venus imagery (PIA23791); EP95 uses Magellan radar products, SDO
+transits and two Earth plates (PIA18033, PIA00342) that have not appeared
+before. The Earth and Sun plates in EP93/EP94 were SDO, Blue Marble 2012,
+ISS Expedition 40 and Cassini imagery — all different files.
+
+=====================================================================
+5. FORMAT
+=====================================================================
+Same as EP91-EP94: 14 chapters, four data reels, 44 shots, 9-10 minutes. The
+format is the series; nothing in it is presented as new.

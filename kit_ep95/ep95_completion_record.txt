@@ -1,0 +1,105 @@
+EP95 — COMPLETION RECORD
+"Venus Was Never Earth's Twin" · Unseen Reality · Episode 95
+Recorded: 1 January 2027 (IST)
+
+=====================================================================
+1. MASTER
+=====================================================================
+File:        ep95_venus_not_our_twin.mp4
+Size:        1,420,948,281 bytes (1.32 GB)
+Duration:    566.38 s (9:26.4)   [target 566.38 s — zero drift]
+Video:       H.264 High, 3840x2160, 30 fps, yuv420p, 19,950 kb/s
+Audio:       AAC-LC 48 kHz stereo, 112 kb/s
+Container:   MP4 (isom), overall 20,070 kb/s
+Loudness:    -16.0 LUFS integrated, LRA 2.8 LU, true peak -2.7 dBFS
+Render:      14 chapters + intro + outro + 4 data reels, REUSE_SEGMENTS=1
+QC sheets:   qc95_master.jpg (16 frames), qc95_plates.jpg (14 plates)
+
+Structure: 14 chapters / 44 shots / 16 chapter markers
+  S00 The Twin · S01 The Pressure · S02 The Slow Planet ·
+  S03 The Runaway · X1 The Numbers: The Surface · S04 What We Sent ·
+  S05 Fifty Kilometres Up · X2 The Numbers: The Clouds · S06 The Phosphine ·
+  S07 What Would Count · X3 The Numbers: The Claim · S08 Why It Matters ·
+  X4 The Numbers: The Sky · S09 Evening Star
+
+All on-screen text is English. Narration is Hinglish (10 clips, 161.9 s of
+speech). 14 plates, all 14 used, all NASA.
+
+=====================================================================
+2. CHAPTER TIMES (from the built master)
+=====================================================================
+00:00 Opening
+00:11 The Twin
+00:35 The Pressure
+00:58 The Slow Planet
+01:19 The Runaway
+01:39 The Numbers: The Surface
+02:55 What We Sent
+03:18 Fifty Kilometres Up
+03:44 The Numbers: The Clouds
+05:00 The Phosphine
+05:23 The Numbers: The Claim
+06:39 What Would Count
+07:01 Why It Matters
+07:20 The Numbers: The Sky
+08:36 Evening Star
+08:56 Closing
+
+=====================================================================
+3. SHORTS (vertical 1080x1920, 30 fps, H.264 + AAC 48k)
+=====================================================================
+ep95_short1.mp4  33.94 s   10.6 MB   "Not our twin" (12,104 km, 467 C, 93x)
+ep95_short2.mp4  29.38 s   20.7 MB   "A day longer than a year" (243 vs 225)
+ep95_short3.mp4  35.06 s   13.0 MB   "50 km up" (livable layer, no life found)
+
+Built from the clean 4K plates with portrait layouts, not cropped from the
+master. Two scenes per short, 0.5 s crossfade, narration clip per scene,
+bed at 0.30 with a 1.2 s fade, alimiter 0.95. Hook auto-fits inside the feed
+safe width. Scrim starts at y=700 and ends at y=1460, alpha 246.
+
+=====================================================================
+4. THE TWO QC PASSES ON THE MASTER (worth recording)
+=====================================================================
+PASS 1 rendered the full episode, then the 16-frame QC sheet showed two
+problems that the segment logs could not:
+
+  (a) the NuSTAR solar plate (PIA18906) was being used as the background for
+      Venus cloud-deck claims — "the only place on Venus a human could
+      survive" and the "30-70 C" data card. The plate is the Sun. Using it
+      behind a Venus cloud claim breaks the series rule that every plate
+      shows the object it is captioned as.
+  (b) the SDO 2012 transit plate was doing the same job in the "50 km" cards.
+
+PASS 2 reassigned the whole shot list across all 14 plates: Sun plates now
+appear only where the Sun is the subject (the Mercury comparison, the two
+transit shots, and the phases card). Seven chapters were re-rendered
+(S00, S02, S04, S05, S08, S09, X2); the other seven were reused from cache.
+The Magellan plates now carry the surface, cloud-deck and phosphine beats.
+A typo in S04 ("MAPED") was fixed in the same pass.
+
+Plate spread after the fix: 14 plates / 44 shots, no plate on more than 7
+shots, every plate used at least once.
+
+=====================================================================
+5. KITS
+=====================================================================
+ep95_youtube_upload_kit.txt      title, description, tags, chapters, settings
+ep95_shorts_reels_kit.txt        3 shorts: hooks, captions, hashtags, post times
+ep95_fact_check_and_sources.txt  every claim with its source, and what was
+                                 deliberately not claimed
+ep95_CREDITS_AND_LICENSES.txt    14 plates with IDs and credits, exclusions
+ep95_duplicate_check.txt         checked against EP84-EP94
+ep95_trend_research.txt          what was moving, what was rejected, pattern
+ep95_release_notes.txt           why this topic, what is new
+ep95_narration_hinglish.txt      the narration script
+ep95_spec.json                   14 chapters / 44 shots, build parameters
+
+=====================================================================
+6. WHAT WAS NOT DONE, ON PURPOSE
+=====================================================================
+- No Venera surface photographs (Soviet imagery, outside the NASA/ESA rule).
+- No claim that phosphine is or is not present: the episode says unresolved.
+- No launch dates for DAVINCI / VERITAS / EnVision.
+- No "Venus is Earth's future". S08 calls Venus a failure mode, not a
+  prophecy, and says Earth is not on that path today.
+- No percentage for CO2.

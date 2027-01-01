@@ -1,0 +1,148 @@
+EP95 — FACT CHECK AND SOURCES
+"Venus Was Never Earth's Twin" · Unseen Reality · Episode 95
+Checked: 1 January 2027 (IST)
+
+=====================================================================
+1. SIZE, HEAT, PRESSURE
+=====================================================================
+CLAIM  Venus is 12,104 km across; Earth is 12,756 km.
+SOURCE NASA Science, "Venus: Facts" (equatorial diameter 7,521 mi vs
+       7,926 mi).
+
+CLAIM  Venus is the hottest planet, hotter than Mercury.
+SOURCE Same page: "Venus is hotter even than the innermost planet,
+       charbroiled Mercury."
+
+CLAIM  Surface temperature about 467 C.
+SOURCE Same page: 872 F / 467 C.
+
+CLAIM  Surface pressure 93 times Earth's sea level, equal to 930 m underwater.
+SOURCE Same page: "93 times what it is at sea level on Earth", "more than
+       3,000 feet underwater (930 meters)".
+
+CLAIM  Ten Venera probes reached the surface; longest survived two hours,
+       shortest 23 minutes.
+SOURCE Same page, Surface section. (The 23-minute figure is Venera 7, 1970;
+       the longest is Venera 13, about 127 minutes.)
+
+=====================================================================
+2. ROTATION
+=====================================================================
+CLAIM  One rotation 243 Earth days; one Venus year 225 Earth days; a day is
+       longer than a year; sunrise to sunset 117 Earth days; the Sun rises
+       in the west; axial tilt about 3 degrees, so no real seasons.
+SOURCE NASA "Venus: Facts", Orbit and Rotation.
+
+=====================================================================
+3. ATMOSPHERE AND SURFACE
+=====================================================================
+CLAIM  Atmosphere is mostly carbon dioxide, with clouds of sulphuric acid;
+       no internally generated magnetic field, only an induced one.
+SOURCE NASA "Venus: Facts", Atmosphere and Magnetosphere sections.
+NOTE   The episode says "almost all carbon dioxide" rather than quoting a
+       percentage, because NASA's page does not state one on that page.
+
+CLAIM  Few impact craters; surface may average about 150 million years old.
+SOURCE Same page, Surface: "The average age of surface features could be as
+       young as 150 million years, with some older surfaces mixed in."
+
+CLAIM  Magellan mapped the surface by radar between 1990 and 1994.
+SOURCE Same page, Structure: Magellan "ended a five-year mission to Venus in
+       1994, mapped the broiling surface using radar."
+
+=====================================================================
+4. THE CLOUD DECK
+=====================================================================
+CLAIM  About 50 km up, temperature 30-70 C and pressure similar to Earth's
+       surface; winds up to 360 km/h; unexplained dark streaks that absorb
+       ultraviolet.
+SOURCE NASA "Venus: Facts", Potential for Life: "Thirty miles up (about 50
+       kilometers) ... 30 to 70 Celsius ... atmospheric pressure at that
+       height is similar to what we find on Earth's surface", winds "as high
+       as 224 mph (360 kph)", dark streaks "unable to explain".
+
+CAUTION  NASA says this temperature range *could* accommodate Earthly
+       extremophile microbes. The episode does not say humans could live
+       there without equipment; it says the surface is not where anything
+       survivable is, and that this layer is the only place with Earth-like
+       pressure and temperature. S05 words it as "a place where a human would
+       not die", which is the narrow claim that follows from NASA's own
+       pressure and temperature figures.
+
+=====================================================================
+5. THE PHOSPHINE STORY
+=====================================================================
+CLAIM  2020: a team reported phosphine at about 20 parts per billion.
+SOURCE Greaves et al., Nature Astronomy, 14 September 2020. The initial
+       inference was ~20 ppb.
+
+CLAIM  Other teams found no significant phosphine, and independent limits
+       sit below about 1 part per billion.
+SOURCE Villanueva et al. reanalysis (no significant phosphine); SOFIA upper
+       limits; the anomaly-registry summary of the case (reviewed September
+       2026) records independent limits at the cloud tops below 5 ppb and
+       above the clouds below 0.8 ppb.
+
+CLAIM  Later observing campaigns still disagree; telescope baseline ripples
+       are larger than the line being measured.
+SOURCE Clements, JCMT-Venus programme proceedings (2026), which states that
+       much processing is unfinished and that reflections inside the
+       telescope produce ripples larger than the expected absorption lines.
+
+CLAIM  No life has been found at Venus; a gas detection would still only be
+       the first rung of evidence.
+SOURCE NASA "Venus: Facts" ("None of these findings provide compelling
+       evidence for the existence of life in Venus's clouds"); Confidence of
+       Life Detection scale (Green et al., 2021), where 1 is an unconfirmed
+       signal and 7 is a confirmed detection. The phosphine signal sits at 1.
+
+=====================================================================
+6. HISTORY, MISSIONS, SKY
+=====================================================================
+CLAIM  Venus and Earth both likely had oceans early on.
+SOURCE NASA "Venus: Facts", Formation: "Similar size, similar interior
+       structure, both harboring oceans in their younger days."
+
+CLAIM  Magellan, Venus Express and Akatsuki have observed Venus; DAVINCI,
+       VERITAS and EnVision are in development.
+SOURCE NASA mission pages. No launch dates are given on screen, deliberately.
+
+CLAIM  The 2012 transit was the last Venus transit of the century.
+SOURCE Standard orbital mechanics: transits come in pairs eight years apart,
+       in 2004/2012, then 2117/2125. SDO imaged the 2012 event (the plates
+       used here).
+
+CLAIM  Venus is the third brightest object in our sky.
+SOURCE NASA "Venus: Facts" ("the third brightest object in the sky after the
+       Sun and Moon").
+
+CLAIM  Phases repeat every 584 days; Galileo used Venus's phases as evidence
+       for a Sun-centred system.
+SOURCE Same page, Size and Distance.
+
+=====================================================================
+7. CLAIMS DELIBERATELY NOT MADE
+=====================================================================
+- No claim that phosphine is or is not present. The episode says the claim
+  is unresolved, which is where the literature sits.
+- No percentage for CO2 in the atmosphere.
+- No launch dates for DAVINCI / VERITAS / EnVision.
+- No claim that Venus is Earth's future. S08 says Earth is not on that path
+  today and calls Venus a failure mode, not a prophecy.
+- No D/H ratio, no resurfacing mechanism detail, no Venera surface
+  photographs (Soviet imagery, outside the NASA/ESA rule).
+
+=====================================================================
+8. INDEX OF SOURCES
+=====================================================================
+1. NASA Science — "Venus: Facts" (size, temperature, pressure, rotation,
+   atmosphere, surface age, Magellan, cloud-deck conditions, life statement,
+   phases, brightness).
+2. Greaves et al., Nature Astronomy, September 2020 (phosphine claim, ~20 ppb).
+3. Villanueva et al. and the SOFIA upper-limit work (no significant
+   detection; limits below 1 ppb).
+4. Clements, JCMT-Venus programme proceedings, 2026 (continued disagreement,
+   baseline ripples).
+5. Green et al., Confidence of Life Detection scale, 2021.
+6. NASA mission pages for Magellan, Venus Express, Akatsuki, DAVINCI,
+   VERITAS, EnVision.

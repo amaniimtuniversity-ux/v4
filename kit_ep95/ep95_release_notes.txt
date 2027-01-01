@@ -1,0 +1,53 @@
+EP95 — RELEASE NOTES
+"Venus Was Never Earth's Twin" · Unseen Reality · Episode 95
+Released: 1 January 2027 · repo amaniimtuniversity-ux/v4
+
+=====================================================================
+WHAT THIS EPISODE IS
+=====================================================================
+A correction episode. "Earth's twin" is a phrase built on one number — the
+diameter — and this episode spends nine minutes showing what the other
+numbers do. Venus is the same size as Earth and is a 467°C, 93-bar planet
+where the Sun rises in the west and a day outlasts a year.
+
+The last third is the reason the topic is in search right now: the phosphine
+claim. It is treated as an unresolved measurement, not as a discovery.
+
+=====================================================================
+WHY THIS TOPIC, THIS WEEK
+=====================================================================
+A "life on Venus" video went up in late November and the phosphine story is
+permanently re-cycling in search. Venus has never been a subject in EP84-94.
+Alternatives considered and rejected (Hera at Dimorphos, the Hubble tension,
+Gaia DR4, another Mars episode) are documented in ep95_trend_research.txt.
+
+=====================================================================
+WHAT IS NEW IN THIS ONE
+=====================================================================
+1. The myth beat is about evidence standards, not just a fact. S07 uses the
+   Confidence of Life Detection scale: a single signal is level 1 of 7, and
+   that is where phosphine sits. It gives the viewer a ruler rather than a
+   verdict.
+2. The "livable layer" beat is deliberately narrow. S05 says the cloud deck
+   is the only place on Venus with Earth-like pressure and temperature. It
+   does not say humans can live there, and the shorts kit pins that line.
+3. No Venera surface photographs, even though they are the most famous Venus
+   images ever taken — they are Soviet, and this series is NASA/ESA only. The
+   Venera programme is described in narration instead.
+4. Radar is labelled as radar. Magellan products dominate this episode, and
+   every one is credited as radar data, not as a photograph.
+
+=====================================================================
+STRUCTURE (14 chapters, 4 data reels, 44 shots)
+=====================================================================
+S00 The Twin · S01 The Pressure · S02 The Slow Planet · S03 The Runaway ·
+X1 numbers · S04 What We Sent · S05 Fifty Kilometres Up · X2 numbers ·
+S06 The Phosphine · S07 What Would Count · X3 numbers · S08 Why It Matters ·
+X4 numbers · S09 Evening Star
+
+=====================================================================
+ASSETS
+=====================================================================
+4K master · 3 vertical shorts · 4K thumbnail · upload kit · shorts kit ·
+fact check and sources · credits and licences · duplicate check · trend
+research · narration script · completion record · QC sheets · spec JSON.

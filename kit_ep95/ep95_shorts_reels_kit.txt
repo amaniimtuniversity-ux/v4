@@ -1,0 +1,67 @@
+EP95 — SHORTS / REELS KIT
+Three vertical 1080x1920 cuts, published the same day as the master.
+
+Built from the clean 4K plates with portrait layouts, not cropped from the
+master, so no burned-in text is clipped. Hook text sits inside the feed safe
+area, with the scrim starting high enough that the kicker line stays legible
+on bright plates.
+
+=====================================================================
+SHORT 1 — "NOT OUR TWIN"
+DURATION: 33.94 s
+=====================================================================
+HOOK (first 2 s on screen):
+  NOT OUR TWIN.
+
+CAPTION / DESCRIPTION:
+Venus is 12,104 km across, Earth is 12,756 — same size, same kind of planet.
+The surface is 467°C and the air presses down 93 times harder than ours.
+#venus #nasa #space #astronomy
+
+HASHTAGS: #venus #nasa #space #astronomy #science #solarsystem
+POST TIME: 7:30 p.m. IST
+PINNED COMMENT: The nickname comes from the size. Nothing else matches.
+
+=====================================================================
+SHORT 2 — "A DAY LONGER THAN A YEAR"
+DURATION: 29.38 s
+=====================================================================
+HOOK (first 2 s on screen):
+  A DAY LONGER
+  THAN A YEAR.
+
+CAPTION / DESCRIPTION:
+Venus spins once every 243 Earth days. A Venus year is 225 days. Sunrise to
+sunset alone takes 117 days, and the Sun rises in the west.
+#venus #space #physics #astronomy
+
+HASHTAGS: #venus #space #physics #astronomy #nasa #science
+POST TIME: 8:30 p.m. IST
+PINNED COMMENT: Spin backwards and slowly enough and the calendar inverts.
+
+=====================================================================
+SHORT 3 — "50 KM UP"
+DURATION: 35.06 s
+=====================================================================
+HOOK (first 2 s on screen):
+  50 KM UP,
+  VENUS IS FINE.
+
+CAPTION / DESCRIPTION:
+About 50 km above the surface the pressure is Earth-like and the temperature
+is 30-70°C. That is the only layer on Venus where the numbers are survivable.
+The phosphine claim from 2020 lives up here — and it is still unresolved.
+No life has been found.
+#venus #space #astrobiology #nasa
+
+HASHTAGS: #venus #space #astrobiology #nasa #science #astronomy
+POST TIME: 9:30 p.m. IST
+PINNED COMMENT: "Habitable layer" is a temperature and pressure statement — not a life statement.
+
+=====================================================================
+FILE / SPECS
+=====================================================================
+1080x1920, 30 fps, H.264, AAC 48 kHz stereo.
+Files: ep95_short1.mp4, ep95_short2.mp4, ep95_short3.mp4
+Text overlays are burned in. The first two seconds stay clean of anything
+that the feed crop would eat.

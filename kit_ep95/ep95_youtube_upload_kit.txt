@@ -1,0 +1,124 @@
+EP95 — YOUTUBE UPLOAD KIT
+"Venus Was Never Earth's Twin" · Unseen Reality · Episode 95
+
+=====================================================================
+1. TITLE (choose one)
+=====================================================================
+PRIMARY (recommended):
+Venus Was Never Earth's Twin — 467°C and 93x the Pressure
+
+ALTERNATIVES:
+- The Planet That Lost Its Ocean: Venus
+- Venus: Same Size, Different Ending
+- 50 km Above Venus, the Numbers Finally Make Sense
+
+=====================================================================
+2. DESCRIPTION (paste as-is)
+=====================================================================
+Venus is the same size as Earth — 12,104 km against 12,756. Same kind of
+rocky planet, same materials. And it is a 467°C furnace under 93 times the
+pressure we feel at sea level, which is like standing 930 metres under water.
+
+In this episode: why "Earth's twin" is the wrong nickname, what the Soviet
+Venera landers managed before the heat killed them (the longest survived two
+hours, the shortest 23 minutes), why a Venus day is longer than a Venus year
+and the Sun rises in the west, how the surface got resurfaced about 150
+million years ago, Magellan mapping the ground by radar because you cannot
+see through those clouds, and the one layer on Venus with Earth-like
+pressure and temperature — about 50 km up.
+
+Then the part everyone asks about: the 2020 phosphine claim. What was
+reported, what other teams found instead, where the independent limits sit,
+and why "a gas" is not "life". No life has been found at Venus. Nobody in
+this episode claims otherwise.
+
+Chapters:
+00:00 Opening
+00:11 The Twin
+00:35 The Pressure
+00:58 The Slow Planet
+01:19 The Runaway
+01:39 The Numbers: The Surface
+02:55 What We Sent
+03:18 Fifty Kilometres Up
+03:44 The Numbers: The Clouds
+05:00 The Phosphine
+05:23 The Numbers: The Claim
+06:39 What Would Count
+07:01 Why It Matters
+07:20 The Numbers: The Sky
+08:36 Evening Star
+08:56 Closing
+
+Sources: NASA Science "Venus: Facts"; Greaves et al., Nature Astronomy (2020);
+Villanueva et al. and the SOFIA upper-limit work; the JCMT-Venus programme
+proceedings (2026); the Confidence of Life Detection scale (Green et al.,
+2021).
+
+Imagery: NASA/JPL Magellan radar products (PIA00478, PIA00252, PIA00007,
+PIA00234, PIA00108, PIA00461, PIA00238, S91-50686, S91-50687), NASA/SDO
+Venus transits (2012), NASA/JPL Earth plates, NASA/JPL-Caltech/NuSTAR Sun.
+Public domain.
+Music: original score for this episode.
+Narration: Hinglish.
+
+#venus #nasa #space #astronomy #science
+
+=====================================================================
+3. TAGS (comma-separated)
+=====================================================================
+venus, venus facts, why is venus so hot, venus pressure, earth's twin,
+venus rotation, day longer than year, magellan mission, venera landers,
+life on venus, phosphine venus, phosphine explained, venus clouds,
+runaway greenhouse, venus express, akatsuki, davinci veritas envisions,
+space documentary hindi, nasa hindi, unseen reality, solar system facts
+
+=====================================================================
+4. CHAPTERS
+=====================================================================
+00:00 Opening
+00:11 The Twin
+00:35 The Pressure
+00:58 The Slow Planet
+01:19 The Runaway
+01:39 The Numbers: The Surface
+02:55 What We Sent
+03:18 Fifty Kilometres Up
+03:44 The Numbers: The Clouds
+05:00 The Phosphine
+05:23 The Numbers: The Claim
+06:39 What Would Count
+07:01 Why It Matters
+07:20 The Numbers: The Sky
+08:36 Evening Star
+08:56 Closing
+
+---------------------------------------------------------------------
+5. SETTINGS
+---------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (narration Hinglish); title and description English
+Subtitles: upload the SRT generated from the narration file
+Visibility at publish: Public
+Comments: On — the phosphine section will draw argument. Pin the honest
+  line (see below) so the top comment sets the tone.
+Monetisation: standard, no third-party claims
+End screen: EP94 (Europa Clipper) and EP93 (The Sun Does Not Stay Still)
+Cards: at the data-card points (~01:36, ~03:30, ~05:30, ~07:00)
+Playlist: "Space, measured"
+
+---------------------------------------------------------------------
+6. PINNED COMMENT
+---------------------------------------------------------------------
+The 2020 story was a report of a gas, not a report of life. Three years of
+follow-up have not settled whether the gas is even there, and independent
+limits sit below 1 part per billion. On the scale astrobiologists use, that
+is level 1 of 7. Which is why this episode says "unresolved", not "found".
+
+---------------------------------------------------------------------
+7. SHORTS TO PUBLISH ALONGSIDE
+---------------------------------------------------------------------
+short1 — "Not our twin" (same size, 467°C, 93x pressure)
+short2 — "A day longer than a year" (243 vs 225 days, backwards Sun)
+short3 — "50 km up" (the only livable layer, and the phosphine warning)
+Captions and hooks: ep95_shorts_reels_kit.txt

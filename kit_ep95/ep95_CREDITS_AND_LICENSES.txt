@@ -1,0 +1,68 @@
+EP95 — CREDITS AND LICENSES
+"Venus Was Never Earth's Twin" · Unseen Reality · Episode 95
+
+=====================================================================
+1. POLICY
+=====================================================================
+Real NASA data and NASA-produced imagery only. No artist's concepts, no CGI,
+no stock footage, no AI imagery. Everything in this episode is public domain
+NASA material, credited on the card and listed here.
+
+=====================================================================
+2. IMAGE INVENTORY (14 plates, 44 shots)
+=====================================================================
+PLATE              ID        SUBJECT                                  CREDIT
+-----------------  --------  ---------------------------------------  --------------------------
+venus_global       PIA00478  Venus radar global view, Magellan       NASA/JPL
+venus_north        PIA00252  Venus northern hemisphere, global view  NASA/JPL
+venus_npole        PIA00007  Hemispheric view, north pole            NASA/JPL
+venus_3d           S91-50687 Magellan 3-D view, western Eistla Regio  NASA/JPL
+venus_gula         PIA00234  3-D view of Gula Mons                   NASA/JPL
+venus_sif          PIA00108  3-D view of Sif Mons                    NASA/JPL
+venus_craters      S91-50686 Magellan 3-D view of impact craters      NASA/JPL
+venus_crater       PIA00238  Impact crater, Guinevere Planitia       NASA/JPL
+venus_coronae      PIA00461  Mosaic of Bahet and Onatah coronae      NASA/JPL
+venus_transit171   GSFC_20171208_Archive_e001733  SDO 171 A, 2012 Venus transit  NASA/SDO
+venus_transit304   GSFC_20171208_Archive_e001736  SDO 304 A, 2012 Venus transit  NASA/SDO
+earth              PIA18033  Earth, full disc                        NASA/JPL-Caltech
+earth_moon         PIA00342  Earth and Moon                          NASA/JPL
+sun_xray           PIA18906  Sun in high-energy X-rays, NuSTAR       NASA/JPL-Caltech/NuSTAR
+
+=====================================================================
+3. HOW THE RADAR PLATES ARE LABELLED
+=====================================================================
+Magellan images are radar data rendered into pictures, not photographs. The
+episode never presents them as visible-light photographs, and the narration
+says plainly that Venus cannot be seen through the clouds, which is why radar
+was used. The 3-D view plates are radar data draped over derived topography
+and are credited to NASA/JPL, which produced both.
+
+=====================================================================
+4. WHAT WAS DELIBERATELY EXCLUDED
+=====================================================================
+- Venera surface photographs. They are the most striking Venus images in
+  existence, but they are Soviet, not NASA/ESA, and fall outside this
+  series' imagery rule. The Venera programme is described in narration only.
+- Every "Venus cloud colony" or "Venus aerostat" illustration — all artist's
+  concepts.
+- Hubble ultraviolet Venus (PIA01544): only a 170-pixel version is available
+  through the NASA image service, far below what a 4K plate needs.
+- Any Mars/Earth stand-in for Venus. Nothing in this episode is a substitute
+  image for something else.
+
+=====================================================================
+5. TEXT, MUSIC, NARRATION
+=====================================================================
+On-screen text, titles, captions and data cards: original, English.
+Music: original score generated for this episode (layered sine drones in A,
+tremolo, echo, compression). No library track, no third-party claim.
+Narration: Hinglish, written for this episode.
+Charts and diagrams: none.
+
+=====================================================================
+6. FACTUAL FRAMING
+=====================================================================
+Every plate shows the object it is captioned as. The two SDO transits are
+captioned as transits, the Magellan views as radar, the NuSTAR image as
+X-ray. Nothing is captioned as a photograph of a surface that no camera has
+photographed in visible light.

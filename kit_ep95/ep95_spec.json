@@ -1,0 +1,767 @@
+{
+ "ep": 95,
+ "title": "Venus Was Never Earth's Twin",
+ "tagline": "Same size, same rock, and a 467-degree warning",
+ "cta": "Which part surprised you? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/ep95_assets",
+ "music": "/home/user/ep95_assets/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep95_venus_not_our_twin.mp4",
+ "short_prefix": "/home/user/ep95_short",
+ "short_chapters": [
+  "S00",
+  "S02",
+  "S05"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/ep95_assets/audio/S00.mp3",
+   "title": "The Twin",
+   "sub": "Same size, different planet",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_north.jpg",
+     "caption": "VENUS IS THE SAME SIZE AS EARTH.",
+     "credit": "NASA/JPL",
+     "note": "12,104 km across against Earth's 12,756. Same rock, same kind of core.",
+     "stat": [
+      "12,104 km",
+      "across"
+     ],
+     "dim": null,
+     "kicker": "VENUS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/earth.jpg",
+     "caption": "THAT IS WHY WE CALL IT OUR TWIN.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Nearly identical in size and structure, and built from the same material.",
+     "stat": [
+      "the",
+      "twin"
+     ],
+     "dim": null,
+     "kicker": "VENUS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_3d.jpg",
+     "caption": "AND THEN EVERYTHING ELSE IS WRONG.",
+     "credit": "NASA/JPL",
+     "note": "The surface sits at 467 degrees Celsius.",
+     "stat": [
+      "467 C",
+      "surface"
+     ],
+     "dim": null,
+     "kicker": "VENUS · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/sun_xray.jpg",
+     "caption": "MERCURY IS CLOSER TO THE SUN. VENUS IS STILL HOTTER.",
+     "credit": "NASA/JPL-Caltech/NuSTAR",
+     "note": "Venus is the hottest planet in the solar system, and it is not the nearest one.",
+     "stat": [
+      "hottest",
+      "planet"
+     ],
+     "dim": null,
+     "kicker": "VENUS · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/ep95_assets/audio/S01.mp3",
+   "title": "The Pressure",
+   "sub": "930 metres underwater",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "THE AIR WEIGHS 93 TIMES WHAT OURS DOES.",
+     "credit": "NASA/JPL",
+     "note": "Surface pressure equal to standing 930 metres under Earth's ocean.",
+     "stat": [
+      "93x",
+      "pressure"
+     ],
+     "dim": null,
+     "kicker": "01 · THE PRESSURE",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_sif.jpg",
+     "caption": "THE SOVIET UNION SENT TEN PROBES THAT LANDED.",
+     "credit": "NASA/JPL",
+     "note": "Venera, between 1961 and 1984. A few worked after touchdown.",
+     "stat": [
+      "10",
+      "landers"
+     ],
+     "dim": null,
+     "kicker": "01 · THE PRESSURE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_gula.jpg",
+     "caption": "THE LONGEST SURVIVED TWO HOURS. THE SHORTEST, 23 MINUTES.",
+     "credit": "NASA/JPL",
+     "note": "Heat and pressure killed them. Nothing has landed since 1984.",
+     "stat": [
+      "2 hours",
+      "maximum"
+     ],
+     "dim": null,
+     "kicker": "01 · THE PRESSURE",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/ep95_assets/audio/S02.mp3",
+   "title": "The Slow Planet",
+   "sub": "A day longer than a year",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_crater.jpg",
+     "caption": "VENUS SPINS BACKWARDS, AND SLOWLY.",
+     "credit": "NASA/JPL",
+     "note": "One rotation takes 243 Earth days. A Venus year is 225.",
+     "stat": [
+      "243 days",
+      "per spin"
+     ],
+     "dim": null,
+     "kicker": "02 · THE SLOW PLANET",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_npole.jpg",
+     "caption": "SO A DAY IS LONGER THAN A YEAR.",
+     "credit": "NASA/JPL",
+     "note": "Sunrise to sunset alone takes 117 Earth days.",
+     "stat": [
+      "117 days",
+      "of daylight"
+     ],
+     "dim": null,
+     "kicker": "02 · THE SLOW PLANET",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "AND THE SUN RISES IN THE WEST.",
+     "credit": "NASA/JPL",
+     "note": "Venus is tilted only 3 degrees, so there are no real seasons either.",
+     "stat": [
+      "3 degrees",
+      "of tilt"
+     ],
+     "dim": null,
+     "kicker": "02 · THE SLOW PLANET",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/ep95_assets/audio/S03.mp3",
+   "title": "The Runaway",
+   "sub": "How the water went",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_north.jpg",
+     "caption": "THE ATMOSPHERE IS ALMOST ALL CARBON DIOXIDE.",
+     "credit": "NASA/JPL",
+     "note": "With clouds of sulphuric acid above it, and no water left on the ground.",
+     "stat": [
+      "CO2",
+      "+ sulphuric acid"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RUNAWAY",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/earth_moon.jpg",
+     "caption": "EARTH HOLDS ITS HEAT DIFFERENTLY, AND LOSES IT DIFFERENTLY.",
+     "credit": "NASA/JPL",
+     "note": "A magnetic field and plate tectonics are part of why.",
+     "stat": [
+      "a different",
+      "machine"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RUNAWAY",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_craters.jpg",
+     "caption": "VENUS RESURFACED ITSELF.",
+     "credit": "NASA/JPL",
+     "note": "Few impact craters survive; the average surface may be 150 million years old.",
+     "stat": [
+      "150 Myr",
+      "young surface"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RUNAWAY",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/ep95_assets/audio/X1.mp3",
+   "title": "The Numbers: The Surface",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_3d.jpg",
+     "caption": "467 C.",
+     "credit": "NASA/JPL",
+     "note": "Surface temperature on Venus.",
+     "stat": [
+      "467 C",
+      "surface"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "93x.",
+     "credit": "NASA/JPL",
+     "note": "Surface pressure compared with Earth at sea level.",
+     "stat": [
+      "93x",
+      "pressure"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_npole.jpg",
+     "caption": "243 days.",
+     "credit": "NASA/JPL",
+     "note": "One rotation. The year is 225 days.",
+     "stat": [
+      "243 days",
+      "per spin"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/ep95_assets/audio/S04.mp3",
+   "title": "What We Sent",
+   "sub": "Soviet landers to radar mappers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_transit171.jpg",
+     "caption": "WE HAVE BEEN LOOKING FOR A LONG TIME.",
+     "credit": "NASA/SDO",
+     "note": "Venus crosses the Sun twice a century. The 2012 transit was the last one.",
+     "stat": [
+      "2012",
+      "last transit"
+     ],
+     "dim": null,
+     "kicker": "04 · WHAT WE SENT",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "MAGELLAN MAPPED THE SURFACE WITH RADAR.",
+     "credit": "NASA/JPL",
+     "note": "1990 to 1994. You cannot see the ground through those clouds.",
+     "stat": [
+      "radar",
+      "mapping"
+     ],
+     "dim": null,
+     "kicker": "04 · WHAT WE SENT",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_coronae.jpg",
+     "caption": "VENUS EXPRESS AND AKATSUKI STILL WATCH IT NOW.",
+     "credit": "NASA/JPL",
+     "note": "And DAVINCI, VERITAS and EnVision are the missions being built.",
+     "stat": [
+      "next",
+      "missions"
+     ],
+     "dim": null,
+     "kicker": "04 · WHAT WE SENT",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/ep95_assets/audio/S05.mp3",
+   "title": "Fifty Kilometres Up",
+   "sub": "Where the numbers get friendly",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_north.jpg",
+     "caption": "FIFTY KILOMETRES UP, THE NUMBERS CHANGE.",
+     "credit": "NASA/JPL",
+     "note": "Pressure near Earth's at sea level, temperature 30 to 70 Celsius.",
+     "stat": [
+      "50 km",
+      "up"
+     ],
+     "dim": null,
+     "kicker": "05 · THE CLOUDS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "THAT IS THE ONLY PLACE ON VENUS A HUMAN COULD SURVIVE.",
+     "credit": "NASA/JPL",
+     "note": "Not the surface. The cloud deck.",
+     "stat": [
+      "the only",
+      "livable layer"
+     ],
+     "dim": null,
+     "kicker": "05 · THE CLOUDS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_coronae.jpg",
+     "caption": "WINDS THERE REACH 360 KM/H, AND THE DARK STREAKS ARE UNEXPLAINED.",
+     "credit": "NASA/JPL",
+     "note": "Something in the clouds absorbs ultraviolet light, and nobody knows what.",
+     "stat": [
+      "360 km/h",
+      "+ a mystery"
+     ],
+     "dim": null,
+     "kicker": "05 · THE CLOUDS",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/ep95_assets/audio/X2.mp3",
+   "title": "The Numbers: The Clouds",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_north.jpg",
+     "caption": "50 km.",
+     "credit": "NASA/JPL",
+     "note": "Altitude where the pressure and temperature turn reasonable.",
+     "stat": [
+      "50 km",
+      "altitude"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_sif.jpg",
+     "caption": "30-70 C.",
+     "credit": "NASA/JPL",
+     "note": "Temperature at that altitude.",
+     "stat": [
+      "30-70 C",
+      "there"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_coronae.jpg",
+     "caption": "360 km/h.",
+     "credit": "NASA/JPL",
+     "note": "Peak wind speed measured at the cloud tops.",
+     "stat": [
+      "360 km/h",
+      "winds"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/ep95_assets/audio/S06.mp3",
+   "title": "The Phosphine",
+   "sub": "One gas, still disputed",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_npole.jpg",
+     "caption": "IN 2020, A TEAM REPORTED PHOSPHINE.",
+     "credit": "NASA/JPL",
+     "note": "About 20 parts per billion in the clouds. On Earth, microbes make it.",
+     "stat": [
+      "20 ppb",
+      "reported"
+     ],
+     "dim": null,
+     "kicker": "06 · THE CLAIM",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_coronae.jpg",
+     "caption": "THE SIGNAL DID NOT SURVIVE CLEANLY.",
+     "credit": "NASA/JPL",
+     "note": "Other teams found no phosphine, or set limits below 1 part per billion.",
+     "stat": [
+      "<1 ppb",
+      "limits"
+     ],
+     "dim": null,
+     "kicker": "06 · THE CLAIM",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "NEW OBSERVING RUNS STILL DISAGREE.",
+     "credit": "NASA/JPL",
+     "note": "Telescope ripples are larger than the line being measured.",
+     "stat": [
+      "still",
+      "contested"
+     ],
+     "dim": null,
+     "kicker": "06 · THE CLAIM",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 10,
+   "audio": "/home/user/ep95_assets/audio/X3.mp3",
+   "title": "The Numbers: The Claim",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_npole.jpg",
+     "caption": "20 ppb.",
+     "credit": "NASA/JPL",
+     "note": "The original 2020 phosphine claim.",
+     "stat": [
+      "20 ppb",
+      "2020"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_coronae.jpg",
+     "caption": "<1 ppb.",
+     "credit": "NASA/JPL",
+     "note": "Where independent upper limits sit.",
+     "stat": [
+      "<1 ppb",
+      "limits"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "0.",
+     "credit": "NASA/JPL",
+     "note": "Confirmed detections of life at Venus.",
+     "stat": [
+      "0",
+      "life detections"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 11,
+   "audio": "/home/user/ep95_assets/audio/S07.mp3",
+   "title": "What Would Count",
+   "sub": "No detection has passed",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_3d.jpg",
+     "caption": "NOBODY HAS FOUND LIFE ON VENUS.",
+     "credit": "NASA/JPL",
+     "note": "Not in 2020, not since. A gas is not an organism.",
+     "stat": [
+      "no life",
+      "found"
+     ],
+     "dim": null,
+     "kicker": "07 · THE STANDARD",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_sif.jpg",
+     "caption": "A SINGLE SIGNAL IS THE LOWEST RUNG OF EVIDENCE.",
+     "credit": "NASA/JPL",
+     "note": "Even a real detection of a gas would only start the argument.",
+     "stat": [
+      "a signal",
+      "is not life"
+     ],
+     "dim": null,
+     "kicker": "07 · THE STANDARD",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_transit171.jpg",
+     "caption": "THE NEXT MISSION MEASURES THE AIR DIRECTLY.",
+     "credit": "NASA/SDO",
+     "note": "That is how a claim like this gets settled.",
+     "stat": [
+      "measure",
+      "the air"
+     ],
+     "dim": null,
+     "kicker": "07 · THE STANDARD",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/ep95_assets/audio/S08.mp3",
+   "title": "Why It Matters",
+   "sub": "A failure mode, not a prophecy",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/earth.jpg",
+     "caption": "VENUS PROBABLY HAD OCEANS EARLY ON.",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Same starting material as Earth. A different ending.",
+     "stat": [
+      "oceans",
+      "then"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY IT MATTERS",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_north.jpg",
+     "caption": "A RUNAWAY GREENHOUSE IS A REAL OUTCOME.",
+     "credit": "NASA/JPL",
+     "note": "Not a science fiction device. A measured state of a rocky planet.",
+     "stat": [
+      "runaway",
+      "greenhouse"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY IT MATTERS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/earth_moon.jpg",
+     "caption": "EARTH IS NOT ON THAT PATH TODAY.",
+     "credit": "NASA/JPL",
+     "note": "But Venus is the closest example we have of the other branch.",
+     "stat": [
+      "the other",
+      "branch"
+     ],
+     "dim": null,
+     "kicker": "08 · WHY IT MATTERS",
+     "flash": true
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 13,
+   "audio": "/home/user/ep95_assets/audio/X4.mp3",
+   "title": "The Numbers: The Sky",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_npole.jpg",
+     "caption": "108 M km.",
+     "credit": "NASA/JPL",
+     "note": "Venus's distance from the Sun.",
+     "stat": [
+      "108 M km",
+      "from the Sun"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_global.jpg",
+     "caption": "38 M km.",
+     "credit": "NASA/JPL",
+     "note": "Closest it gets to Earth.",
+     "stat": [
+      "38 M km",
+      "closest"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_transit171.jpg",
+     "caption": "584 days.",
+     "credit": "NASA/SDO",
+     "note": "One full cycle of Venus's phases, seen from Earth.",
+     "stat": [
+      "584 days",
+      "phases"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 14,
+   "audio": "/home/user/ep95_assets/audio/S09.mp3",
+   "title": "Evening Star",
+   "sub": "The third brightest thing",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_north.jpg",
+     "caption": "TONIGHT, LOOK WEST AFTER SUNSET.",
+     "credit": "NASA/JPL",
+     "note": "Venus is the third brightest object in our sky, after the Sun and the Moon.",
+     "stat": [
+      "third",
+      "brightest"
+     ],
+     "dim": null,
+     "kicker": "09 · EVENING STAR",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_transit171.jpg",
+     "caption": "THROUGH A TELESCOPE, IT HAS PHASES.",
+     "credit": "NASA/SDO",
+     "note": "Like the Moon. Galileo used them as evidence for a Sun-centred system.",
+     "stat": [
+      "phases",
+      "like the Moon"
+     ],
+     "dim": null,
+     "kicker": "09 · EVENING STAR",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/venus_3d.jpg",
+     "caption": "THE SAME OBJECT. A DIFFERENT PLANET.",
+     "credit": "NASA/JPL",
+     "note": "Same size as Earth, and nothing like it.",
+     "stat": [
+      "not our",
+      "twin"
+     ],
+     "dim": null,
+     "kicker": "09 · EVENING STAR",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep95_assets/plate/earth.jpg",
+     "caption": "WHICH PART SURPRISED YOU?",
+     "credit": "NASA/JPL-Caltech",
+     "note": "Tell us below, and what you would send to Venus.",
+     "stat": [
+      "your",
+      "answer"
+     ],
+     "dim": null,
+     "kicker": "09 · EVENING STAR",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}
