@@ -1,0 +1,68 @@
+EP95 — PUBLISH VERIFICATION
+"Venus Was Never Earth's Twin" · Unseen Reality · Episode 95
+Verified: 1 January 2027 (IST)
+
+=====================================================================
+REPOSITORY / RELEASE
+=====================================================================
+Repo:          amaniimtuniversity-ux/v4
+Commit:        34c0d1e  "EP95: Venus Was Never Earth's Twin — 4K master,
+               thumbnail, shorts, kits, spec"  (parent 415869c)
+Branch:        main (pushed 415869c..34c0d1e)
+Tag:           ep95 -> 34c0d1e (on origin)
+Release id:    506645323
+Release URL:   https://github.com/amaniimtuniversity-ux/v4/releases/tag/ep95
+State:         published, not draft, not prerelease
+
+=====================================================================
+ASSETS — 17, ALL STATE "uploaded"
+=====================================================================
+ep95_venus_not_our_twin.mp4           1,420,948,281
+ep95_short1.mp4                          10,610,837
+ep95_short2.mp4                          20,722,856
+ep95_short3.mp4                          13,037,255
+ep95_thumbnail.jpg                        1,602,333
+ep95_qc_master.jpg                        1,764,937
+ep95_qc_plates.jpg                          356,291
+ep95_youtube_upload_kit.txt                 5,139
+ep95_shorts_reels_kit.txt                   2,657
+ep95_fact_check_and_sources.txt             7,564
+ep95_CREDITS_AND_LICENSES.txt               4,085
+ep95_duplicate_check.txt                    2,997
+ep95_trend_research.txt                     3,434
+ep95_release_notes.txt                      3,021
+ep95_narration_hinglish.txt                 3,387
+ep95_completion_record.txt                  5,183
+ep95_spec.json                             19,427
+                                 ---------------
+Total                                 1,469,099,684 bytes
+
+=====================================================================
+RANGE CHECK
+=====================================================================
+GET master, Range: bytes=0-1023
+  -> 206, 1,024 bytes, "ftypisom" at offset 4 (valid MP4)
+GET ep95_short1.mp4, Range bytes=0-1023   -> 206, 1,024 bytes
+GET ep95_thumbnail.jpg, Range bytes=0-1023 -> 206, 1,024 bytes
+
+=====================================================================
+IN-REPO COPIES
+=====================================================================
+kit_ep95/  — 10 txt kits + thumbnail + 2 QC sheets + spec (3.7 MB)
+ur_studio/ — mkspec95.py, mkshort95.py, mkthumb95.py, oneplate95.py,
+             mkchapters95.py
+README.md  — episode table now lists EP95 above EP94
+
+=====================================================================
+NOTE ON THE BUILD
+=====================================================================
+The master was rendered twice. The first pass had Sun imagery standing in
+for Venus cloud-deck beats; the QC sheet caught it and seven chapters were
+re-rendered with corrected plate assignments before anything was published.
+Details in ep95_completion_record.txt, section 4.
+
+The workspace clone (v4clone) again had no .git, so a fresh clone was made
+and the commit and tag were pushed from it. History on origin matches:
+415869c -> 34c0d1e.
+
+Status: COMPLETE.
