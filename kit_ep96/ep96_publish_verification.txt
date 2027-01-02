@@ -1,0 +1,67 @@
+EP96 — PUBLISH VERIFICATION
+"Artemis II: The 40 Minutes Behind the Moon" · Unseen Reality · Episode 96
+Verified: November 2026 (IST)
+
+=====================================================================
+REPOSITORY / RELEASE
+=====================================================================
+Repo:          amaniimtuniversity-ux/v4
+Commit:        a49692b  "EP96: Artemis II: The 40 Minutes Behind the Moon —
+               4K master, thumbnail, shorts, kits, spec"  (parent 5234c7d)
+Branch:        main (pushed 5234c7d..a49692b)
+Tag:           ep96 -> a49692b (on origin)
+Release id:    507837621
+Release URL:   https://github.com/amaniimtuniversity-ux/v4/releases/tag/ep96
+State:         published, not draft, not prerelease
+
+=====================================================================
+ASSETS — 17, ALL STATE "uploaded"
+=====================================================================
+ep96_artemis2_40_minutes.mp4            878,774,407
+ep96_short1.mp4                           6,958,107
+ep96_short2.mp4                           5,779,221
+ep96_short3.mp4                           5,706,806
+ep96_thumbnail.jpg                        1,467,417
+ep96_qc_master.jpg                        1,210,733
+ep96_qc_plates.jpg                          384,109
+ep96_youtube_upload_kit.txt                 6,182
+ep96_shorts_reels_kit.txt                   2,908
+ep96_fact_check_and_sources.txt             8,441
+ep96_CREDITS_AND_LICENSES.txt               4,502
+ep96_duplicate_check.txt                    3,121
+ep96_trend_research.txt                     3,436
+ep96_release_notes.txt                      3,208
+ep96_narration_hinglish.txt                 3,173
+ep96_completion_record.txt                  5,270
+ep96_spec.json                             19,397
+                                 ---------------
+Total                                    899,806,095 bytes
+
+=====================================================================
+RANGE CHECK
+=====================================================================
+GET master, Range: bytes=0-1023            -> 206, 1,024 bytes
+GET ep96_short1.mp4, Range bytes=0-1023    -> 206, 1,024 bytes
+GET ep96_thumbnail.jpg, Range bytes=0-1023 -> 206, 1,024 bytes
+
+=====================================================================
+IN-REPO COPIES
+=====================================================================
+kit_ep96/  — 10 txt kits + thumbnail + 2 QC sheets + spec (2.5 MB)
+ur_studio/ — mkspec96.py, mkshort96.py, mkthumb96.py, oneplate96.py,
+             mkchapters96.py
+README.md  — episode table now lists EP96 above EP95
+
+=====================================================================
+NOTE ON THE BUILD
+=====================================================================
+Both the master and the shorts needed one fix pass each: the master's X3 reel
+was ending on the same splashdown plate that S08 opens with, and the shorts
+carried EP95's footer text from the cloned script. Both were caught on the QC
+sheets before anything was published, fixed, and re-verified.
+
+The workspace clone (v4clone) had no .git again, so a fresh clone was made and
+the commit and tag pushed from it. History on origin matches: 5234c7d ->
+a49692b.
+
+Status: COMPLETE.
