@@ -1,0 +1,58 @@
+EP96 — RELEASE NOTES
+"Artemis II: The 40 Minutes Behind the Moon" · Unseen Reality · Episode 96
+Released: November 2026 · repo amaniimtuniversity-ux/v4
+
+=====================================================================
+WHAT THIS EPISODE IS
+=====================================================================
+The first crewed-flight episode in the series. On 6 April 2026 four people
+flew behind the Moon, lost the radio for forty minutes, set the human
+distance record by two minutes of coasting, and came home at 23,864 mph.
+
+The episode is built entirely from photographs taken during that flight. That
+is the point: for once the imagery and the science are the same object.
+
+=====================================================================
+WHY THIS TOPIC, THIS WEEK
+=====================================================================
+Artemis II is the biggest genuinely-verified space story of 2026 — NASA's
+launch stream peaked at 3.9 million concurrent viewers, the splashdown became
+its most-watched video, and Google's Year in Search listed the mission. It has
+never been a subject in EP84-EP95.
+
+What was rejected, and why, is documented in ep96_trend_research.txt: the
+Moon Base and Artemis III material is renders, Roman's first images were
+EP87, and the Europa documentary is EP94's subject.
+
+=====================================================================
+WHAT IS NEW IN THIS ONE
+=====================================================================
+1. The hook is a silence, not a discovery. The scariest-sounding moment of the
+   mission was the most predictable one, and the episode says so twice.
+2. The correction is aimed at the obvious misunderstanding: a distance record
+   is not a landing. S09 opens with "nobody landed, that was not the job".
+3. The numbers that NASA publishes inconsistently are handled openly. NASA's
+   press release gives 695,081 miles flown; NASA's own recap page gives
+   694,481. The data card uses the press release figure and the fact check
+   records both.
+4. Four firsts are stated as NASA finally stated them, after NASA's own
+   6 April correction to its crew-firsts language.
+5. No renders anywhere. The Moon Base episode this series could have made
+   this month is not the one it made, because that episode would have been
+   ninety percent artist's concepts.
+
+=====================================================================
+STRUCTURE (14 chapters, 4 data reels, 44 shots)
+=====================================================================
+S00 The 40 Minutes · S01 Four Names · S02 Eight Point Eight Million Pounds ·
+S03 Two Minutes At The Record · X1 The Numbers: The Distance ·
+S04 The Free Return · S05 Earthset · X2 The Numbers: The Flyby ·
+S06 What They Photographed · S07 The Silence · X3 The Numbers: The Ride Home ·
+S08 The Wall Of Fire · S09 What It Proves · X4 The Numbers: The Mission
+
+=====================================================================
+ASSETS
+=====================================================================
+4K master · 3 vertical shorts · 4K thumbnail · upload kit · shorts kit ·
+fact check and sources · credits and licences · duplicate check · trend
+research · narration script · completion record · QC sheets · spec JSON.

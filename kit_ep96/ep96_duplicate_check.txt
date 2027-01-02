@@ -1,0 +1,59 @@
+EP96 — DUPLICATE CHECK AGAINST EP84-EP95
+Checked: November 2026 (IST)
+
+=====================================================================
+1. TOPIC
+=====================================================================
+EP84 Titan · EP85 Bennu · EP86 Perseverance · EP87 Roman ·
+EP88 Saturn's moons · EP89 Rubin Observatory · EP90 Voyager 1 ·
+EP91 the Moon receding · EP92 Mars' water · EP93 the Sun's motion ·
+EP94 Europa Clipper · EP95 Venus · EP96 Artemis II.
+
+This is the first crewed-flight episode in the series. EP91 was about the
+Moon as a physical object drifting away; EP96 is about four people flying
+past it. Different subject, different footage, different argument.
+
+=====================================================================
+2. NEAR-MISSES AND WHY THEY ARE NOT REPEATS
+=====================================================================
+EP91 The Moon Is Leaving — the closest overlap. Both are Moon episodes.
+EP91's claim is that the Moon is moving away at 3.8 cm a year; EP96 does not
+mention recession at all and contains no laser-ranging imagery. EP91 used
+LRO, Apollo and eclipse plates; EP96 uses Artemis II flight photography,
+which did not exist when EP91 was built.
+
+EP86 Perseverance, EP94 Europa Clipper — both were "a spacecraft does a
+thing" episodes. EP96 is the first one where the humans are the instrument,
+and the episode's spine is what four pairs of eyes saw, not what a robot
+measured.
+
+EP90 Voyager 1 — distance records. Voyager's record is for a machine;
+Artemis II's is for people. The episode states that distinction explicitly.
+
+=====================================================================
+3. SCRIPT-LEVEL CHECK
+=====================================================================
+- No sentence reused from EP84-EP95.
+- No statistic reused. Every number in EP96 is new to the series: 8.8 million
+  pounds, 248,655 miles, 252,756 miles, 406,771 km, 4,067 miles, 40 minutes,
+  7,000 images, 54 minutes, 6 flashes, 23,864 mph, 5,000 F, 3.9 g,
+  11 parachutes, 695,081 miles, 9 days 1 hour 32 minutes, 39B, 1969, 1970.
+- No hook reused. EP95's hook corrected a nickname; EP96's hook is a silence.
+
+=====================================================================
+4. VISUAL OVERLAP
+=====================================================================
+No image file is shared with any previous episode. Checked against EP91's
+Moon plates (LRO, Apollo, eclipse) and EP92/93's Earth plates: all different
+NASA IDs. EP96's 16 plates are all newly downloaded Artemis II mission
+photography, none of which has appeared in EP84-EP95.
+
+Note that EP95's Earth and Sun plates were PIA (JPL planetary photo journal)
+products; EP96's Earth images are Artemis II flight photographs with art002e
+identifiers. Different files, different cameras, different decades.
+
+=====================================================================
+5. FORMAT
+=====================================================================
+Same as EP91-EP95: 14 chapters, four data reels, 44 shots, 9-10 minutes. The
+format is the series; nothing in it is presented as new.

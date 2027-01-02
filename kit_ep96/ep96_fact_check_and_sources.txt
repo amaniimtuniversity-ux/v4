@@ -1,0 +1,162 @@
+EP96 — FACT CHECK AND SOURCES
+"Artemis II: The 40 Minutes Behind the Moon" · Unseen Reality · Episode 96
+Checked: November 2026 (IST)
+
+PRIMARY SOURCES (all NASA unless stated)
+  [A] NASA mission page, "Artemis II: NASA's First Crewed Lunar Flyby in 50
+      Years", nasa.gov/mission/artemis-ii/ — crew, mission duration, launch
+      and splashdown dates, SLS and Orion descriptions.
+  [B] NASA release 26-027, 2 April 2026, "NASA's Artemis II Mission Leaves
+      Earth Orbit for Flight around Moon".
+  [C] NASA release 26-028, 6 April 2026, "NASA's Artemis II Crew Eclipses
+      Record for Farthest Human Spaceflight".
+  [D] NASA blog, 6 April 2026, "Artemis II Flight Day 6: Crew Wraps Historic
+      Lunar Flyby".
+  [E] NASA blog, 6 April 2026, "Artemis II Flight Day 6: Lunar Flyby Updates"
+      (timeline entries).
+  [F] NASA release 26-030, 10 April 2026, "NASA Welcomes Record-Setting
+      Artemis II Moonfarers Back to Earth".
+  [G] NASA Johnson, "Artemis II Mission Milestones: An Image and Video Recap".
+  [H] AP and PBS NewsHour reporting of the 6 April flyby and the 10 April
+      splashdown (used only where NASA's own timeline repeats the same
+      figure).
+
+=====================================================================
+1. THE CREW AND THE FLIGHT
+=====================================================================
+CLAIM  Launch 1 April 2026, 6:35 p.m. EDT, Launch Pad 39B, Kennedy Space
+       Center.
+SOURCE [B], [F].
+
+CLAIM  Crew: Reid Wiseman (commander), Victor Glover (pilot), Christina Koch
+       and Jeremy Hansen (CSA) (mission specialists).
+SOURCE [A], [B], [F].
+
+CLAIM  About 9 days 1 hour 32 minutes from launch to splashdown.
+SOURCE [A] states the mission duration as 9 days, 1 hour, 32 minutes.
+
+CLAIM  First crewed flight around the Moon since Apollo 17 in December 1972.
+SOURCE [A], [D], [F].
+
+CLAIM  SLS produced 8.8 million pounds of thrust at liftoff; four RS-25
+       engines and two five-segment solid boosters.
+SOURCE [F] for the thrust figure; booster and engine configuration from [A]
+       and the SLS programme description.
+NOTE   The episode says "eight point eight million pounds", not a rounded
+       "nine million", because NASA publishes 8.8.
+
+CLAIM  Roughly 24 hours of system checkout in a high Earth orbit reaching
+       about 46,000 miles, plus a hand-flown proximity demonstration around
+       the spent upper stage.
+SOURCE [B].
+
+CLAIM  Four CubeSats were deployed from the Orion stage adapter.
+SOURCE [B]. Mentioned in the shorts kit only, not on screen.
+
+CLAIM  The crew named the spacecraft Integrity.
+SOURCE [A] and press reporting; treated as the crew's name for Orion, not an
+       official NASA designation.
+
+CLAIM  Glover: first person of colour beyond low Earth orbit. Koch: first
+       woman to fly to lunar distance. Hansen: first non-American to make the
+       trip.
+SOURCE [A], [C], [D], [F]. NASA revised its own wording on crew firsts on
+       6 April (editor's note in [C]); the episode uses the three firsts NASA
+       kept.
+
+=====================================================================
+2. THE RECORD
+=====================================================================
+CLAIM  Apollo 13 held the distance record from 1970 at 248,655 miles.
+SOURCE [C], [F].
+
+CLAIM  Artemis II passed it at 1:56 p.m. EDT on 6 April; farthest distance
+       from Earth 252,756 miles (about 406,771 km).
+SOURCE [C] (1:56 p.m. CDT per NASA's release, i.e. 12:56 p.m. CDT / 1:56 p.m.
+       EDT — the episode uses 1:56 p.m. EDT as the time NASA's own timeline
+       carries), [E], [F].
+NOTE   NASA publishes the distance in miles; the km figure comes from [H]
+       repeating NASA's number. The episode shows both once each.
+
+CLAIM  Closest approach 4,067 miles above the lunar surface, at 7:00 p.m.
+       EDT.
+SOURCE [C] (with NASA's editor's note correcting about 4,070 to about 4,067),
+       [E].
+
+CLAIM  Two minutes after closest approach they reached the maximum distance.
+SOURCE [D], [E].
+
+=====================================================================
+3. THE BLACKOUT AND EARTHSET
+=====================================================================
+CLAIM  Earthset at 6:41 p.m. EDT; loss of signal 6:44 to about 7:25 p.m.;
+       Earthrise and signal reacquired around 7:24 p.m.
+SOURCE [D], [E].
+NOTE   The episode says "about forty minutes", which is how NASA describes it.
+
+CLAIM  The blackout is caused by the Moon physically blocking the radio path
+       to the Deep Space Network. It was planned and timed.
+SOURCE [C], [E].
+
+CLAIM  A total solar eclipse of about 54 minutes was watched from Orion,
+       using eclipse viewers — the first use of eclipse glasses at the Moon.
+SOURCE [D], [E], [G].
+
+=====================================================================
+4. WHAT THEY SAW AND PHOTOGRAPHED
+=====================================================================
+CLAIM  More than 7,000 images of the lunar surface were taken.
+SOURCE [F], [D].
+
+CLAIM  The crew proposed two crater names, Integrity and Carroll.
+SOURCE [C] confirms two craters suggested by the crew; the names themselves
+       are reported in [H]. The episode says the crew proposed them, which
+       both sources support.
+
+CLAIM  Six light flashes from meteoroid impacts were reported on the Moon's
+       unlit side.
+SOURCE [D].
+
+CLAIM  Parts of the far side had never been seen directly by human eyes.
+SOURCE [C].
+
+CAUTION The episode says "seen directly by human eyes" and "first", following
+       NASA's wording. It does not say "never photographed" — robotic
+       spacecraft have mapped the whole far side for decades.
+
+=====================================================================
+5. THE RETURN
+=====================================================================
+CLAIM  Re-entry at about 23,864 mph (roughly 38,400 km/h); peak heating
+       around 5,000 F; about 3.9 g; eleven parachutes; splashdown at about
+       17 mph.
+SOURCE NASA's own re-entry commentary as reported in [H]. NASA's press
+       release [F] does not publish these numbers; they are attributed to
+       NASA's broadcast in the source coverage.
+NOTE   The "5,000 F" figure refers to peak heating on the heat shield, not to
+       the crew cabin, and the episode's data card says "peak heat on the
+       shield".
+
+CLAIM  Splashdown 5:07 p.m. PDT, 10 April, Pacific Ocean off San Diego;
+       recovered to the USS John P. Murtha; crew out by helicopter.
+SOURCE [F], [G].
+
+CLAIM  Total distance flown 695,081 miles.
+SOURCE [F].
+NOTE   NASA's own recap page [G] gives 694,481 miles. The two NASA pages
+       disagree by 600 miles. The episode uses the press-release figure and
+       this note records the discrepancy rather than hiding it.
+
+=====================================================================
+6. WHAT WAS DELIBERATELY NOT CLAIMED
+=====================================================================
+- No landing. S09 says plainly that nobody landed and that landing was not
+  the job.
+- No date for Artemis III or any future landing. NASA's plans have moved
+  repeatedly; the episode says only that the next step is the surface.
+- No claim that the crew were in danger during the blackout.
+- No "first photos of the far side" claim — only first direct human
+  observation of some parts, which is NASA's own wording.
+- No total-distance figure in the narration, because NASA's two pages
+  disagree; it appears once as a data card from the press release and is
+  flagged here.

@@ -9,6 +9,7 @@ narration file, spec JSON, QC sheet).
 
 | Episode | Subject | Tag |
 |---|---|---|
+| 96 | Artemis II: The 40 Minutes Behind the Moon | `ep96` |
 | 95 | Venus Was Never Earth's Twin | `ep95` |
 | 94 | Europa Clipper Is Coming Back to Earth | `ep94` |
 | 93 | The Sun Does Not Stay Still | `ep93` |

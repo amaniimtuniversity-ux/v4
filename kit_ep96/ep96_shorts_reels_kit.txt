@@ -1,0 +1,69 @@
+EP96 — SHORTS / REELS KIT
+Three vertical 1080x1920 cuts, published the same day as the master.
+
+Built from the clean 4K plates with portrait layouts, not cropped from the
+master, so no burned-in text is clipped. Hook text sits inside the feed safe
+width, and the scrim starts high enough that the small yellow kicker stays
+legible over bright plates.
+
+=====================================================================
+SHORT 1 — "40 MINUTES OF SILENCE"
+DURATION: 24.34 s
+=====================================================================
+HOOK (first 2 s on screen):
+  40 MINUTES,
+  NO RADIO.
+
+CAPTION / DESCRIPTION:
+On 6 April 2026 the Artemis II crew flew behind the Moon. The Moon blocked
+every radio path to Earth for about forty minutes. It was planned. It was
+still the quietest part of the mission.
+#artemis2 #nasa #moon
+
+HASHTAGS: #artemis2 #nasa #moon #space #astronomy #spaceflight
+POST TIME: 7:30 p.m. IST
+PINNED COMMENT: Nobody was lost. Geometry did it, not an accident.
+
+=====================================================================
+SHORT 2 — "EARTHSET"
+DURATION: 34.02 s
+=====================================================================
+HOOK (first 2 s on screen):
+  EARTH SET
+  BEHIND THE MOON.
+
+CAPTION / DESCRIPTION:
+6:41 p.m. EDT, 6 April 2026. Earth dropped below the lunar horizon, day side
+over Australia — photographed by the crew of Artemis II. The mirror image of
+Earthrise, 58 years later.
+#artemis2 #nasa #earthset
+
+HASHTAGS: #artemis2 #nasa #earthset #earthrise #moon #space
+POST TIME: 8:30 p.m. IST
+PINNED COMMENT: 1968 Earthrise. 2026 Earthset. Same limb, opposite direction.
+
+=====================================================================
+SHORT 3 — "23,864 MPH"
+DURATION: 27.66 s
+=====================================================================
+HOOK (first 2 s on screen):
+  23,864 MPH,
+  THEN A SPLASH.
+
+CAPTION / DESCRIPTION:
+Re-entry: about 5,000 F on the shield, 3.9 g on the crew, eleven parachutes,
+and 17 mph at the water. Splashdown 10 April 2026 off San Diego. Four people
+home after nine days.
+#artemis2 #nasa #splashdown
+
+HASHTAGS: #artemis2 #nasa #splashdown #space #moon #reentry
+POST TIME: 9:30 p.m. IST
+PINNED COMMENT: No landing. This was the test that makes the landing possible.
+
+=====================================================================
+FILE / SPECS
+=====================================================================
+1080x1920, 30 fps, H.264, AAC 48 kHz stereo.
+Files: ep96_short1.mp4, ep96_short2.mp4, ep96_short3.mp4
+Text overlays are burned in. The first two seconds stay clean of anything the
+feed crop would eat.

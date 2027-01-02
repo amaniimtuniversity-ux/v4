@@ -1,0 +1,767 @@
+{
+ "ep": 96,
+ "title": "Artemis II: The 40 Minutes Behind the Moon",
+ "tagline": "Four people, 252,756 miles, and no signal at all",
+ "cta": "Which part surprised you? Tell us below.",
+ "outro_sub": "Sources, image credits and music attribution are in the description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/ep96_assets",
+ "music": "/home/user/ep96_assets/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 30.0,
+ "gap": 5.0,
+ "out": "/home/user/ep96_artemis2_40_minutes.mp4",
+ "short_prefix": "/home/user/ep96_short",
+ "short_chapters": [
+  "S00",
+  "S05",
+  "S08"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "num": 1,
+   "audio": "/home/user/ep96_assets/audio/S00.mp3",
+   "title": "The 40 Minutes",
+   "sub": "Behind the Moon, no radio",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earthset.jpg",
+     "caption": "ON THE SIXTH OF APRIL, THEY WENT BEHIND THE MOON.",
+     "credit": "NASA",
+     "note": "Earth, setting over the lunar horizon, photographed by the crew.",
+     "stat": [
+      "40",
+      "minutes"
+     ],
+     "dim": null,
+     "kicker": "ARTEMIS II · 2026",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/crew.jpg",
+     "caption": "FOUR PEOPLE IN A CAPSULE CALLED INTEGRITY.",
+     "credit": "NASA",
+     "note": "Artemis II was the first crewed flight of NASA's Orion spacecraft.",
+     "stat": [
+      "4",
+      "aboard"
+     ],
+     "dim": null,
+     "kicker": "ARTEMIS II · 2026",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_crescent.jpg",
+     "caption": "NO RADIO. NO TELEMETRY. NO WAY TO ASK HOW THEY WERE.",
+     "credit": "NASA",
+     "note": "The Moon itself blocks the signal. The blackout was planned and timed.",
+     "stat": [
+      "0",
+      "signals"
+     ],
+     "dim": null,
+     "kicker": "ARTEMIS II · 2026",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_limb.jpg",
+     "caption": "THEN, ON SCHEDULE, THEY CAME OUT THE OTHER SIDE.",
+     "credit": "NASA",
+     "note": "Communications were reacquired at 7:24 p.m. EDT.",
+     "stat": [
+      "19:24",
+      "signal back"
+     ],
+     "dim": null,
+     "kicker": "ARTEMIS II · 2026",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "num": 2,
+   "audio": "/home/user/ep96_assets/audio/S01.mp3",
+   "title": "Four Names",
+   "sub": "Wiseman, Glover, Koch, Hansen",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/crew.jpg",
+     "caption": "REID WISEMAN COMMANDED IT.",
+     "credit": "NASA",
+     "note": "A Navy test pilot, and commander of the first crewed lunar flight since 1972.",
+     "stat": [
+      "Wiseman",
+      "commander"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CREW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_window.jpg",
+     "caption": "VICTOR GLOVER PILOTED IT.",
+     "credit": "NASA",
+     "note": "The first person of colour to fly beyond low Earth orbit.",
+     "stat": [
+      "Glover",
+      "pilot"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CREW",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_scar.jpg",
+     "caption": "KOCH AND HANSEN FLEW AS SPECIALISTS.",
+     "credit": "NASA",
+     "note": "First woman to lunar distance, and the first non-American to make the trip.",
+     "stat": [
+      "2",
+      "specialists"
+     ],
+     "dim": null,
+     "kicker": "01 · THE CREW",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "num": 3,
+   "audio": "/home/user/ep96_assets/audio/S02.mp3",
+   "title": "Eight Point Eight Million Pounds",
+   "sub": "Pad 39B, 1 April 2026",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/sls_launch.jpg",
+     "caption": "EIGHT POINT EIGHT MILLION POUNDS OF THRUST.",
+     "credit": "NASA",
+     "note": "SLS Block 1: four RS-25 engines and two five-segment solid boosters.",
+     "stat": [
+      "8.8 M lb",
+      "thrust"
+     ],
+     "dim": null,
+     "kicker": "02 · THE LAUNCH",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/sls_liftoff.jpg",
+     "caption": "PAD 39B, SIX THIRTY-FIVE IN THE EVENING, FIRST OF APRIL.",
+     "credit": "NASA",
+     "note": "The same pad that launched Apollo 10 in 1969.",
+     "stat": [
+      "39B",
+      "pad"
+     ],
+     "dim": null,
+     "kicker": "02 · THE LAUNCH",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/heat_shield.jpg",
+     "caption": "TWENTY-FOUR HOURS IN EARTH ORBIT BEFORE LEAVING.",
+     "credit": "NASA",
+     "note": "Systems check, then a hand-flown approach to the spent upper stage.",
+     "stat": [
+      "24 h",
+      "checkout"
+     ],
+     "dim": null,
+     "kicker": "02 · THE LAUNCH",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "num": 4,
+   "audio": "/home/user/ep96_assets/audio/S03.mp3",
+   "title": "Two Minutes At The Record",
+   "sub": "Farther than Apollo 13",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_from_orion.jpg",
+     "caption": "THE RECORD BELONGED TO APOLLO 13 SINCE 1970.",
+     "credit": "NASA",
+     "note": "248,655 miles, set by a crew that never landed on the Moon.",
+     "stat": [
+      "248,655",
+      "miles before"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RECORD",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_crescent.jpg",
+     "caption": "THE SIXTH OF APRIL, 1:56 IN THE AFTERNOON: BROKEN.",
+     "credit": "NASA",
+     "note": "They kept going. The farthest point was still ahead of them.",
+     "stat": [
+      "1:56",
+      "record broken"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RECORD",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_scar.jpg",
+     "caption": "AND THE MOON WAS GETTING BIGGER IN THE WINDOW.",
+     "credit": "NASA",
+     "note": "The far side was about to come into view.",
+     "stat": [
+      "far side",
+      "ahead"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RECORD",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_window.jpg",
+     "caption": "TWO MINUTES AFTER CLOSEST APPROACH, THEY WERE ON THE WAY HOME.",
+     "credit": "NASA",
+     "note": "Farthest distance from Earth: 252,756 miles.",
+     "stat": [
+      "252,756",
+      "miles"
+     ],
+     "dim": null,
+     "kicker": "03 · THE RECORD",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "num": 5,
+   "audio": "/home/user/ep96_assets/audio/X1.mp3",
+   "title": "The Numbers: The Distance",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earthset.jpg",
+     "caption": "252,756 miles.",
+     "credit": "NASA",
+     "note": "Farthest any human has been from Earth.",
+     "stat": [
+      "252,756",
+      "miles"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_window.jpg",
+     "caption": "4,067 miles.",
+     "credit": "NASA",
+     "note": "Closest approach to the lunar surface.",
+     "stat": [
+      "4,067",
+      "miles"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_limb.jpg",
+     "caption": "40 minutes.",
+     "credit": "NASA",
+     "note": "How long the Moon blocked the radio link.",
+     "stat": [
+      "40",
+      "minutes"
+     ],
+     "dim": null,
+     "kicker": "DATA · 1",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "num": 6,
+   "audio": "/home/user/ep96_assets/audio/S04.mp3",
+   "title": "The Free Return",
+   "sub": "Gravity does the driving",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_from_orion.jpg",
+     "caption": "THEY NEVER FIRED AN ENGINE TO COME HOME.",
+     "credit": "NASA",
+     "note": "A free-return trajectory uses Earth and Moon gravity to bend the path back.",
+     "stat": [
+      "0",
+      "engine burns home"
+     ],
+     "dim": null,
+     "kicker": "04 · THE PATH",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_terminator.jpg",
+     "caption": "THE SAME GEOMETRY THAT SAVED APOLLO 13.",
+     "credit": "NASA",
+     "note": "In 1970 it was the only way home after the oxygen tank failed.",
+     "stat": [
+      "1970",
+      "Apollo 13"
+     ],
+     "dim": null,
+     "kicker": "04 · THE PATH",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_crescent.jpg",
+     "caption": "ONE LOOP, AND THE PATH ITSELF POINTS AT EARTH.",
+     "credit": "NASA",
+     "note": "No capture burn, no lunar orbit, no stopping.",
+     "stat": [
+      "1",
+      "loop"
+     ],
+     "dim": null,
+     "kicker": "04 · THE PATH",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "num": 7,
+   "audio": "/home/user/ep96_assets/audio/S05.mp3",
+   "title": "Earthset",
+   "sub": "Earth below the horizon",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earthset.jpg",
+     "caption": "SIX FORTY-ONE IN THE EVENING: EARTHSET.",
+     "credit": "NASA",
+     "note": "Earth dropped below the lunar horizon, day side over Australia.",
+     "stat": [
+      "18:41",
+      "earthset"
+     ],
+     "dim": null,
+     "kicker": "05 · EARTHSET",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_birkhoff.jpg",
+     "caption": "THE SHADOW LINE WAS JAGGED, NOT SMOOTH.",
+     "credit": "NASA",
+     "note": "Terrain relief, crater rims and slopes, all standing in long shadows.",
+     "stat": [
+      "jagged",
+      "terminator"
+     ],
+     "dim": null,
+     "kicker": "05 · EARTHSET",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_terminator.jpg",
+     "caption": "THEN THE MOON COVERED THE SUN FOR FIFTY-FOUR MINUTES.",
+     "credit": "NASA",
+     "note": "First crew to watch a total solar eclipse from the Moon, in eclipse glasses.",
+     "stat": [
+      "54 min",
+      "totality"
+     ],
+     "dim": null,
+     "kicker": "05 · EARTHSET",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "num": 8,
+   "audio": "/home/user/ep96_assets/audio/X2.mp3",
+   "title": "The Numbers: The Flyby",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_vavilov.jpg",
+     "caption": "7,000 images.",
+     "credit": "NASA",
+     "note": "Photographs of the lunar surface returned by the crew.",
+     "stat": [
+      "7,000+",
+      "images"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_window.jpg",
+     "caption": "54 minutes.",
+     "credit": "NASA",
+     "note": "Totality of the solar eclipse, seen from Orion.",
+     "stat": [
+      "54 min",
+      "eclipse"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_birkhoff.jpg",
+     "caption": "6 flashes.",
+     "credit": "NASA",
+     "note": "Meteoroid impacts the crew reported on the Moon's night side.",
+     "stat": [
+      "6",
+      "impacts"
+     ],
+     "dim": null,
+     "kicker": "DATA · 2",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "num": 9,
+   "audio": "/home/user/ep96_assets/audio/S06.mp3",
+   "title": "What They Photographed",
+   "sub": "7,000 images of the far side",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_vavilov.jpg",
+     "caption": "THE FAR SIDE, SEEN DIRECTLY BY HUMAN EYES.",
+     "credit": "NASA",
+     "note": "Parts of the far side had never been observed by anyone before.",
+     "stat": [
+      "far side",
+      "first"
+     ],
+     "dim": null,
+     "kicker": "06 · THE PHOTOGRAPHS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_scar.jpg",
+     "caption": "TWO CRATERS GOT NAMES ON THE WAY PAST.",
+     "credit": "NASA",
+     "note": "The crew proposed Integrity and Carroll while flying past.",
+     "stat": [
+      "2",
+      "craters named"
+     ],
+     "dim": null,
+     "kicker": "06 · THE PHOTOGRAPHS",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_birkhoff.jpg",
+     "caption": "BIRKHOFF, AND THE TERMINATOR BEHIND IT.",
+     "credit": "NASA",
+     "note": "Low sun, long shadows, and four people describing what they saw out loud.",
+     "stat": [
+      "Birkhoff",
+      "crater"
+     ],
+     "dim": null,
+     "kicker": "06 · THE PHOTOGRAPHS",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "num": 10,
+   "audio": "/home/user/ep96_assets/audio/S07.mp3",
+   "title": "The Silence",
+   "sub": "Geometry, not emergency",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_limb.jpg",
+     "caption": "BEHIND THE MOON, THE RADIO STOPPED.",
+     "credit": "NASA",
+     "note": "The lunar body blocks the Deep Space Network link. This was planned.",
+     "stat": [
+      "40 min",
+      "blackout"
+     ],
+     "dim": null,
+     "kicker": "07 · THE SILENCE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/moon_terminator.jpg",
+     "caption": "NO SIGNAL IS NOT AN EMERGENCY. IT IS GEOMETRY.",
+     "credit": "NASA",
+     "note": "Behind the Moon, no radio path exists to Earth at all.",
+     "stat": [
+      "planned",
+      "not lost"
+     ],
+     "dim": null,
+     "kicker": "07 · THE SILENCE",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_window.jpg",
+     "caption": "EARTHRISE AT SEVEN TWENTY-FOUR, AND THE LINK CAME BACK.",
+     "credit": "NASA",
+     "note": "Forty minutes after Earthset, Earth rose on the other limb.",
+     "stat": [
+      "19:24",
+      "earthrise"
+     ],
+     "dim": null,
+     "kicker": "07 · THE SILENCE",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "num": 11,
+   "audio": "/home/user/ep96_assets/audio/X3.mp3",
+   "title": "The Numbers: The Ride Home",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_window.jpg",
+     "caption": "23,864 mph.",
+     "credit": "NASA",
+     "note": "Speed at atmospheric entry.",
+     "stat": [
+      "23,864",
+      "mph"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/heat_shield.jpg",
+     "caption": "5,000 F.",
+     "credit": "NASA",
+     "note": "Peak heat on the shield during re-entry.",
+     "stat": [
+      "5,000 F",
+      "heat"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/crew.jpg",
+     "caption": "3.9 g.",
+     "credit": "NASA",
+     "note": "Peak load on the crew during descent.",
+     "stat": [
+      "3.9 g",
+      "load"
+     ],
+     "dim": null,
+     "kicker": "DATA · 3",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "num": 12,
+   "audio": "/home/user/ep96_assets/audio/S08.mp3",
+   "title": "The Wall Of Fire",
+   "sub": "23,864 miles an hour",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/splash.jpg",
+     "caption": "TEN APRIL, FIVE OH SEVEN IN THE AFTERNOON, PACIFIC OCEAN.",
+     "credit": "NASA",
+     "note": "Splashdown off San Diego, under three main parachutes.",
+     "stat": [
+      "10 Apr",
+      "splashdown"
+     ],
+     "dim": null,
+     "kicker": "08 · THE RETURN",
+     "flash": true
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/recovery.jpg",
+     "caption": "ELEVEN PARACHUTES, DOWN TO SEVENTEEN MILES AN HOUR.",
+     "credit": "NASA",
+     "note": "Drogues, three mains, then airbags and a raft.",
+     "stat": [
+      "11",
+      "parachutes"
+     ],
+     "dim": null,
+     "kicker": "08 · THE RETURN",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/heat_shield.jpg",
+     "caption": "THE SHIELD WAS THE THING EVERYONE WAS WATCHING.",
+     "credit": "NASA",
+     "note": "It came back charred, intact, and recoverable for inspection.",
+     "stat": [
+      "intact",
+      "heat shield"
+     ],
+     "dim": null,
+     "kicker": "08 · THE RETURN",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "num": 13,
+   "audio": "/home/user/ep96_assets/audio/S09.mp3",
+   "title": "What It Proves",
+   "sub": "A test flight, not a landing",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/recovery.jpg",
+     "caption": "NOBODY LANDED. THAT WAS NOT THE JOB.",
+     "credit": "NASA",
+     "note": "This was a test flight: life support, navigation, heat shield, crew.",
+     "stat": [
+      "0",
+      "landings"
+     ],
+     "dim": null,
+     "kicker": "09 · WHAT IT PROVES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/crew.jpg",
+     "caption": "LIFE SUPPORT IN DEEP SPACE CAME BACK WORKING.",
+     "credit": "NASA",
+     "note": "Orion kept four people alive for nine days beyond Earth orbit.",
+     "stat": [
+      "9 days",
+      "crewed"
+     ],
+     "dim": null,
+     "kicker": "09 · WHAT IT PROVES",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/earth_crescent.jpg",
+     "caption": "THE NEXT STEP IS THE SURFACE. WHICH PART SURPRISED YOU?",
+     "credit": "NASA",
+     "note": "Tell us below.",
+     "stat": [
+      "your",
+      "answer"
+     ],
+     "dim": null,
+     "kicker": "09 · WHAT IT PROVES",
+     "flash": false
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "num": 14,
+   "audio": "/home/user/ep96_assets/audio/X4.mp3",
+   "title": "The Numbers: The Mission",
+   "sub": "Three numbers",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/recovery.jpg",
+     "caption": "695,081 miles.",
+     "credit": "NASA",
+     "note": "Total distance flown, launch to splashdown.",
+     "stat": [
+      "695,081",
+      "miles flown"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/sls_liftoff.jpg",
+     "caption": "9 days, 1 hour, 32 minutes.",
+     "credit": "NASA",
+     "note": "Time from launch to splashdown.",
+     "stat": [
+      "9 d 1 h",
+      "flown"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/ep96_assets/plate/splash.jpg",
+     "caption": "406,771 km.",
+     "credit": "NASA",
+     "note": "The distance record, in kilometres.",
+     "stat": [
+      "406,771",
+      "km"
+     ],
+     "dim": null,
+     "kicker": "DATA · 4",
+     "flash": false
+    }
+   ]
+  }
+ ]
+}

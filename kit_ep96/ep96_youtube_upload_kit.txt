@@ -1,0 +1,123 @@
+EP96 — YOUTUBE UPLOAD KIT
+"Artemis II: The 40 Minutes Behind the Moon" · Unseen Reality · Episode 96
+
+=====================================================================
+1. TITLE (choose one)
+=====================================================================
+PRIMARY (recommended):
+Artemis II: The 40 Minutes Behind the Moon
+
+ALTERNATIVES:
+- Four People Went Farther Than Anyone — Then Lost the Radio
+- Artemis II: 252,756 Miles And A Silent Moon
+- The 40 Minutes Artemis II Could Not Be Reached
+
+=====================================================================
+2. DESCRIPTION (paste as-is)
+=====================================================================
+On 6 April 2026, four people flew behind the Moon. For about forty minutes,
+the Moon itself blocked every radio signal, and nobody on Earth could talk to
+them. That silence was planned — but it is the moment the mission stopped
+being a diagram and became a flight.
+
+In this episode: the crew and the four firsts they carried, the launch on
+1 April from Pad 39B, the twenty-four hours of systems check beforehand, the
+moment they passed Apollo 13's record from 1970 and kept going to 252,756
+miles from Earth, the free-return path that brought them home without firing
+an engine, Earthset over the lunar limb, the fifty-four-minute solar eclipse
+seen from the Moon, seven thousand photographs, a jagged terminator, six
+meteoroid flashes, and the 23,864 mph re-entry into the Pacific on 10 April.
+
+And one correction: this was a test flight. Nobody landed. Landing was not
+the job.
+
+Chapters:
+00:00 Opening
+00:11 The 40 Minutes
+00:29 Four Names
+00:54 Eight Point Eight Million Pounds
+01:16 Two Minutes At The Record
+01:38 The Numbers: The Distance
+02:58 The Free Return
+03:18 Earthset
+03:39 The Numbers: The Flyby
+05:00 What They Photographed
+05:26 The Silence
+05:44 The Numbers: The Ride Home
+07:05 The Wall Of Fire
+07:27 What It Proves
+07:45 The Numbers: The Mission
+09:06 Closing
+
+Sources: NASA mission page for Artemis II; NASA releases 26-027, 26-028 and
+26-030; NASA's 6 April flight day 6 blog updates; NASA Johnson's mission
+milestones recap. Full claim-by-claim list with the sources for each number is
+in the fact check document.
+
+Imagery: all NASA — Artemis II crew photography (art002e), Kennedy Space
+Center launch and recovery photography, and the Orion heat shield
+installation. Public domain. No renders, no artist's concepts, no CGI.
+Music: original score for this episode.
+Narration: Hinglish.
+
+#artemis2 #nasa #moon
+
+=====================================================================
+3. TAGS (comma-separated)
+=====================================================================
+artemis ii, artemis 2, artemis ii crew, artemis 2 launch, artemis ii moon
+flyby, artemis ii splashdown, 252756 miles, distance record, earthset,
+earthrise, artemis ii images, orion spacecraft, sls rocket, kennedy space
+center, pad 39b, far side of the moon, reid wiseman, victor glover,
+christina koch, jeremy hansen, space documentary hindi, nasa hindi,
+unseen reality
+
+=====================================================================
+4. CHAPTERS
+=====================================================================
+00:00 Opening
+00:11 The 40 Minutes
+00:29 Four Names
+00:54 Eight Point Eight Million Pounds
+01:16 Two Minutes At The Record
+01:38 The Numbers: The Distance
+02:58 The Free Return
+03:18 Earthset
+03:39 The Numbers: The Flyby
+05:00 What They Photographed
+05:26 The Silence
+05:44 The Numbers: The Ride Home
+07:05 The Wall Of Fire
+07:27 What It Proves
+07:45 The Numbers: The Mission
+09:06 Closing
+
+---------------------------------------------------------------------
+5. SETTINGS
+---------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (narration Hinglish); title and description English
+Subtitles: upload the SRT generated from the narration file
+Visibility at publish: Public
+Comments: On. Pin the honesty line below — the most common comment will be
+  "did they land?" and the pinned comment answers it before the thread starts.
+Monetisation: standard, no third-party claims
+End screen: EP95 (Venus) and EP91 (The Moon Is Leaving)
+Cards: at the four data reels (~01:50, ~03:35, ~05:20, ~07:10)
+Playlist: "Humans in space"
+
+---------------------------------------------------------------------
+6. PINNED COMMENT
+---------------------------------------------------------------------
+They did not land, and the mission was never meant to. Artemis II was a test
+flight: life support, navigation, communications, and a heat shield coming
+back at 23,864 mph. The landing is the next mission. The record — 252,756
+miles from Earth — was a side effect.
+
+---------------------------------------------------------------------
+7. SHORTS TO PUBLISH ALONGSIDE
+---------------------------------------------------------------------
+short1 — "40 minutes of silence" (behind the Moon, no radio)
+short2 — "Earthset" (Earth dropping below the lunar horizon)
+short3 — "23,864 mph" (re-entry and splashdown)
+Captions and hooks: ep96_shorts_reels_kit.txt

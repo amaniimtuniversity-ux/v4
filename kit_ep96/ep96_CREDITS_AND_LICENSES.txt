@@ -1,0 +1,76 @@
+EP96 — CREDITS AND LICENSES
+"Artemis II: The 40 Minutes Behind the Moon" · Unseen Reality · Episode 96
+
+=====================================================================
+1. POLICY
+=====================================================================
+Real NASA photography only. No artist's concepts, no CGI, no stock footage,
+no AI imagery. Every frame in this episode was taken by a NASA camera or by
+the Artemis II crew during the mission itself, and every frame is public
+domain NASA material.
+
+This episode is unusual for the series in that the imagery and the story are
+the same object: the photographs are the science the crew did.
+
+=====================================================================
+2. IMAGE INVENTORY (16 plates, 44 shots)
+=====================================================================
+PLATE              NASA ID                        SUBJECT
+-----------------  -----------------------------  -------------------------------
+sls_launch         SLS_MAF_20260401_ArtemisIILaunch_08   SLS climbing out, 1 April
+sls_liftoff        SLS_MAF_20260401_ArtemisIILaunch_03   Pad 39B at liftoff
+crew               art002e016247                  Crew observing from Orion
+earth_window       art002e009007                  Earth through the Orion window
+earth_crescent     art002e004437                  Crescent Earth from Orion
+earth_from_orion   art002e000181                  Earth, half lit, from Orion
+earthset           art002e021278                  Earthset over the lunar limb
+moon_scar          art002e010232                  The Moon's great scar, far side
+moon_vavilov       art002e009282                  Vavilov crater, low sun
+moon_birkhoff      art002e012723                  Birkhoff crater at the terminator
+moon_terminator    art002e014045                  Along the lunar terminator
+moon_limb          art002e015231                  Crescent Earth beyond the limb
+moon_window        art002e042013                  Lunar surface close detail
+splash             KSC-20260411-KED01-0239        Capsule under parachutes, Pacific
+recovery           KSC-20260411-KED01-0305        Recovery teams at the capsule
+heat_shield        KSC-20230622-PH-CSH01_0019     Orion heat shield installation
+
+CREDIT LINE ON SCREEN: NASA for every plate.
+
+The art002e* identifiers are NASA's own Artemis II flight image numbers; the
+KSC-* identifiers are Kennedy Space Center photo numbers; the SLS_MAF_* set is
+Marshall/Armstrong launch photography.
+
+=====================================================================
+3. WHAT WAS DELIBERATELY EXCLUDED
+=====================================================================
+- NASA "Moon Base" and Artemis III landing renders. All artist's concepts,
+  which this series does not use for any subject.
+- The mission's GoPro and solar-array camera frames. Real, but low
+  resolution — they would fall apart on a 4K plate. The only exception
+  considered was the famous "Orion, Moon and crescent Earth" solar-array
+  frame; it was cut for that reason, not for content.
+- Any crew portrait shot. NASA's official crew portraits are studio images
+  rather than mission photography, and the episode tells the crew story with
+  in-flight frames instead.
+- The heat-shield plate is a pre-flight installation photograph from 2023,
+  and is captioned as a shield, not as the returned hardware. NASA has
+  published the post-flight inspection imagery; it was not needed here.
+
+=====================================================================
+4. TEXT, MUSIC, NARRATION
+=====================================================================
+On-screen text, titles, captions, data cards, thumbnail and every kit
+document: original, English.
+Music: original score generated for this episode (layered sine drones in A,
+tremolo, echo, compression). No library track, no third-party claim.
+Narration: Hinglish, written for this episode.
+Charts and diagrams: none.
+
+=====================================================================
+5. FACTUAL FRAMING
+=====================================================================
+Every plate shows what its caption says it shows. The radar caveat that
+applied to EP95 does not apply here — these are photographs. The two plates
+that could mislead are handled explicitly: the heat shield is captioned as a
+shield, and the launch plates are captioned by pad and date, not as "Artemis
+II in flight" in any generic sense.

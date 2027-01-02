@@ -1,0 +1,104 @@
+EP96 — COMPLETION RECORD
+"Artemis II: The 40 Minutes Behind the Moon" · Unseen Reality · Episode 96
+Recorded: November 2026 (IST)
+
+=====================================================================
+1. MASTER
+=====================================================================
+File:        ep96_artemis2_40_minutes.mp4
+Size:        878,774,407 bytes (838 MB)
+Duration:    576.10 s (9:36.1)   [target 576.10 s — zero drift]
+Video:       H.264 High, 3840x2160, 30 fps, yuv420p, 12,083 kb/s
+Audio:       AAC-LC 48 kHz stereo, 112 kb/s
+Container:   MP4 (isom), overall 12,203 kb/s
+Loudness:    -15.6 LUFS integrated, LRA 4.0 LU, true peak -5.5 dBFS
+Render:      14 chapters + intro + outro + 4 data reels, REUSE_SEGMENTS=1
+QC sheets:   qc96_master.jpg (16 frames), qc96_plates.jpg (16 plates)
+
+Structure: 14 chapters / 44 shots / 16 chapter markers
+  S00 The 40 Minutes · S01 Four Names · S02 Eight Point Eight Million Pounds ·
+  S03 Two Minutes At The Record · X1 The Numbers: The Distance ·
+  S04 The Free Return · S05 Earthset · X2 The Numbers: The Flyby ·
+  S06 What They Photographed · S07 The Silence ·
+  X3 The Numbers: The Ride Home · S08 The Wall Of Fire ·
+  S09 What It Proves · X4 The Numbers: The Mission
+
+All on-screen text is English. Narration is Hinglish (10 clips, 151.6 s of
+speech). 16 plates, all 16 used, all NASA, all Artemis II mission photography.
+
+=====================================================================
+2. CHAPTER TIMES (from the built master)
+=====================================================================
+00:00 Opening
+00:11 The 40 Minutes
+00:29 Four Names
+00:54 Eight Point Eight Million Pounds
+01:16 Two Minutes At The Record
+01:38 The Numbers: The Distance
+02:58 The Free Return
+03:18 Earthset
+03:39 The Numbers: The Flyby
+05:00 What They Photographed
+05:26 The Silence
+05:44 The Numbers: The Ride Home
+07:05 The Wall Of Fire
+07:27 What It Proves
+07:45 The Numbers: The Mission
+09:06 Closing
+
+=====================================================================
+3. SHORTS (vertical 1080x1920, 30 fps, H.264 + AAC 48k)
+=====================================================================
+ep96_short1.mp4  24.34 s   7.0 MB   "40 minutes, no radio"
+ep96_short2.mp4  34.02 s   5.8 MB   "Earthset" (6:41 p.m., 6 April)
+ep96_short3.mp4  27.66 s   5.7 MB   "23,864 mph, then a splash"
+
+Built from the clean 4K plates with portrait layouts, not cropped from the
+master. Two scenes per short, 0.5 s crossfade, narration clip per scene, bed
+at 0.30 with a 1.2 s fade, alimiter 0.95.
+
+ONE FIX PASS ON THE SHORTS. The first build carried EP95's footer text
+("FULL EPISODE · EP 95") because the script was cloned from the previous
+episode, and short 1 opened on the crescent-Earth plate, which is mostly black
+in portrait. Both were fixed: footer now reads EP 96, and short 1 opens on the
+half-lit Earth plate.
+
+=====================================================================
+4. NOTES ON THE MASTER BUILD
+=====================================================================
+One fix pass on the master. The first QC sheet showed the X3 data reel
+closing on the splashdown plate and S08 opening on the same splashdown plate —
+the same photograph twice in a row across a chapter boundary. X3 shot 3 was
+moved to the crew plate, which is also the more accurate image for a 3.9 g
+load on people. X3 alone was re-rendered (80.9 s, about eleven minutes); the
+other thirteen chapters were reused from cache.
+
+Narration is deliberately number-light in the spoken track and number-heavy on
+the data cards, because every number in this episode comes from a NASA
+release with a specific date attached and the cards can carry the precision
+without the voice stumbling over it.
+
+=====================================================================
+5. KITS
+=====================================================================
+ep96_youtube_upload_kit.txt      title, description, tags, chapters, settings
+ep96_shorts_reels_kit.txt        3 shorts: hooks, captions, hashtags, post times
+ep96_fact_check_and_sources.txt  every claim with its source, the two NASA
+                                 figures that disagree, and what was not claimed
+ep96_CREDITS_AND_LICENSES.txt    16 plates with NASA IDs and credits, exclusions
+ep96_duplicate_check.txt         checked against EP84-EP95
+ep96_trend_research.txt          what was moving, what was rejected, pattern
+ep96_release_notes.txt           why this topic, what is new
+ep96_narration_hinglish.txt      the narration script
+ep96_spec.json                   14 chapters / 44 shots, build parameters
+
+=====================================================================
+6. WHAT WAS NOT DONE, ON PURPOSE
+=====================================================================
+- No renders. The Moon Base and Artemis III story is the bigger current topic
+  and it is entirely artist's concepts, so it was not made.
+- No landing, no landing date, no "Artemis III in 2027" claim.
+- No crew portrait plates: the crew story is told with in-flight photography.
+- No total-distance figure in the narration, because NASA's press release and
+  NASA's own recap page differ by 600 miles. The data card uses the press
+  release number and the fact check records the discrepancy.
